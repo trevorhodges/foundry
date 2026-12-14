@@ -1,0 +1,26 @@
+{
+ "fetch_id": "ce809fba7b2f42b582b83bdd85032238",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/tablero-70-accent-cabinet/100655537",
+ "url_key": "0025f6b4f032028e",
+ "final_url": "https://www.costco.com/p/-/tablero-70-accent-cabinet/100655537",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "ca4f0d6436bce0fb5b53a3ba76665233b21a447d0f617698446ae65501f07d72",
+ "bytes": 3337672,
+ "object_key": "pages/costco/0025f6b4f032028e/20261213T160020191Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T16:00:20.191104Z",
+ "elapsed_ms": 2951,
+ "billed": false
+}

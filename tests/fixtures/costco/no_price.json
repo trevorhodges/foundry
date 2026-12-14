@@ -1,0 +1,26 @@
+{
+ "fetch_id": "b12dc8ccaad64450807b25ce785c8edb",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/value-express-cabinets-by-tuscan-hills/100725551",
+ "url_key": "f2bf6f08eac0b811",
+ "final_url": "https://www.costco.com/p/-/value-express-cabinets-by-tuscan-hills/100725551",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "fbf97216696be827f39bd50e051db4230ca5afca5df0e413fc8cfe22671f4424",
+ "bytes": 3266431,
+ "object_key": "pages/costco/f2bf6f08eac0b811/20261213T201936297Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T20:19:36.297472Z",
+ "elapsed_ms": 2528,
+ "billed": false
+}

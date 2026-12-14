@@ -1,0 +1,79 @@
+# CLAUDE.md
+
+Foundry is the second half of the ingestion pipeline: **Extract**, **Normalize**,
+**Enrich** and **Publish**. It reads the raw pages Furnace stored in **bronze**
+and writes **silver** (vendor records, then canonical products) and **gold**
+(model judgements); only Publish writes to Concierge.
+
+Design and binding rules:
+[docs/design/ingestion-pipeline.md](../docs/design/ingestion-pipeline.md) in the
+root repo. Starting guide: [docs/development/foundry-agent-guide.md](../docs/development/foundry-agent-guide.md).
+Open work: the `ingestion` initiative in [docs/backlog.toml](../docs/backlog.toml).
+
+Status: Extract works for Costco (local mode). Normalize, Enrich and Publish
+are not built yet.
+
+## Commands
+
+```bash
+make build                       # .venv (python3.11), foundry installed editable
+make test | lint | format        # tests need no network, services or bronze
+make extract VENDOR=costco       # bronze pages -> silver/extracted/costco/
+make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
+.venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
+```
+
+`FOUNDRY_BRONZE` (default `../furnace/bronze`) and `FOUNDRY_SILVER` (default
+`./silver`, gitignored) move the stores.
+
+## Layout
+
+| Path | Purpose |
+|------|---------|
+| `foundry/records.py` | `VendorRecord` (a page's facts in the vendor's words), `Extracted` (one silver extract with its `SourceRef`) |
+| `foundry/bronze.py` | Read-only bronze reader: complete, `ok` page snapshots only |
+| `foundry/extract/structured.py` | JSON-LD and Next.js flight data (`Flight`: rows, `$ref` resolution) |
+| `foundry/extract/text.py` | Text from HTML fragments |
+| `foundry/extract/costco.py` | Costco's parser (its docstring says where each field comes from) |
+| `foundry/extract/__init__.py` | `PARSERS`: vendor -> parser and its version |
+| `foundry/silver.py` | Local silver store, keyed by content hash and parser version |
+| `foundry/run.py`, `foundry/report.py`, `foundry/__main__.py` | The Extract step, the coverage report, the CLI |
+| `tests/fixtures/<vendor>/` | Real bronze pages (gzipped) with their fetch records, headers removed |
+
+## Rules
+
+- **Bronze is read only.** Never write, move or delete anything under
+  `furnace/bronze/`, and never open Furnace's catalog: a writer takes a
+  per-vendor lock and would stop a running fetch. A page whose `.json` record
+  is missing or doesn't parse is still being written; skip it.
+- **Parsers are pure:** `parse(page_bytes, url) -> VendorRecord`, no network,
+  no clock. Structured data first, selectors second.
+- **Keep the vendor's words.** No vocabulary mapping in Extract; that is
+  Normalize. Prices stay strings as shown.
+- **No page-wide text searches** for things like `Color:` (ING-003). Colour
+  comes from variant options and spec rows only.
+- **One page is one product.** Sizes, fabrics and piece counts are options.
+- **No image roles from file names.** Keep order and the variant each image
+  belongs to; roles are an Enrich step (COL-054).
+- **Bump the parser's version** (`PARSER_VERSION`) whenever its output can
+  change: silver is keyed by it, so a bump re-extracts and a missed bump leaves
+  stale records.
+- Each bug fix comes with a fixture page that fails without it. Copy fixtures
+  from bronze with the fetch record's `headers` removed (they carry bot-check
+  tokens).
+- Don't fetch from vendor sites. If bronze lacks something, file an `ING-` item
+  for Furnace.
+
+## What Costco pages hold (2026-12-13, 1,021 pages)
+
+- One template: everything comes from JSON-LD plus the flight data's
+  `productDetailsData`. Parsed 1,021 of 1,021.
+- The gallery covers **only the selected variant**; other variants have one hero
+  image each (248 pages have more than one variant).
+- Stock isn't in the page for multi-variant items (245 pages); where it is, it
+  describes the fetch's location, not the product.
+- 137 pages keep the vendor's description inside an HTML comment (the page shows
+  syndicated content instead): kept as `hidden_description_text`.
+- Brand is blank on 26% of pages; `manufacturer` is usually set.
+- Non-furniture gets through Furnace's URL scope (gaming chairs, soap, first-aid
+  kits): Extract keeps it; Normalize rejects it from the breadcrumbs.

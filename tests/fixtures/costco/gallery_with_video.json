@@ -1,0 +1,26 @@
+{
+ "fetch_id": "d4f818f8562545f78141380b190efb2c",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/thomas-fabric-lift-chair/100418620",
+ "url_key": "0a17137b8c71d187",
+ "final_url": "https://www.costco.com/p/-/thomas-fabric-lift-chair/100418620",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "d15686456dfdd3836f6ce9a862a48b3d614aadd7a2927b07e2556d7f6bab9334",
+ "bytes": 3377985,
+ "object_key": "pages/costco/0a17137b8c71d187/20261213T104226881Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T10:42:26.881206Z",
+ "elapsed_ms": 2951,
+ "billed": false
+}

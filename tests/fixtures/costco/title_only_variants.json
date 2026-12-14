@@ -1,0 +1,26 @@
+{
+ "fetch_id": "ea4b01cfbada45779a4e1ad3319679a1",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/clarence-fabric-euro-lounger/100322748",
+ "url_key": "abe3f6ce9bf339e8",
+ "final_url": "https://www.costco.com/p/-/clarence-fabric-euro-lounger/100322748",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "4be6ee35baea41d83e286be06e60fb68d1d70043973a0c38b6aedf06e9a425d1",
+ "bytes": 3374075,
+ "object_key": "pages/costco/abe3f6ce9bf339e8/20261213T064250132Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T06:42:50.132339Z",
+ "elapsed_ms": 2830,
+ "billed": false
+}

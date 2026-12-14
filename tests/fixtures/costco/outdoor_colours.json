@@ -1,0 +1,26 @@
+{
+ "fetch_id": "5c9e704a5c53433bb3d8bbd5f7a90e78",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/polywood-portside-3-piece-outdoor-patio-shellback-adirondack-set/100381923",
+ "url_key": "063bfa0789ac3b64",
+ "final_url": "https://www.costco.com/p/-/polywood-portside-3-piece-outdoor-patio-shellback-adirondack-set/100381923",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "c6007e71b4e3f15fa19f730ecc55ced179b3d179923ce7082e55337fa4f4450d",
+ "bytes": 3352286,
+ "object_key": "pages/costco/063bfa0789ac3b64/20261213T090456668Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T09:04:56.668082Z",
+ "elapsed_ms": 2985,
+ "billed": false
+}
