@@ -29,6 +29,12 @@ def main(argv: list[str] | None = None) -> int:
     nm.add_argument("--force", action="store_true", help="redo pages already done")
     nm.add_argument("--unsure", action="store_true", help="list pages it can't decide")
 
+    iu = sub.add_parser(
+        "image-urls",
+        help="image URLs of current in-scope products, for Furnace's image fetch",
+    )
+    iu.add_argument("--vendor", required=True)
+
     rp = sub.add_parser("report", help="field coverage and warnings over silver")
     rp.add_argument("--vendor", required=True)
 
@@ -97,6 +103,15 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "normalize":
         return _normalize(args, store, parser.version)
+
+    if args.command == "image-urls":
+        from foundry.normalize import step_version
+        from foundry.run import image_urls
+
+        urls = image_urls(store, args.vendor, parser.version, step_version(args.vendor))
+        print("\n".join(urls))
+        print(f"{len(urls)} image URLs", file=sys.stderr)
+        return 0
 
     if args.command.startswith("golden") or args.command == "eval":
         return _golden(args, store, parser.version)

@@ -3,7 +3,7 @@
 from foundry.extract import costco as costco_extract
 from foundry.normalize import step_version
 from foundry.records import Extracted, SourceRef
-from foundry.run import current_products, normalize_vendor
+from foundry.run import current_products, image_urls, normalize_vendor
 
 from foundry.silver import SilverStore
 from tests.conftest import load_fixture
@@ -71,3 +71,19 @@ def test_current_products_take_the_latest_fetch_and_flag_shared_ids(tmp_path):
     latest, shared = current_products(store, "costco", PARSER, step_version("costco"))
     assert latest["aaaa"].source.content_sha256 == "new"
     assert shared == {"costco-100655537": ["aaaa", "zzzz"]}
+
+
+def test_image_urls_lists_current_in_scope_pages_only(tmp_path):
+    store = SilverStore(tmp_path)
+    _extract(
+        store, "single_cabinet", "aaaa", "old", started_at="2026-12-01T00:00:00+00:00"
+    )
+    _extract(store, "single_cabinet", "aaaa", "new")
+    _extract(store, "gaming_chair", "bbbb", "s2")  # in scope too
+    normalize_vendor(store, "costco", PARSER)
+    urls = image_urls(store, "costco", PARSER, step_version("costco"))
+    page, rec = load_fixture("costco", "single_cabinet")
+    cabinet = costco_extract.parse(page, rec["url"])
+    gallery = [i.url for i in cabinet.images]
+    assert gallery and [u for u in urls if u in set(gallery)] == gallery  # in order
+    assert len(urls) == len(set(urls))  # each once, though two snapshots list them

@@ -138,3 +138,25 @@ def current_products(
     for key, rec in latest.items():
         by_id.setdefault(rec.product["id"], []).append(key)
     return latest, {pid: keys for pid, keys in by_id.items() if len(keys) > 1}
+
+
+def image_urls(
+    store: SilverStore, vendor: str, parser_version: str, step_version: str
+) -> list[str]:
+    """Every image URL the current in-scope products' pages list, each once:
+    page by page, the gallery in order, then each variant's own images. Input
+    for Furnace's image fetch (ING-019); the records keep order and variant."""
+    latest, _ = current_products(store, vendor, parser_version, step_version)
+    wanted = {(r.source.url_key, r.source.content_sha256) for r in latest.values()}
+    urls: dict[str, None] = {}
+    for ex in store.iter_extracted(vendor, parser_version):
+        if ex.record is None:
+            continue
+        if (ex.source.url_key, ex.source.content_sha256) not in wanted:
+            continue
+        for image in ex.record.images:
+            urls.setdefault(image.url)
+        for variant in ex.record.variants:
+            for image in variant.images:
+                urls.setdefault(image.url)
+    return list(urls)

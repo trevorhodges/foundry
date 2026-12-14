@@ -23,6 +23,7 @@ make extract VENDOR=costco       # bronze pages -> silver/extracted/costco/
 make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
 make normalize VENDOR=costco     # silver records -> silver/normalized/costco/ (ARGS=--unsure lists undecided pages)
 make eval VENDOR=costco STEP=extract   # score a step against the golden set (or STEP=normalize)
+.venv/bin/python -m foundry image-urls --vendor costco > urls.txt   # for Furnace's image fetch
 .venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
 .venv/bin/python -m foundry golden-select --vendor costco [--seed N]   # draw from silver
 .venv/bin/python -m foundry golden-pin --vendor costco                 # copy pages out of bronze
