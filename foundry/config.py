@@ -8,6 +8,16 @@ from pathlib import Path
 FOUNDRY_ROOT = Path(__file__).resolve().parent.parent
 
 
+def load_env_file(path: Path = FOUNDRY_ROOT / ".env") -> None:
+    """KEY=VALUE lines from foundry/.env (gitignored), without overriding the shell."""
+    if not path.exists():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        key, sep, value = line.strip().partition("=")
+        if sep and key and not key.startswith("#"):
+            os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
 def bronze_root() -> Path:
     """Furnace's local bronze store, read only. FOUNDRY_BRONZE overrides."""
     return Path(

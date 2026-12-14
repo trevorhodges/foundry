@@ -58,6 +58,7 @@ def main(argv: list[str] | None = None) -> int:
     gr.add_argument("--port", type=int, default=8765)
 
     args = ap.parse_args(argv)
+    config.load_env_file()
     parser = parser_for(args.vendor)
     store = SilverStore(config.silver_root())
 
