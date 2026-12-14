@@ -27,7 +27,7 @@ from typing import Any, Literal, Optional
 
 from pydantic import BaseModel, Field
 
-PROMPT_VERSION = "enrich-3"  # the default prompt; others are in PROMPTS
+PROMPT_VERSION = "enrich-4"  # the default prompt; others are in PROMPTS
 DEFAULT_MODEL = "anthropic:claude-opus-5-5"
 
 # USD per million tokens: (input, cached input, output). Anthropic cache writes
