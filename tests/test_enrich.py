@@ -160,10 +160,11 @@ def test_the_input_key_follows_what_the_model_sees():
 # -- the run over silver and bronze
 
 
-class FakeEnricher:
-    model = "fake-model"
+class FakeEnricher(enrich.Enricher):
+    provider = "fake"
 
     def __init__(self, fail_first=False):
+        super().__init__("fake-model")
         self.calls = 0
         self.fail_first = fail_first
 
@@ -265,3 +266,18 @@ def test_enrich_reads_bronze_images_caches_and_retries_failures(stores):
     assert rec.missing_images == [product["images"][-1]["sourceUrl"]]
     assert len(rec.product["images"]) == len(product["images"]) - 1
     assert rec.gate == []  # passes the publish stage
+
+
+def test_cost_from_usage():
+    usage = {
+        "model": "claude-opus-5-5",
+        "input_tokens": 1_000_000,
+        "output_tokens": 100_000,
+        "cached_input_tokens": 1_000_000,
+    }
+    assert enrich.cost(usage) == pytest.approx(4.0 + 2.0 + 0.2)
+    assert (
+        enrich.cost({"model": "gpt-6.3-astra-2026-12-11", "output_tokens": 1_000_000})
+        == 40.0
+    )
+    assert enrich.cost({"model": "mystery"}) is None

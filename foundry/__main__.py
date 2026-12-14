@@ -34,7 +34,8 @@ def main(argv: list[str] | None = None) -> int:
     en.add_argument("--limit", type=int, help="at most this many model calls")
     en.add_argument("--only", action="append", help="product id or url_key")
     en.add_argument("--workers", type=int, default=4)
-    en.add_argument("--model", default=None, help="default: enrich.DEFAULT_MODEL")
+    en.add_argument("--model", default=None, help="provider:model; default Opus 5.5")
+    en.add_argument("--prompt", default=None, help="a prompt in enrich.PROMPTS")
     en.add_argument("--effort", default="high")
 
     ee = sub.add_parser(
@@ -42,7 +43,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     ee.add_argument("--limit", type=int)
     ee.add_argument("--workers", type=int, default=4)
-    ee.add_argument("--model", default=None, help="default: enrich.DEFAULT_MODEL")
+    ee.add_argument("--model", default=None, help="provider:model; default Opus 5.5")
+    ee.add_argument("--prompt", default=None, help="a prompt in enrich.PROMPTS")
     ee.add_argument("--effort", default="high")
     ee.add_argument("--show", action="store_true", help="per product: answer vs label")
 
@@ -150,7 +152,11 @@ def _enrich(args, store: SilverStore, parser_version: str) -> int:
     from foundry.images import BronzeImages
     from foundry.normalize import step_version
 
-    enricher = enrich.ClaudeEnricher(args.model or enrich.DEFAULT_MODEL, args.effort)
+    enricher = enrich.enricher_for(
+        args.model or enrich.DEFAULT_MODEL,
+        args.prompt or enrich.PROMPT_VERSION,
+        args.effort,
+    )
     run = enrich_vendor(
         store,
         GoldStore(config.gold_root()),
@@ -166,7 +172,7 @@ def _enrich(args, store: SilverStore, parser_version: str) -> int:
     )
     total = run.enriched + run.cached
     print(
-        f"{enricher.model} ({enrich.PROMPT_VERSION}): enriched {run.enriched}, "
+        f"{enricher.label}: enriched {run.enriched}, "
         f"cached {run.cached}, failed {run.failed}, without images {run.no_images}"
     )
     print(f"publish gate: {run.passed} of {total} pass")
@@ -179,7 +185,11 @@ def _enrich(args, store: SilverStore, parser_version: str) -> int:
 def _enrich_eval(args) -> int:
     from foundry import enrich, enrich_eval
 
-    enricher = enrich.ClaudeEnricher(args.model or enrich.DEFAULT_MODEL, args.effort)
+    enricher = enrich.enricher_for(
+        args.model or enrich.DEFAULT_MODEL,
+        args.prompt or enrich.PROMPT_VERSION,
+        args.effort,
+    )
     scores, details, usage = enrich_eval.run(
         config.testdata_root(),
         config.gold_root() / "enrich-eval",
@@ -215,10 +225,8 @@ def _enrich_eval(args) -> int:
             wrong = [(a, b) for a, b in s["roles"] if a != b]
             if wrong:
                 print("  roles wrong (label, got):", wrong)
-    print(enrich_eval.summarise(scores))
-    print(
-        f"{enricher.model} ({enrich.PROMPT_VERSION}, effort {args.effort}); tokens: {usage}"
-    )
+    print(enricher.label)
+    print(enrich_eval.summarise(scores, usage["calls"]))
     return 0
 
 

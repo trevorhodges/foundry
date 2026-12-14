@@ -60,7 +60,7 @@ def to_input(product: dict, testdata: Path) -> enrich.EnrichInput:
 def answer_for(
     enricher, inp: enrich.EnrichInput, cache: Path
 ) -> tuple[Optional[dict], dict]:
-    key = inp.key(enricher.model)
+    key = enricher.key(inp)
     path = cache / f"{key}.json"
     if path.exists():
         saved = json.loads(path.read_text())
@@ -157,9 +157,20 @@ def _delta_line(scores: list[dict]) -> str:
     return f"main part colour difference (delta E): median {d[len(d) // 2]:.1f}; under 10: {within:.0%}"
 
 
-def summarise(scores: list[dict]) -> str:
+def summarise(scores: list[dict], usages: list[dict] | None = None) -> str:
     n = len(scores)
     lines = [f"{n} products"]
+    if usages:
+        costs = [enrich.cost(u) for u in usages]
+        priced = [c for c in costs if c is not None]
+        secs = [u.get("seconds") for u in usages if u.get("seconds")]
+        if priced:
+            lines.append(
+                f"cost: ${sum(priced):.2f} (${sum(priced) / len(priced):.4f} a product; "
+                f"951 products ~${951 * sum(priced) / len(priced):.0f})"
+            )
+        if secs:
+            lines.append(f"time: {sum(secs) / len(secs):.1f}s a product (one call)")
     pairs = [p for s in scores for p in s["roles"]]
     right = sum(1 for a, b in pairs if a == b)
     lines.append(
@@ -203,6 +214,7 @@ def run(
 ) -> tuple[list[dict], list[dict], dict]:
     products = load_products(testdata)[:limit]
     usage_total: Counter = Counter()
+    details_usage: list[dict] = []
 
     def one(product):
         inp = to_input(product, testdata)
@@ -229,6 +241,7 @@ def run(
         usage_total.update({k: v for k, v in usage.items() if isinstance(v, int)})
         if got is None:
             continue
+        details_usage.append(usage)
         s = score(product, got)
         s["id"] = product["id"]
         scores.append(s)
@@ -239,4 +252,4 @@ def run(
                 "label": {k: product.get(k) for k in LABELS},
             }
         )
-    return scores, details, dict(usage_total)
+    return scores, details, {"total": dict(usage_total), "calls": details_usage}

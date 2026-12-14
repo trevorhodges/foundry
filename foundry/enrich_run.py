@@ -163,7 +163,7 @@ def enrich_vendor(
         ]
     todo, records = [], []
     for w in work:
-        key = w.input.key(enricher.model)
+        key = enricher.key(w.input)
         saved = gold.get(vendor, w.normalized.source.url_key, key)
         if saved is not None and saved.error is None:
             run.cached += 1
@@ -182,7 +182,7 @@ def enrich_vendor(
             url_key=w.normalized.source.url_key,
             product_id=w.normalized.product["id"],
             input_key=key,
-            prompt_version=enrich.PROMPT_VERSION,
+            prompt_version=enricher.prompt,
             model=enricher.model,
             missing_images=w.missing,
         )

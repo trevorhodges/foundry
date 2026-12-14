@@ -27,8 +27,17 @@ from typing import Any, Literal, Optional
 
 from pydantic import BaseModel, Field
 
-PROMPT_VERSION = "enrich-3"
-DEFAULT_MODEL = "claude-opus-5-5"
+PROMPT_VERSION = "enrich-3"  # the default prompt; others are in PROMPTS
+DEFAULT_MODEL = "anthropic:claude-opus-5-5"
+
+# USD per million tokens: (input, cached input, output). Anthropic cache writes
+# cost 1.25x input. Opus and Sonnet: Anthropic's list prices. GPT-6.3 Astra:
+# third-party listings (2026-12-13), not confirmed on OpenAI's pricing page.
+PRICES = {
+    "claude-opus-5-5": (4.00, 0.20, 20.00),
+    "claude-sonnet-5-5": (2.00, 0.10, 10.00),
+    "gpt-6.3-astra": (8.00, 0.40, 40.00),
+}
 ROLES = ("lifestyle", "product", "detail", "swatch", "dimensions", "other")
 MAIN_ROLES = ("lifestyle", "product")
 MAX_SIDE = 768  # pixels: enough for roles, styles and colours, a quarter of the cost
@@ -91,8 +100,17 @@ class Answer(BaseModel):
 
 # -- the prompt, built from the vocabulary
 
+PARTS_RULES = {
+    "v3": "A part covers at least\nabout 5% of the visible surface; hardware (pulls, knobs, hinges, casters, glides,\nbrackets, lift or swivel mechanisms) is never a part.",
+    "v4": "Visible legs, feet, bases\nand frames are parts however small. Hardware (pulls, knobs, hinges, casters,\nglides, brackets, lift or swivel mechanisms) is never a part, and neither are\naccessories sold with it (pillows, throws, mirrors of a bedroom set's dresser\nare part of the dresser only if attached).",
+}
+STYLE_RULES = {
+    "v3": "Styles: rate every style the piece clearly shows, 0 to 1, best first; usually 1 to 3.\nA confidence of 0.5 or more means a shopper looking for that style would accept it.\nLeave out styles it doesn't show.",
+    "v5": "Styles: first decide the one style an interior designer would name for this piece;\nit gets the highest confidence (0.6 to 0.9). Then add up to two more only if the\npiece clearly shows them too, each lower (0.3 to 0.6). A confidence of 0.5 or more\nmeans a shopper looking for that style would accept it. Leave out styles it\ndoesn't show; plain pieces often fit modern, contemporary or transitional.",
+}
 
-def system_prompt() -> str:
+
+def _prompt(parts_rule: str = "v3", style_rule: str = "v3") -> str:
     from furnish_common.colors import vocabulary
 
     v = vocabulary()
@@ -115,15 +133,11 @@ Image roles, one per numbered image:
 - dimensions: a drawing or photo with measurements marked.
 - other: anything else (logos, certificates, text panels, packaging).
 
-Styles: rate every style the piece clearly shows, 0 to 1, best first; usually 1 to 3.
-A confidence of 0.5 or more means a shopper looking for that style would accept it.
-Leave out styles it doesn't show.
+{STYLE_RULES[style_rule]}
 {styles}
 
 Colour: split the piece into its visible parts as a shopper sees them (often one
-"whole" part, or upholstery plus legs, or top plus base). A part covers at least
-about 5% of the visible surface; hardware (pulls, knobs, hinges, casters, glides,
-brackets, lift or swivel mechanisms) is never a part. For each, the colour of
+"whole" part, or upholstery plus legs, or top plus base). {PARTS_RULES[parts_rule]} For each, the colour of
 the material itself under neutral light, as #RRGGBB, ignoring shadows, highlights
 and the room's lighting; coverage is the part's share of the visible surface (they
 add up to at most 1). Describe the variant the photos show. finish_name is the
@@ -147,6 +161,20 @@ Furniture type and rooms only when the request says they are unknown:
 types: {types}
 rooms: {rooms}
 """
+
+
+PROMPTS = {
+    "enrich-3": lambda: _prompt("v3", "v3"),
+    # Visible legs, feet and bases are parts however small (the labels count
+    # them; the 5% rule made GPT-6.3 Astra leave sofa legs out)
+    "enrich-4": lambda: _prompt("v4", "v3"),
+    # enrich-4 plus a calibrated primary style
+    "enrich-5": lambda: _prompt("v4", "v5"),
+}
+
+
+def system_prompt(name: str = PROMPT_VERSION) -> str:
+    return PROMPTS[name]()
 
 
 # -- input
@@ -174,8 +202,11 @@ class EnrichInput:
         parts += [f"{k} {v}" for k, v in self.specs.items()]
         return " ".join(parts)
 
-    def key(self, model: str) -> str:
-        """The input hash: what the model sees, plus prompt version and model."""
+    def key(
+        self, model: str, prompt: str = PROMPT_VERSION, effort: str = "high"
+    ) -> str:
+        """The input hash: what the model sees, plus prompt version, model (the
+        bare name) and effort (only when not the default, so older keys hold)."""
         p = self.product
         facts = {
             "name": p.get("name"),
@@ -188,9 +219,11 @@ class EnrichInput:
             "images": [
                 i.sha256 or hashlib.sha256(i.data).hexdigest() for i in self.images
             ],
-            "prompt": PROMPT_VERSION,
-            "model": model,
+            "prompt": prompt,
+            "model": model.split(":", 1)[-1],
         }
+        if effort != "high":
+            facts["effort"] = effort
         blob = json.dumps(facts, sort_keys=True).encode()
         return hashlib.sha256(blob).hexdigest()[:24]
 
@@ -214,7 +247,9 @@ def downscale(data: bytes, max_side: int = MAX_SIDE) -> bytes:
         return out.getvalue()
 
 
-def user_content(inp: EnrichInput) -> list[dict]:
+def message_parts(inp: EnrichInput) -> list[tuple[str, Any]]:
+    """What the model is shown, provider-neutral: ("text", str) and ("image",
+    downscaled JPEG bytes), in order."""
     p = inp.product
     lines = [f"Product: {p.get('name')}"]
     if p.get("brand"):
@@ -237,35 +272,90 @@ def user_content(inp: EnrichInput) -> list[dict]:
         lines.append(f"Description: {description[:4000]}")
     shown = inp.images[:MAX_IMAGES]
     lines.append(f"\n{len(shown)} images follow, numbered from 0.")
-    content: list[dict] = [{"type": "text", "text": "\n".join(lines)}]
+    parts: list[tuple[str, Any]] = [("text", "\n".join(lines))]
     for i, image in enumerate(shown):
-        content.append({"type": "text", "text": f"Image {i}:"})
-        content.append(
-            {
+        parts.append(("text", f"Image {i}:"))
+        parts.append(("image", downscale(image.data)))
+    return parts
+
+
+def cost(usage: dict) -> Optional[float]:
+    """What a call cost in USD, from its recorded usage; None if unpriced."""
+    price = PRICES.get((usage.get("model") or "").split(":")[-1])
+    if price is None:
+        for name, p in PRICES.items():  # dated model names (gpt-6.3-astra-2026...)
+            if (usage.get("model") or "").startswith(name):
+                price = p
+    if price is None:
+        return None
+    fresh, cached, out = price
+    read = usage.get("cached_input_tokens", usage.get("cache_read_input_tokens", 0))
+    written = usage.get("cache_write_input_tokens", 0)
+    return (
+        usage.get("input_tokens", 0) * fresh
+        + (read or 0) * cached
+        + (written or 0) * fresh * 1.25
+        + usage.get("output_tokens", 0) * out
+    ) / 1e6
+
+
+# -- the models
+
+
+class Enricher:
+    """One model, prompt and effort. ``ask`` returns the checked-schema answer
+    and usage: input_tokens (not cached), cached_input_tokens, output_tokens,
+    seconds."""
+
+    provider = ""
+
+    def __init__(self, model: str, prompt: str = PROMPT_VERSION, effort: str = "high"):
+        if prompt not in PROMPTS:
+            raise ValueError(f"unknown prompt {prompt!r}: {sorted(PROMPTS)}")
+        self.model = model
+        self.prompt = prompt
+        self.effort = effort
+        self._system = system_prompt(prompt)
+
+    @property
+    def label(self) -> str:
+        return f"{self.provider}:{self.model} {self.prompt} effort {self.effort}"
+
+    def key(self, inp: EnrichInput) -> str:
+        return inp.key(self.model, self.prompt, self.effort)
+
+    def ask(self, inp: EnrichInput) -> tuple[Answer, dict]:
+        raise NotImplementedError
+
+
+class ClaudeEnricher(Enricher):
+    provider = "anthropic"
+
+    def __init__(
+        self, model: str = "claude-opus-5-5", prompt=PROMPT_VERSION, effort="high"
+    ):
+        import anthropic
+
+        super().__init__(model, prompt, effort)
+        self.client = anthropic.Anthropic()
+
+    def ask(self, inp: EnrichInput) -> tuple[Answer, dict]:
+        import time
+
+        content = [
+            {"type": "text", "text": v}
+            if kind == "text"
+            else {
                 "type": "image",
                 "source": {
                     "type": "base64",
                     "media_type": "image/jpeg",
-                    "data": base64.b64encode(downscale(image.data)).decode(),
+                    "data": base64.b64encode(v).decode(),
                 },
             }
-        )
-    return content
-
-
-# -- the model
-
-
-class ClaudeEnricher:
-    def __init__(self, model: str = DEFAULT_MODEL, effort: str = "high"):
-        import anthropic
-
-        self.model = model
-        self.effort = effort
-        self.client = anthropic.Anthropic()
-        self._system = system_prompt()
-
-    def ask(self, inp: EnrichInput) -> tuple[Answer, dict]:
+            for kind, v in message_parts(inp)
+        ]
+        start = time.monotonic()
         response = self.client.beta.messages.parse(
             model=self.model,
             max_tokens=16000,
@@ -279,7 +369,7 @@ class ClaudeEnricher:
                     "cache_control": {"type": "ephemeral"},
                 }
             ],
-            messages=[{"role": "user", "content": user_content(inp)}],
+            messages=[{"role": "user", "content": content}],
             output_format=Answer,
         )
         if response.stop_reason == "refusal":
@@ -290,9 +380,71 @@ class ClaudeEnricher:
         return response.parsed_output, {
             "model": response.model,
             "input_tokens": u.input_tokens,
+            "cached_input_tokens": u.cache_read_input_tokens or 0,
+            "cache_write_input_tokens": u.cache_creation_input_tokens or 0,
             "output_tokens": u.output_tokens,
-            "cache_read_input_tokens": u.cache_read_input_tokens,
+            "seconds": round(time.monotonic() - start, 1),
         }
+
+
+class OpenAIEnricher(Enricher):
+    provider = "openai"
+
+    def __init__(
+        self, model: str = "gpt-6.3-astra", prompt=PROMPT_VERSION, effort="high"
+    ):
+        import openai
+
+        super().__init__(model, prompt, effort)
+        self.client = openai.OpenAI()
+
+    def ask(self, inp: EnrichInput) -> tuple[Answer, dict]:
+        import time
+
+        content = [
+            {"type": "input_text", "text": v}
+            if kind == "text"
+            else {
+                "type": "input_image",
+                "image_url": "data:image/jpeg;base64," + base64.b64encode(v).decode(),
+                "detail": "high",
+            }
+            for kind, v in message_parts(inp)
+        ]
+        start = time.monotonic()
+        response = self.client.responses.parse(
+            model=self.model,
+            instructions=self._system,
+            input=[{"role": "user", "content": content}],
+            text_format=Answer,
+            reasoning={"effort": self.effort},
+            max_output_tokens=16000,
+            prompt_cache_key=f"foundry-enrich-{self.prompt}",
+        )
+        if response.output_parsed is None:
+            raise RuntimeError(f"no parsable answer ({response.status})")
+        u = response.usage
+        cached = u.input_tokens_details.cached_tokens if u.input_tokens_details else 0
+        return response.output_parsed, {
+            "model": response.model,
+            "input_tokens": u.input_tokens - cached,
+            "cached_input_tokens": cached,
+            "output_tokens": u.output_tokens,
+            "seconds": round(time.monotonic() - start, 1),
+        }
+
+
+def enricher_for(
+    spec: str, prompt: str = PROMPT_VERSION, effort: str = "high"
+) -> Enricher:
+    """ "anthropic:claude-opus-5-5", "openai:gpt-6.3-astra", or a bare model name."""
+    provider, _, model = spec.rpartition(":")
+    provider = provider or ("openai" if model.startswith(("gpt", "o")) else "anthropic")
+    if provider == "anthropic":
+        return ClaudeEnricher(model, prompt, effort)
+    if provider == "openai":
+        return OpenAIEnricher(model, prompt, effort)
+    raise ValueError(f"unknown provider in {spec!r}")
 
 
 # -- checking the answer and merging it
