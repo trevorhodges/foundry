@@ -26,7 +26,7 @@ from foundry.normalize.common import (
 )
 from foundry.records import VendorRecord
 
-VERSION = "costco-normalize-2"
+VERSION = "costco-normalize-3"
 
 
 @dataclass(frozen=True)
@@ -90,7 +90,7 @@ CATEGORIES: dict[str, Category] = {
         "cabinet", "living-room", also=("tv-stand", "sideboard", "bookcase")
     ),
     "TV Stands & Entertainment Centers": _c("tv-stand", "living-room"),
-    "Living Room Sets": _c(None, "living-room"),
+    "Living Room Sets": _c("living-room-set", "living-room"),
     "Fireplaces and Stoves": _c(
         None,
         "living-room",
@@ -103,6 +103,7 @@ CATEGORIES: dict[str, Category] = {
     "Kitchen & Dining Room Tables": _c("dining-table", "dining"),
     "Kitchen & Dining Chairs": _c("dining-chair", "dining"),
     "Bar Stools & Counter Stools": _c("bar-stool", "dining"),
+    "Kitchen Islands & Carts": _c("kitchen-island", "dining"),
     "Bar & Wine Cabinets": _c(
         "cabinet", ("dining", "living-room"), also=("sideboard",)
     ),
@@ -135,8 +136,21 @@ CATEGORIES: dict[str, Category] = {
         ),
         words={"bench": "outdoor-bench"},
     ),
+    "Commercial Outdoor Patio Furniture": _c(
+        None,
+        "outdoor",
+        also=(
+            "adirondack-chair",
+            "outdoor-lounge-chair",
+            "outdoor-dining-chair",
+            "outdoor-dining-table",
+            "outdoor-bench",
+            "bar-stool",
+        ),
+        words={"rocking chair": "outdoor-lounge-chair", "bench": "outdoor-bench"},
+    ),
     "Deck Boxes & Outdoor Storage Boxes": _c("deck-box", "outdoor"),
-    "Outdoor Bar Stools & Small Space Seating": _c(
+    "Outdoor Bar Stools & Small Space Sets": _c(
         "bar-stool", "outdoor", also=("patio-seating-set",)
     ),
     "Fire Pits & Fire Pit Tables": _c(
@@ -150,7 +164,7 @@ CATEGORIES: dict[str, Category] = {
     ),
     "Storage & Garage Cabinets": _c("cabinet", "garage"),
     "Bathroom Hardware": _c(
-        None, "bathroom", also=("bathroom-cabinet",), title_decides=True
+        None, "bathroom", also=("bathroom-cabinet", "bench"), title_decides=True
     ),
     "Bathroom Mirrors & Medicine Cabinets": _c(
         None, "bathroom", also=("bathroom-cabinet",), title_decides=True
@@ -180,6 +194,7 @@ OUTSIDE = {
 }
 # ...and parts of a furniture department that hold none
 OUTSIDE_PATHS = {
+    ("Furniture", "Kitchen & Dining Room Furniture", "Folding Tables & Chairs"),
     ("Patio, Lawn & Garden", "Lawn Care & Gardening Supplies"),
     ("Patio, Lawn & Garden", "Plants, Bulbs & Seeds"),
     ("Patio, Lawn & Garden", "Landscaping"),
@@ -189,12 +204,13 @@ OUTSIDE_PATHS = {
     (
         "Patio, Lawn & Garden",
         "Patio & Outdoor Furniture",
-        "Outdoor Patio Umbrellas & Sun Shades",
+        "Outdoor Patio Umbrellas & Sun Shade Sails",
     ),
 }
 
 SET_TYPES = {
     "bedroom-set",
+    "living-room-set",
     "dining-set",
     "patio-seating-set",
     "patio-dining-set",
@@ -207,6 +223,7 @@ PRIMARY_PIECE = {
     "dining-set": ("Table", "Dining Table"),
     "patio-dining-set": ("Table", "Dining Table"),
     "office-set": ("Desk",),
+    "living-room-set": ("Sofa",),
     "occasional-table-set": ("Coffee Table", "End Table", "Table"),
 }
 # A single item's spec-row piece names, by type
@@ -231,6 +248,7 @@ PIECE_NAMES = {
     "desk": ("Desk",),
     "standing-desk": ("Desk",),
     "tv-stand": ("Media Console", "TV Stand", "Console"),
+    "kitchen-island": ("Island", "Kitchen Island", "Cart"),
 }
 
 

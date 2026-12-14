@@ -118,10 +118,10 @@ the record doesn't support: use null (or an empty list).
 
 Scope (`in_scope`): Furnish lists furniture people tell apart by looking at it:
 indoor and outdoor furniture, including gaming chairs, game tables (foosball,
-air hockey, pool), garage storage cabinets, bathroom cabinets and vanities,
+air hockey, pool), kitchen islands and carts, garage storage cabinets, bathroom cabinets and vanities,
 picnic tables, outdoor fire tables and deck boxes. Out of scope: mattresses
 (air beds included), bedding, cushions, umbrellas, camping and beach chairs,
-camping and tailgate tables, decor, hardware (knobs, pulls), step stools and
+camping and tailgate tables, folding chairs and folding tables, decor, hardware (knobs, pulls), step stools and
 ladders, and anything that isn't furniture. The retailer's department is
 evidence, not the answer: furniture is sometimes filed elsewhere.
 
@@ -132,8 +132,8 @@ Fields:
 - collection: the product line or series name when the title or text names one
   ("Tablero", "Mellina"); null otherwise.
 - furniture_type: the one vocabulary type that best describes what is sold; a
-  set gets the set type (bedroom-set, dining-set, patio-seating-set,
-  patio-dining-set, occasional-table-set, office-set). What is sold in the
+  set gets the set type (bedroom-set, living-room-set, dining-set,
+  patio-seating-set, patio-dining-set, occasional-table-set, office-set). What is sold in the
   selected variant decides: a bed sold together with other furniture
   (nightstands, dressers, storage or shelving units) is a bedroom-set; a page
   where the selected variant is one piece gets that piece's type. Null if out
