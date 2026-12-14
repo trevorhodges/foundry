@@ -69,6 +69,11 @@ def test_outdoor_titles_name_the_outdoor_kind_and_sets_stay_sets():
     assert kind(tables, "Emmerson Outdoor Coffee Table") == "outdoor-side-table"
     sets = ["Outdoor", "Patio Dining Sets"]
     assert kind(sets, "Portside Dining Table & Porto Chairs Set") == "patio-dining-set"
+    chairs = ["Outdoor", "Outdoor Chairs & Chaises"]
+    assert kind(chairs, "Kostas Wicker Outdoor Single Chaise") == "chaise-lounge"
+    assert kind(chairs, "Kostas Wicker Outdoor Lounge Chair") == "outdoor-lounge-chair"
+    sofas = ["Outdoor", "Outdoor Sectional Sofas"]
+    assert kind(sofas, "Kostas 3-Piece Chaise Sectional") == "outdoor-sofa"
     byo = ["Outdoor", "Build Your Own Sectionals"]
     assert kind(byo, "Huntington Outdoor Sectional Components") == "outdoor-sofa"
 

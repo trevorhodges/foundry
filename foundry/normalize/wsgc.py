@@ -16,7 +16,7 @@ from foundry.normalize.common import colour_variants, pounds, types_in
 from foundry.normalize.costco import Category, Decision, _c
 from foundry.records import VendorRecord
 
-VERSION = "wsgc-normalize-2"
+VERSION = "wsgc-normalize-3"
 
 ANY = "*"  # the title names the type, any furniture type
 LIVING, BED, DINING, OFFICE = "living-room", "bedroom", "dining", "home-office"
@@ -213,6 +213,12 @@ def classify(record: VendorRecord) -> Decision:
     named = types_in(record.title or "")
     if path[0] == "Outdoor" or category.rooms == (OUT,):
         named = list(dict.fromkeys(OUTDOOR_KIND.get(t, t) for t in named))
+        # "Single Chaise", "Chaise with Wheels": a chaise lounge, unless it is
+        # a sectional's or sofa's chaise end
+        if re.search(r"\bchaises?\b", record.title or "", re.I) and not (
+            {"outdoor-sofa", "patio-seating-set"} & set(named)
+        ):
+            named = ["chaise-lounge", *named]
     if category.type in SET_TYPES:
         named = []  # "Table & Chairs Set": the set, whatever pieces it names
     if ANY not in category.also:
