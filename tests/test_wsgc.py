@@ -36,13 +36,16 @@ def test_a_product_group_keeps_its_variants_colours_and_images():
     assert r.offer.price == "449.00"
 
 
-def test_an_aggregate_offer_gives_the_low_price_and_keeps_the_range():
+def test_an_aggregate_offer_gives_the_low_price_and_no_price_rows():
     r = parse("westelm", "aggregate_offer")
     assert r.offer.price == "399.00"
-    assert [(s.name, s.value) for s in r.hidden_specs] == [
-        ("Price range", "399.00-1098.00")
-    ]
+    assert r.hidden_specs == []  # spec rows key Enrich's cache; prices mustn't
     assert len(r.variants) == 15
+
+
+def test_link_text_stays_out_of_dimension_values():
+    r = parse("westelm", "product_offers")
+    assert ("Weight capacity", "200 lbs.") in [(s.name, s.value) for s in r.specs]
 
 
 def test_only_the_first_dimensions_table_and_details_are_the_products():

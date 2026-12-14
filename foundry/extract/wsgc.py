@@ -35,7 +35,7 @@ from foundry.records import (
     VendorRecord,
 )
 
-PARSER_VERSION = "wsgc-1"
+PARSER_VERSION = "wsgc-2"
 
 _VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
          "meta", "source", "track", "wbr"}  # fmt: skip
@@ -140,6 +140,10 @@ def _offer_of(o: dict) -> Offer:
     )
 
 
+# Link text inside the dimensions table, not part of a value
+_LINKS = {"how to measure for delivery", "how to measure"}
+
+
 def _dimension_rows(text: str | None) -> list[Spec]:
     """'Overall:\\n24"diam. x 13"h\\nProduct weight:\\n46 lbs.' -> rows. A label
     is a line ending in ':'; its value is the lines up to the next label."""
@@ -150,7 +154,7 @@ def _dimension_rows(text: str | None) -> list[Spec]:
             if label and values:
                 rows.append(Spec(name=label, value=" ".join(values)))
             label, values = line[:-1].strip(), []
-        elif label:
+        elif label and line.casefold() not in _LINKS:
             values.append(line)
     if label and values:
         rows.append(Spec(name=label, value=" ".join(values)))
@@ -273,9 +277,9 @@ def parse(page: bytes, url: str) -> VendorRecord:
     )
     if not specs:
         warnings.append("no dimensions table")
-    hidden = []
-    if high is not None and low is not None and float(high) != float(low):
-        hidden.append(Spec(name="Price range", value=f"{_money(low)}-{_money(high)}"))
+    # No price range row: each variant has its price, and spec rows feed
+    # Enrich's cache key, which must not change with prices.
+    hidden: list[Spec] = []
 
     images = [
         Image(url=u, position=i) for i, u in enumerate(_images(product.get("image")))
