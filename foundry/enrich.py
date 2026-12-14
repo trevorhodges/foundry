@@ -280,7 +280,10 @@ def message_parts(inp: EnrichInput) -> list[tuple[str, Any]]:
 
 
 def cost(usage: dict) -> Optional[float]:
-    """What a call cost in USD, from its recorded usage; None if unpriced."""
+    """What a call cost in USD: as billed when recorded (OpenRouter), else from
+    the recorded usage and PRICES; None if unpriced."""
+    if usage.get("cost_usd") is not None:
+        return float(usage["cost_usd"])
     price = PRICES.get((usage.get("model") or "").split(":")[-1])
     if price is None:
         for name, p in PRICES.items():  # dated model names (gpt-6.3-astra-2026...)
@@ -434,10 +437,98 @@ class OpenAIEnricher(Enricher):
         }
 
 
+class OpenRouterEnricher(Enricher):
+    """A model through OpenRouter, pinned to one provider endpoint: no fallbacks,
+    and only endpoints that honour every parameter (the JSON schema included).
+    Records the provider that served each call and what OpenRouter billed."""
+
+    provider = "openrouter"
+
+    def __init__(self, model: str, route: str, prompt=PROMPT_VERSION, effort="high"):
+        import os
+
+        import openai
+
+        super().__init__(model, prompt, effort)
+        self.route = route
+        self.client = openai.OpenAI(
+            base_url="https://openrouter.ai/api/v1",
+            api_key=os.environ["OPENROUTER_API_KEY"],
+        )
+
+    @property
+    def label(self) -> str:
+        return (
+            f"openrouter:{self.model}@{self.route} {self.prompt} effort {self.effort}"
+        )
+
+    def key(self, inp: EnrichInput) -> str:
+        return inp.key(f"{self.model}@{self.route}", self.prompt, self.effort)
+
+    def ask(self, inp: EnrichInput) -> tuple[Answer, dict]:
+        import time
+
+        content = [
+            {"type": "text", "text": v}
+            if kind == "text"
+            else {
+                "type": "image_url",
+                "image_url": {
+                    "url": "data:image/jpeg;base64," + base64.b64encode(v).decode()
+                },
+            }
+            for kind, v in message_parts(inp)
+        ]
+        start = time.monotonic()
+        response = self.client.chat.completions.parse(
+            model=self.model,
+            messages=[
+                {"role": "system", "content": self._system},
+                {"role": "user", "content": content},
+            ],
+            response_format=Answer,
+            max_tokens=16000,
+            extra_body={
+                "provider": {
+                    "order": [self.route],
+                    "allow_fallbacks": False,
+                    "require_parameters": True,
+                },
+                "reasoning": {"effort": self.effort},
+                "usage": {"include": True},
+            },
+        )
+        choice = response.choices[0]
+        parsed = choice.message.parsed
+        if parsed is None:
+            text = (choice.message.content or choice.message.refusal or "")[:200]
+            raise RuntimeError(f"no parsable answer ({choice.finish_reason}): {text}")
+        u = response.usage
+        extra = response.model_extra or {}
+        details = u.prompt_tokens_details
+        cached = (details.cached_tokens or 0) if details else 0
+        return parsed, {
+            "model": response.model,
+            "served_by": extra.get("provider"),
+            "input_tokens": u.prompt_tokens - cached,
+            "cached_input_tokens": cached,
+            "output_tokens": u.completion_tokens,
+            "cost_usd": (u.model_extra or {}).get("cost"),
+            "seconds": round(time.monotonic() - start, 1),
+        }
+
+
 def enricher_for(
     spec: str, prompt: str = PROMPT_VERSION, effort: str = "high"
 ) -> Enricher:
-    """ "anthropic:claude-opus-5-5", "openai:gpt-6.3-astra", or a bare model name."""
+    """ "anthropic:claude-opus-5-5", "openai:gpt-6.3-astra", a bare model name, or
+    "openrouter:<model>@<provider endpoint>" (the endpoint is required: quality
+    varies by provider, so it is always pinned)."""
+    if spec.startswith("openrouter:"):
+        model, at, route = spec.removeprefix("openrouter:").partition("@")
+        if not at or not route:
+            raise ValueError("openrouter models need a pinned provider: model@provider")
+        return OpenRouterEnricher(model, route, prompt, effort)
     provider, _, model = spec.rpartition(":")
     provider = provider or ("openai" if model.startswith(("gpt", "o")) else "anthropic")
     if provider == "anthropic":
