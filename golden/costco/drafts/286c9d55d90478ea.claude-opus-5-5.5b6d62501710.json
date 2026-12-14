@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "5b6d62501710",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 550,
+  "output_tokens": 722,
+  "cache_read_input_tokens": 3442
+ },
+ "answer": {
+  "notes": "Collection 'Sandia' is inferred from the title as the series name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth. No original price is shown.",
+  "in_scope": true,
+  "name": "Sandia Leather Power Recliner with Power Headrest",
+  "brand": "Cheers",
+  "collection": "Sandia",
+  "furniture_type": "recliner",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 699.99,
+  "original_price": null,
+  "width_in": 42.5,
+  "depth_in": 42.0,
+  "height_in": 42.5,
+  "measured_piece": null,
+  "weight_lb": 157.6,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Sandia Leather Power Recliner with Power Headrest"
+   },
+   {
+    "field": "brand",
+    "quote": "Cheers"
+   },
+   {
+    "field": "collection",
+    "quote": "Sandia Leather Power Recliner"
+   },
+   {
+    "field": "price",
+    "quote": "699.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "W x L x H: 42.5 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "x 42 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "42 in. x 42.5 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Chair Weight: 157.6 lb."
+   }
+  ]
+ }
+}

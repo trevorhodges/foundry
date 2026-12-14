@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Jordie Leather Pedestal Recliner",
      "evidence": "Jordie Leather Pedestal Recliner",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Jordie Leather Pedestal Recliner",
      "evidence": "Jordie Leather Pedestal Recliner",
      "evidence_found": true,
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -63,16 +63,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Jordie",
-     "evidence": "Jordie Pushback Recliner",
+     "evidence": "Jordie Leather Pedestal Recliner",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Jordie",
      "evidence": "Jordie",
      "evidence_found": true,
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "recliner",
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "recliner",
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 299.97,
      "evidence": "299.97 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 299.97,
      "evidence": "299.97 USD",
      "evidence_found": true,
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -154,16 +154,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 36.0,
-     "evidence": "36” L",
+     "evidence": "36” L × 29.5” W × 41.1” H",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 36.0,
      "evidence": "36” L",
      "evidence_found": true,
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 29.5,
      "evidence": "29.5” W",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 29.5,
      "evidence": "29.5” W",
      "evidence_found": true,
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 41.1,
      "evidence": "41.1” H",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 41.1,
      "evidence": "41.1” H",
      "evidence_found": true,
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -212,11 +212,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -229,14 +229,14 @@
      "value": 87.0,
      "evidence": "Weight: 87 lbs.",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 87.0,
      "evidence": "Weight: 87 lbs.",
      "evidence_found": true,
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   },
@@ -265,7 +265,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+     "reasoning": "Brand field is blank, so brand is null (manufacturer field ignored). 'Jordie' is treated as the collection or model name; this is a judgment call. Dimensions are given as 36 L × 29.5 W, so the longer measure (36) is width_in and 29.5 is depth_in."
     },
     {
      "source": "gpt-6.3-astra",
@@ -279,7 +279,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+     "reasoning": "The brand field is blank. Following the L × W rule, the longer horizontal measurement is recorded as width and the shorter as depth."
     }
    ]
   }

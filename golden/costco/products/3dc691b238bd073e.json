@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": false,
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra",
@@ -29,7 +29,7 @@
      "source": "claude-opus-5-5",
      "evidence": "Licensed 5-piece Twin Bed Set, Minnie Mouse",
      "evidence_found": true,
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -41,7 +41,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -53,7 +53,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -65,7 +65,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -79,7 +79,7 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra",
@@ -92,7 +92,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -104,7 +104,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -116,7 +116,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -128,7 +128,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -140,7 +140,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -152,7 +152,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -164,7 +164,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -178,7 +178,7 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra",

@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence_found": true,
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -52,34 +52,34 @@
      "value": "NewAge",
      "evidence": "Brand field: NewAge",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "NewAge",
      "evidence": "Brand field: NewAge",
      "evidence_found": true,
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
   "collection": {
-   "value": "Pro 3.0 Series",
-   "status": "agreed",
+   "value": "Pro 3.0",
+   "status": "disputed",
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "value": "Pro 3.0 Series",
+     "value": "Pro 3.0",
      "evidence": "Pro 3.0 Series",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Pro 3.0 Series",
      "evidence": "Pro 3.0 Series",
      "evidence_found": true,
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -90,36 +90,39 @@
     {
      "source": "claude-opus-5-5",
      "value": "cabinet",
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "cabinet",
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
   "rooms": {
    "value": [
-    "outdoor"
+    "garage"
    ],
-   "status": "disputed",
+   "status": "verified",
    "proposals": [
     {
      "source": "claude-opus-5-5",
      "value": [
-      "outdoor"
+      "garage"
      ],
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
-      "home-office"
+      "garage"
      ],
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
-   ]
+   ],
+   "verified_by": "review",
+   "verified_at": "2026-12-14T03:14:25+00:00",
+   "note": "Garage room added in vocabulary 6 (owner)"
   },
   "price": {
    "value": 5999.99,
@@ -130,14 +133,14 @@
      "value": 5999.99,
      "evidence": "5999.99 USD",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 5999.99,
-     "evidence": "5999.99 USD",
+     "evidence": "Price: 5999.99 USD",
      "evidence_found": true,
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -146,11 +149,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -159,11 +162,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -172,11 +175,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -185,11 +188,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -198,11 +201,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
@@ -211,88 +214,56 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
    ]
   },
   "colour_variants": {
    "value": [
     {
-     "name": "Black with Stainless Steel Top",
+     "name": "Black",
      "family": "black"
     },
     {
-     "name": "White with Stainless Steel Top",
+     "name": "White",
      "family": "white"
     },
     {
-     "name": "Red with Stainless Steel Top",
+     "name": "Red",
      "family": "red"
     },
     {
-     "name": "Black with Bamboo Top",
-     "family": "black"
-    },
-    {
-     "name": "Gray with Stainless Steel Top",
+     "name": "Gray",
      "family": "gray"
-    },
-    {
-     "name": "Gray with Bamboo Top",
-     "family": "gray"
-    },
-    {
-     "name": "White with Bamboo Top",
-     "family": "white"
-    },
-    {
-     "name": "Red with Bamboo Top",
-     "family": "red"
     }
    ],
-   "status": "disputed",
+   "status": "verified",
    "proposals": [
     {
      "source": "claude-opus-5-5",
      "value": [
       {
-       "name": "Black with Stainless Steel Top",
+       "name": "Black",
        "family": "black"
       },
       {
-       "name": "White with Stainless Steel Top",
+       "name": "White",
        "family": "white"
       },
       {
-       "name": "Red with Stainless Steel Top",
+       "name": "Red",
        "family": "red"
       },
       {
-       "name": "Black with Bamboo Top",
-       "family": "black"
-      },
-      {
-       "name": "Gray with Stainless Steel Top",
+       "name": "Gray",
        "family": "gray"
-      },
-      {
-       "name": "Gray with Bamboo Top",
-       "family": "gray"
-      },
-      {
-       "name": "White with Bamboo Top",
-       "family": "white"
-      },
-      {
-       "name": "Red with Bamboo Top",
-       "family": "red"
       }
      ],
-     "reasoning": "Garage storage cabinets are in scope. No room in the vocabulary fits a garage; 'outdoor' was chosen as the nearest and is uncertain. No dimensions or weight are stated. The 14-piece cabinet set is typed as cabinet because no set type fits."
+     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
     },
     {
      "source": "gpt-6.3-astra",
@@ -314,9 +285,12 @@
        "family": "gray"
       }
      ],
-     "reasoning": "The room vocabulary has no garage option, so home-office is used as the closest workspace category. The four cabinet colours are each available with either worktop material."
+     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
     }
-   ]
+   ],
+   "verified_by": "review",
+   "verified_at": "2026-12-14T03:14:25+00:00",
+   "note": "Option mixes colour and worktop material; colour names only (Claude, at the owner's request)"
   }
  }
 }

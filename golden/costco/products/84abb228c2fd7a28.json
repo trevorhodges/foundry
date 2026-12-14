@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Chambers Dual Storage 5-piece King Bedroom Set",
      "evidence": "Chambers Dual Storage 5-piece King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Chambers Dual Storage 5-piece King Bedroom Set",
      "evidence": "Chambers Dual Storage 5-piece King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Virginia House",
      "evidence": "Virginia House",
      "evidence_found": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Virginia House",
      "evidence": "Brand field: Virginia House",
      "evidence_found": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Chambers",
      "evidence": "Chambers Dual Storage Bed Collection",
      "evidence_found": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Chambers",
      "evidence": "Chambers Dual Storage Bed Collection",
      "evidence_found": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 3799.99,
      "evidence": "3799.99 USD",
      "evidence_found": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 3799.99,
-     "evidence": "Price: 3799.99 USD",
+     "evidence": "3799.99 USD",
      "evidence_found": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 82.0,
      "evidence": "82”W x 96” D x 55”H",
      "evidence_found": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 82.0,
      "evidence": "82”W x 96” D x 55”H",
      "evidence_found": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 96.0,
-     "evidence": "82”W x 96” D x 55”H",
+     "evidence": "96” D",
      "evidence_found": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 96.0,
      "evidence": "82”W x 96” D x 55”H",
      "evidence_found": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 55.0,
-     "evidence": "82”W x 96” D x 55”H",
+     "evidence": "55”H",
      "evidence_found": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 55.0,
      "evidence": "82”W x 96” D x 55”H",
      "evidence_found": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 485.0,
      "evidence": "Weight: 485 lbs.",
      "evidence_found": true,
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 485.0,
      "evidence": "Weight: 485 lbs.",
      "evidence_found": true,
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Colour taken from the Color spec row 'Brown'; the description calls the finish 'Valspar Weathered Driftwood', which could alternatively be used as the colour name. Collection is taken as 'Chambers' from 'Chambers Dual Storage Bed Collection'."
+     "reasoning": "Collection taken as 'Chambers' from the title and 'Chambers Dual Storage Bed Collection' (the variant title spells it 'Chamber'). The colour spec row says Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The colour specification lists Brown; the description names the finish Valspar Weathered Driftwood. Dimensions and weight are for the king bed only."
+     "reasoning": "The description calls the line the Chambers Dual Storage Bed Collection. The colour specification is Brown, with a Valspar Weathered Driftwood finish."
     }
    ]
   }

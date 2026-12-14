@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
      "evidence": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
      "evidence": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
      "evidence_found": true,
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Sirio",
      "evidence": "Brand field: Sirio",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Sirio",
      "evidence": "Brand field: Sirio",
      "evidence_found": true,
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Aberdeen",
      "evidence": "Sirio Aberdeen 5-piece",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Aberdeen",
      "evidence": "Aberdeen",
      "evidence_found": true,
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "patio-seating-set",
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "patio-seating-set",
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "outdoor"
      ],
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 3499.99,
      "evidence": "3499.99 USD",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 3499.99,
      "evidence": "3499.99 USD",
      "evidence_found": true,
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -159,11 +159,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -172,11 +172,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -185,11 +185,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -198,11 +198,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -211,11 +211,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   },
@@ -244,7 +244,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given in the record. The measured piece is undetermined because no dimensions are stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -258,7 +258,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+     "reasoning": "No dimensions or weights are stated for any of the pieces."
     }
    ]
   }

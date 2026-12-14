@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "5b6d62501710",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1162,
+  "output_tokens": 826,
+  "cache_read_input_tokens": 3442
+ },
+ "answer": {
+  "notes": "Spec row gives height 35.8 in. while the hidden description says 35.38; the spec value is used. 'Riley' is treated as the collection name from the title.",
+  "in_scope": true,
+  "name": "Tresanti Riley TV Console",
+  "brand": "Tresanti",
+  "collection": "Riley",
+  "furniture_type": "tv-stand",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 399.99,
+  "original_price": null,
+  "width_in": 72.0,
+  "depth_in": 17.38,
+  "height_in": 35.8,
+  "measured_piece": null,
+  "weight_lb": 182.6,
+  "colour_variants": [
+   {
+    "name": "Auburn Ash",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Tresanti Riley TV Console"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand: Tresanti"
+   },
+   {
+    "field": "collection",
+    "quote": "Tresanti Riley TV Console"
+   },
+   {
+    "field": "price",
+    "quote": "399.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "72 in. x 17.38 in. x 35.8 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "72 in. x 17.38 in. x 35.8 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "72 in. x 17.38 in. x 35.8 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Media Console - Weight: 182.6 lb."
+   }
+  ]
+ }
+}

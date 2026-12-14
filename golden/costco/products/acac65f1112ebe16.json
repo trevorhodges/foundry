@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Bayside Furnishings Wood Foosball Table",
      "evidence": "Bayside Furnishings Wood Foosball Table",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Bayside Furnishings Wood Foosball Table",
      "evidence": "Bayside Furnishings Wood Foosball Table",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Whalen",
      "evidence": "Brand: Whalen",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Whalen",
      "evidence": "Brand field: Whalen",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -68,11 +68,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "game-table",
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "game-table",
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "game-room"
      ],
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "game-room"
      ],
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 599.99,
      "evidence": "599.99 USD",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 599.99,
      "evidence": "Price: 599.99 USD",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -154,16 +154,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 58.0,
-     "evidence": "58\"L",
+     "evidence": "58\"L x 30.7\"W x 37\"H",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 58.0,
      "evidence": "58\"L x 30.7\"W x 37\"H",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 30.7,
      "evidence": "30.7\"W",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 30.7,
      "evidence": "58\"L x 30.7\"W x 37\"H",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 37.0,
      "evidence": "37\"H",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 37.0,
      "evidence": "58\"L x 30.7\"W x 37\"H",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -212,11 +212,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -229,14 +229,14 @@
      "value": 147.4,
      "evidence": "Weight: 147.4 lb",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 147.4,
      "evidence": "Weight: 147.4 lb",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   },
@@ -257,7 +257,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Bayside Furnishings in the title is treated as a sub-brand label, not a collection. The record gives L x W, so the 58in length is width and the 30.7in is depth."
+     "reasoning": "Title names 'Bayside Furnishings', which appears to be a Whalen brand line rather than a product series, so collection is left null. The L x W dimensions are mapped as the longer side (58\") to width and the shorter (30.7\") to depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -267,7 +267,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer identifies Whalen as the brand. No collection is explicitly named."
+     "reasoning": "Bayside Furnishings appears in the title but is not explicitly identified as a collection. The retailer's Brand field specifies Whalen."
     }
    ]
   }

@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "5b6d62501710",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 903,
+  "output_tokens": 617,
+  "cache_read_input_tokens": 3442
+ },
+ "answer": {
+  "notes": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection.",
+  "in_scope": true,
+  "name": "Sunbeam Contemporary Aluminum Fire Table",
+  "brand": "Sunbeam",
+  "collection": null,
+  "furniture_type": "fire-pit-table",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1049.99,
+  "original_price": null,
+  "width_in": 42.0,
+  "depth_in": 42.0,
+  "height_in": 25.0,
+  "measured_piece": null,
+  "weight_lb": 85.8,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   },
+   {
+    "name": "Black",
+    "family": "black"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Sunbeam Contemporary Aluminum Fire Table"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Sunbeam"
+   },
+   {
+    "field": "price",
+    "quote": "1049.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "42 in. x 42 in. x 25 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "42 in. x 42 in. x 25 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "42 in. x 42 in. x 25 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 85.8 lb"
+   }
+  ]
+ }
+}

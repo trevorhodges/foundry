@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Liberty Sleigh 6-piece Queen Bedroom Set",
      "evidence": "Liberty Sleigh 6-piece Queen Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Liberty Sleigh 6-piece Queen Bedroom Set",
      "evidence": "Liberty Sleigh 6-piece Queen Bedroom Set",
      "evidence_found": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Liberty",
-     "evidence": "Brand field: Liberty",
+     "evidence": "Brand: Liberty",
      "evidence_found": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Liberty",
      "evidence": "Brand field: Liberty",
      "evidence_found": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Liberty",
      "evidence": "Collection Name: Liberty",
      "evidence_found": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Liberty",
      "evidence": "Collection Name: Liberty",
      "evidence_found": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -128,16 +128,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 4749.99,
-     "evidence": "Price: 4749.99 USD",
+     "evidence": "4749.99 USD",
      "evidence_found": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 4749.99,
      "evidence": "Price: 4749.99 USD",
      "evidence_found": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 69.0,
-     "evidence": "Queen Sleigh Bed Dimensions: 69” W",
+     "evidence": "69” W",
      "evidence_found": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 69.0,
-     "evidence": "69” W",
+     "evidence": "Queen Sleigh Bed Dimensions: 69” W",
      "evidence_found": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 99.0,
      "evidence": "99” D",
      "evidence_found": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 99.0,
      "evidence": "99” D",
      "evidence_found": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -203,14 +203,14 @@
      "value": 61.0,
      "evidence": "61”H",
      "evidence_found": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 61.0,
      "evidence": "61”H",
      "evidence_found": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -237,16 +237,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 203.0,
-     "evidence": "61”H; Weight: 203 lbs",
+     "evidence": "Weight: 203 lbs",
      "evidence_found": true,
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 203.0,
      "evidence": "Weight: 203 lbs",
      "evidence_found": true,
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+     "reasoning": "Bed dimensions are used for the 6-piece set (queen sleigh bed: 69\" W x 99\" D x 61\" H, 203 lbs). Collection is taken from the 'Collection Name: Liberty' spec, though the description also calls it the 'Liberty Sleigh Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+     "reasoning": "The specifications list Black; the description identifies the finish as Cobblestone Black with cherry undertones."
     }
    ]
   }

@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "5b6d62501710",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1956,
+  "output_tokens": 277
+ },
+ "answer": {
+  "notes": "The dimensions describe the assembled five-piece wine bar cabinet set, not the countertop alone.",
+  "in_scope": true,
+  "name": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
+  "brand": "NewAge",
+  "collection": null,
+  "furniture_type": "cabinet",
+  "rooms": [
+   "dining"
+  ],
+  "price": 1149.99,
+  "original_price": null,
+  "width_in": 63.0,
+  "depth_in": 22.0,
+  "height_in": 58.0,
+  "measured_piece": "assembled wine bar cabinet set",
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   },
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: NewAge"
+   },
+   {
+    "field": "price",
+    "quote": "1149.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "63 in. x 22 in. x 58 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "63 in. x 22 in. x 58 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "63 in. x 22 in. x 58 in."
+   }
+  ]
+ }
+}

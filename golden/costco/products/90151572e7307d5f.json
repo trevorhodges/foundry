@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Well Universal 9ft Shuffleboard Table",
      "evidence": "Well Universal 9ft Shuffleboard Table",
      "evidence_found": true,
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Well Universal 9ft Shuffleboard Table",
      "evidence": "Well Universal 9ft Shuffleboard Table",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Well Universal",
      "evidence": "Brand field: Well Universal",
      "evidence_found": true,
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Well Universal",
      "evidence": "Brand field: Well Universal",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -68,11 +68,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "game-table",
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "game-table",
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "game-room"
      ],
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "game-room"
      ],
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 599.99,
      "evidence": "599.99 USD",
      "evidence_found": true,
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 599.99,
-     "evidence": "Price: 599.99 USD",
+     "evidence": "599.99 USD",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -139,49 +139,54 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
   "width_in": {
-   "value": 24.5,
-   "status": "disputed",
+   "value": 108,
+   "status": "verified",
    "proposals": [
     {
      "source": "claude-opus-5-5",
      "value": 24.5,
      "evidence": "Dimensions - Width: 24.5 in.",
      "evidence_found": true,
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 108.0,
      "evidence": "9ft Shuffleboard Table",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
-   ]
+   ],
+   "verified_by": "review",
+   "verified_at": "2026-12-14T03:11:57+00:00"
   },
   "depth_in": {
-   "status": "disputed",
+   "value": 24.5,
+   "status": "verified",
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 24.5,
      "evidence": "Dimensions - Width: 24.5 in.",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
-   ]
+   ],
+   "verified_by": "review",
+   "verified_at": "2026-12-14T03:11:59+00:00"
   },
   "height_in": {
    "value": 32.5,
@@ -192,14 +197,14 @@
      "value": 32.5,
      "evidence": "Dimensions - Height: 32.5 in.",
      "evidence_found": true,
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 32.5,
      "evidence": "Dimensions - Height: 32.5 in.",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -208,11 +213,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -225,14 +230,14 @@
      "value": 240.0,
      "evidence": "Weight: 240 lb.",
      "evidence_found": true,
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 240.0,
      "evidence": "Weight: 240 lb.",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   },
@@ -253,7 +258,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Shuffleboard is treated as a game table. Only width (24.5 in) is labelled; the '9ft' in the title is a nominal size, not a stated overall length, so depth is null. The colour comes from the feature 'Rich Walnut Finish'."
+     "reasoning": "Width 24.5 in is taken as labelled, though for a 9ft shuffleboard it is likely the short side. The 9ft overall length is not stated as a dimension, so depth_in is null. The colour comes from the feature line 'Rich Walnut Finish'."
     },
     {
      "source": "gpt-6.3-astra",
@@ -263,7 +268,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The title's 9ft is taken as the table length (108 inches). Under the longer-horizontal-dimension rule, this is width_in and the specified 24.5-inch width is depth_in."
+     "reasoning": "The title gives the table length as 9ft (108 inches), used as width_in because it is the longer horizontal dimension. The listed width of 24.5 inches is therefore depth_in."
     }
    ]
   }

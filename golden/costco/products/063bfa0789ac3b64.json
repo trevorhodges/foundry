@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
      "evidence": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
      "evidence_found": true,
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
      "evidence": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
      "evidence_found": true,
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Polywood",
      "evidence": "Brand field: Polywood",
      "evidence_found": true,
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Polywood",
-     "evidence": "Brand field: Polywood",
+     "evidence": "Polywood",
      "evidence_found": true,
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Portside",
      "evidence": "POLYWOOD Portside 3-piece",
      "evidence_found": true,
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Portside",
      "evidence": "Portside",
      "evidence_found": true,
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "patio-seating-set",
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "patio-seating-set",
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "outdoor"
      ],
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -128,16 +128,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 629.99,
-     "evidence": "629.99 USD",
+     "evidence": "Price: 629.99 USD",
      "evidence_found": true,
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 629.99,
      "evidence": "629.99 USD",
      "evidence_found": true,
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -159,11 +159,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -172,11 +172,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -185,11 +185,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -198,11 +198,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -211,11 +211,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   },
@@ -260,7 +260,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+     "reasoning": "Set of two Adirondack chairs and a side table, classed as patio-seating-set. No dimensions or weight are stated. The measured piece is named as the chair (the largest seating piece) even though it has no measurements."
     },
     {
      "source": "gpt-6.3-astra",
@@ -282,7 +282,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+     "reasoning": "The record does not state dimensions or weight for the Adirondack chairs."
     }
    ]
   }

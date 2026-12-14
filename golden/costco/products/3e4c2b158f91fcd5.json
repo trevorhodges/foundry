@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Torsten California King Bedroom Collection in Brown",
      "evidence": "Torsten California King Bedroom Collection in Brown",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Torsten California King Bedroom Collection in Brown",
      "evidence": "Torsten California King Bedroom Collection in Brown",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "WW Furniture",
-     "evidence": "Brand field: WW Furniture",
+     "evidence": "WW Furniture",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "WW Furniture",
-     "evidence": "WW Furniture",
+     "evidence": "Brand: WW Furniture",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Torsten",
-     "evidence": "the Torsten Collection",
+     "evidence": "the Torsten Collection’s planks",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Torsten",
-     "evidence": "Torsten Collection’s",
+     "evidence": "Torsten Collection",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 2699.99,
      "evidence": "2699.99 USD",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2699.99,
      "evidence": "2699.99 USD",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 76.0,
-     "evidence": "76” W x 88” D",
+     "evidence": "Cal King Bed: 60” H x 76” W x 88” D",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 76.0,
      "evidence": "76” W",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 88.0,
-     "evidence": "88” D; Weight: 129 lbs.",
+     "evidence": "Cal King Bed: 60” H x 76” W x 88” D",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 88.0,
      "evidence": "88” D",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 60.0,
-     "evidence": "Cal King Bed: 60” H",
+     "evidence": "Cal King Bed: 60” H x 76” W x 88” D",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 60.0,
      "evidence": "60” H",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 129.0,
      "evidence": "Weight: 129 lbs.",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 129.0,
      "evidence": "Weight: 129 lbs.",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so the dimensions and weight are the Cal King bed's. The description also mentions a 'Vintage Mahogany Finish', but the listed colour is Brown."
+     "reasoning": "Selected variant is the 5-piece set (bed, 2 nightstands, dresser, mirror), so bedroom-set; dimensions and weight are for the Cal King bed. The description also mentions a Vintage Mahogany finish, but the colour is listed as Brown, the retailer's colour name."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed."
+     "reasoning": "The selected variant is the 5-piece set. Dimensions and weight refer to the California King bed. Brown is the listed colour, described as a Vintage Mahogany Finish."
     }
    ]
   }

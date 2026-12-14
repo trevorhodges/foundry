@@ -14,11 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": true
+     "value": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -31,13 +32,14 @@
      "value": "Fallon Leather Power Reclining Sofa with Power Headrests",
      "evidence": "Fallon Leather Power Reclining Sofa with Power Headrests",
      "evidence_found": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Fallon Leather Power Reclining Sofa with Power Headrests",
      "evidence": "Fallon Leather Power Reclining Sofa with Power Headrests",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -50,13 +52,14 @@
      "value": "Northridge Home",
      "evidence": "Brand field: Northridge Home",
      "evidence_found": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Northridge Home",
-     "evidence": "Brand field: Northridge Home",
-     "evidence_found": true
+     "evidence": "Northridge Home",
+     "evidence_found": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -69,13 +72,14 @@
      "value": "Fallon",
      "evidence": "The Fallon Leather Power Reclining Sofa",
      "evidence_found": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Fallon",
      "evidence": "Fallon",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -86,11 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "reclining-sofa",
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": "reclining-sofa"
+     "value": "reclining-sofa",
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -105,13 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
-     ]
+     ],
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -124,13 +130,14 @@
      "value": 899.99,
      "evidence": "Price: 899.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 899.99,
-     "evidence": "Price: 899.99 USD",
-     "evidence_found": true
+     "evidence": "899.99 USD",
+     "evidence_found": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -139,10 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -155,13 +163,14 @@
      "value": 85.0,
      "evidence": "85” L",
      "evidence_found": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 85.0,
      "evidence": "85” L x 39” W x 42.5” H",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -174,13 +183,14 @@
      "value": 39.0,
      "evidence": "39” W",
      "evidence_found": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 39.0,
      "evidence": "85” L x 39” W x 42.5” H",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -193,13 +203,14 @@
      "value": 42.5,
      "evidence": "42.5” H",
      "evidence_found": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 42.5,
      "evidence": "85” L x 39” W x 42.5” H",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -208,10 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -224,13 +236,14 @@
      "value": 267.74,
      "evidence": "Weight: 267.74 lb",
      "evidence_found": true,
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 267.74,
      "evidence": "Weight: 267.74 lb",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   },
@@ -251,7 +264,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+     "reasoning": "Dimensions given as 85\" L x 39\" W x 42.5\" H; the longer horizontal measurement (85) is taken as width and 39 as depth. Single colour Brown, taken from the Color spec."
     },
     {
      "source": "gpt-6.3-astra",
@@ -260,7 +273,8 @@
        "name": "Brown",
        "family": "brown"
       }
-     ]
+     ],
+     "reasoning": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth."
     }
    ]
   }

@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Jeremy 2-piece Glass End Table Set",
      "evidence": "Jeremy 2-piece Glass End Table Set",
      "evidence_found": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Jeremy 2-piece Glass End Table Set",
      "evidence": "Jeremy 2-piece Glass End Table Set",
      "evidence_found": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Noble House",
      "evidence": "Noble House",
      "evidence_found": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Noble House",
      "evidence": "Brand field: Noble House",
      "evidence_found": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Jeremy",
-     "evidence": "Jeremy 2-piece Glass End Table Set",
+     "evidence": "Jeremy 2-piece",
      "evidence_found": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Jeremy",
      "evidence": "Jeremy",
      "evidence_found": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "occasional-table-set",
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "occasional-table-set",
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 329.99,
      "evidence": "329.99 USD",
      "evidence_found": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 329.99,
      "evidence": "329.99 USD",
      "evidence_found": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 19.8,
      "evidence": "19.8\" L",
      "evidence_found": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 19.8,
      "evidence": "19.8\" L",
      "evidence_found": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 15.8,
      "evidence": "15.8\" W",
      "evidence_found": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 15.8,
      "evidence": "15.8\" W",
      "evidence_found": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -203,14 +203,14 @@
      "value": 17.75,
      "evidence": "17.75\" H",
      "evidence_found": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 17.75,
      "evidence": "17.75\" H",
      "evidence_found": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "end table",
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "end table",
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 43.5,
      "evidence": "Weight (each): 43.5 lbs",
      "evidence_found": true,
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 43.5,
      "evidence": "Weight (each): 43.5 lbs",
      "evidence_found": true,
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+     "reasoning": "Two identical end tables sold as a set, typed as occasional-table-set (side-table would also be defensible). The record gives L 19.8 and W 15.8, so the longer value is used as width. 'Clear' has no exact colour family; white was chosen as the nearest."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+     "reasoning": "The clear glass finish is mapped to white because the colour vocabulary has no transparent family. Dimensions and weight are for one end table."
     }
    ]
   }

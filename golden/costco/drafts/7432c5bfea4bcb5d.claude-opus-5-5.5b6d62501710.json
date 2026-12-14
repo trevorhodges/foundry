@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "5b6d62501710",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 634,
+  "output_tokens": 515,
+  "cache_read_input_tokens": 3442
+ },
+ "answer": {
+  "notes": "Dimensions come from the included 59 in. square dining table; no height or weight is stated. 'Burlington' is taken as the collection name from the title.",
+  "in_scope": true,
+  "name": "Burlington 9-piece Outdoor Patio Dining Set",
+  "brand": "OVE Decors",
+  "collection": "Burlington",
+  "furniture_type": "patio-dining-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1899.99,
+  "original_price": null,
+  "width_in": 59.0,
+  "depth_in": 59.0,
+  "height_in": null,
+  "measured_piece": "dining table",
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Gray",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Burlington 9-piece Outdoor Patio Dining Set"
+   },
+   {
+    "field": "brand",
+    "quote": "OVE Decors"
+   },
+   {
+    "field": "collection",
+    "quote": "Burlington 9-piece"
+   },
+   {
+    "field": "price",
+    "quote": "1899.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "59 in. Square Dining Table"
+   },
+   {
+    "field": "depth_in",
+    "quote": "59 in. Square Dining Table"
+   }
+  ]
+ }
+}

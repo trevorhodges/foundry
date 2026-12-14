@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
      "evidence": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
      "evidence": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
      "evidence_found": true,
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Sirio",
      "evidence": "Brand field: Sirio",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Sirio",
      "evidence": "Brand field: Sirio",
      "evidence_found": true,
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Richmond",
      "evidence": "Sirio Richmond 10-piece",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Richmond",
      "evidence": "Richmond",
      "evidence_found": true,
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "patio-seating-set",
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "patio-seating-set",
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "outdoor"
      ],
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -128,16 +128,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 2899.99,
-     "evidence": "Price: 2899.99 USD",
+     "evidence": "2899.99 USD",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2899.99,
      "evidence": "2899.99 USD",
      "evidence_found": true,
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -150,14 +150,14 @@
      "value": 3999.99,
      "evidence": "was 3999.99",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 3999.99,
      "evidence": "was 3999.99",
      "evidence_found": true,
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -166,11 +166,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -179,11 +179,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -192,11 +192,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -205,11 +205,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -218,11 +218,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   },
@@ -243,7 +243,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+     "reasoning": "No dimensions or weight are given for any piece, so those fields and measured_piece are null. Collection 'Richmond' is read from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -253,7 +253,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+     "reasoning": "No dimensions or weights are stated for any piece in the set."
     }
    ]
   }

@@ -14,12 +14,11 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "value": true
     }
    ]
   },
@@ -32,14 +31,13 @@
      "value": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
      "evidence": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
      "evidence_found": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
      "evidence": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
-     "evidence_found": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "evidence_found": true
     }
    ]
   },
@@ -52,14 +50,13 @@
      "value": "Tresanti",
      "evidence": "Brand field: Tresanti",
      "evidence_found": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tresanti",
      "evidence": "Brand field: Tresanti",
-     "evidence_found": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "evidence_found": true
     }
    ]
   },
@@ -72,14 +69,13 @@
      "value": "Reddington",
      "evidence": "Tresanti Reddington TV Console",
      "evidence_found": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Reddington",
      "evidence": "Reddington",
-     "evidence_found": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "evidence_found": true
     }
    ]
   },
@@ -90,12 +86,11 @@
     {
      "source": "claude-opus-5-5",
      "value": "tv-stand",
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": "tv-stand",
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "value": "tv-stand"
     }
    ]
   },
@@ -110,14 +105,13 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
-     ],
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     ]
     }
    ]
   },
@@ -130,14 +124,13 @@
      "value": 849.99,
      "evidence": "Price: 849.99 USD",
      "evidence_found": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 849.99,
      "evidence": "849.99 USD",
-     "evidence_found": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "evidence_found": true
     }
    ]
   },
@@ -146,11 +139,10 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
-     "source": "gpt-6.3-astra",
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "source": "gpt-6.3-astra"
     }
    ]
   },
@@ -163,14 +155,13 @@
      "value": 68.0,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 68.0,
      "evidence": "68\"W",
-     "evidence_found": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "evidence_found": true
     }
    ]
   },
@@ -183,14 +174,13 @@
      "value": 19.0,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 19.0,
      "evidence": "19\"D",
-     "evidence_found": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "evidence_found": true
     }
    ]
   },
@@ -203,14 +193,13 @@
      "value": 36.38,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 36.38,
      "evidence": "36.38\"H",
-     "evidence_found": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "evidence_found": true
     }
    ]
   },
@@ -219,11 +208,10 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
-     "source": "gpt-6.3-astra",
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "source": "gpt-6.3-astra"
     }
    ]
   },
@@ -236,14 +224,13 @@
      "value": 198.0,
      "evidence": "Weight: 198 lb",
      "evidence_found": true,
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 198.0,
      "evidence": "Weight: 198 lb",
-     "evidence_found": true,
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     "evidence_found": true
     }
    ]
   },
@@ -264,7 +251,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "TV console with built-in electric fireplace, treated as a tv-stand. Collection 'Reddington' is taken from the title as the series name. The colour comes from the hidden description's finish statement."
+     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
     },
     {
      "source": "gpt-6.3-astra",
@@ -273,8 +260,7 @@
        "name": "Weathered Gray",
        "family": "gray"
       }
-     ],
-     "reasoning": "Weathered Gray is the console finish; Antique Black refers only to the hardware."
+     ]
     }
    ]
   }

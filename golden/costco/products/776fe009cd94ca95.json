@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Orion Full Wall Bed with 2 Shelving Units with Drawers",
      "evidence": "Orion Full Wall Bed with 2 Shelving Units with Drawers",
      "evidence_found": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Orion Full Wall Bed with 2 Shelving Units with Drawers",
      "evidence": "Orion Full Wall Bed with 2 Shelving Units with Drawers",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Bestar",
      "evidence": "Bestar",
      "evidence_found": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Bestar",
      "evidence": "Brand field: Bestar",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Orion",
-     "evidence": "Bestar Orion Full Wall Bed",
+     "evidence": "Orion Full Wall Bed",
      "evidence_found": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Orion",
-     "evidence": "Orion",
+     "evidence": "Orion Full Wall Bed",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 2299.99,
      "evidence": "2299.99 USD",
      "evidence_found": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2299.99,
      "evidence": "Price: 2299.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 58.7,
-     "evidence": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in.",
+     "evidence": "Full Wall Bed: 58.7 in.",
      "evidence_found": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 58.7,
      "evidence": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 20.3,
-     "evidence": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in.",
+     "evidence": "58.7 in. × 20.3 in.",
      "evidence_found": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 20.3,
      "evidence": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 83.6,
-     "evidence": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in.",
+     "evidence": "20.3 in. × 83.6 in.",
      "evidence_found": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 83.6,
      "evidence": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 354.0,
      "evidence": "Weight: 354 lbs.",
      "evidence_found": true,
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 354.0,
      "evidence": "Weight: 354 lbs.",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   },
@@ -275,7 +275,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray."
+     "reasoning": "Wall bed bundled with two shelving units, so treated as a bedroom-set measured on the bed. Dimensions use the listed bed size (58.7 x 20.3 x 83.6 in.), which matches the closed position; the open depth is 88.2 in. The colour option 'Gray' is called 'Bark Grey' in the features."
     },
     {
      "source": "gpt-6.3-astra",
@@ -289,7 +289,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Dimensions are for the full wall bed when closed; it extends 88.2 inches when open. The Gray option is also described as Bark Grey in the features."
+     "reasoning": "Dimensions and weight are for the full wall bed alone in its closed position. The bed extends 88.2 inches from the wall when open. The Gray option is described as Bark Grey in the features."
     }
    ]
   }

@@ -149,13 +149,18 @@ Fields:
   bed, use the selected size. Width is side to side, depth front to back:
   when the record gives length and width (L x W) or two horizontal
   measurements without saying which is which, the longer one is width_in and
-  the shorter depth_in. Null when not stated; never estimate.
+  the shorter depth_in. A round or square piece given by its diameter has that
+  diameter as both width_in and depth_in; when a record gives a diameter and
+  one other measurement without labelling it, that one is the height. Null
+  when not stated; never estimate.
 - measured_piece: which piece the dimensions describe ("bed", "sofa",
   "dining table"), or null for a single item.
 - weight_lb: the stated weight of the measured piece in pounds; null if none.
 - colour_variants: every colour the product is sold in, named as the retailer
   names it, each with its nearest colour family. Only colour choices: sizes,
-  piece counts and fuels are not colours. A product sold in one colour lists
+  piece counts and fuels are not colours. When an option combines colour with
+  something else ("Black with Bamboo Top"), list each distinct colour once by
+  its colour name ("Black"). A product sold in one colour lists
   that colour, read from its title, a colour or finish spec row, or the
   description's statement of its finish. Read colours from the options,
   variant titles, colour or finish spec rows and that finish statement, never

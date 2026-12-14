@@ -1,0 +1,59 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "5b6d62501710",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2019,
+  "output_tokens": 218
+ },
+ "answer": {
+  "notes": "The 59-inch square dining table measures 59 inches in both width and depth. Its height and weight are not stated.",
+  "in_scope": true,
+  "name": "Burlington 9-piece Outdoor Patio Dining Set",
+  "brand": "OVE Decors",
+  "collection": "Burlington",
+  "furniture_type": "patio-dining-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1899.99,
+  "original_price": null,
+  "width_in": 59.0,
+  "depth_in": 59.0,
+  "height_in": null,
+  "measured_piece": "dining table",
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Gray",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Burlington 9-piece Outdoor Patio Dining Set"
+   },
+   {
+    "field": "brand",
+    "quote": "OVE Decors"
+   },
+   {
+    "field": "collection",
+    "quote": "Burlington"
+   },
+   {
+    "field": "price",
+    "quote": "1899.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "59 in. Square Dining Table"
+   },
+   {
+    "field": "depth_in",
+    "quote": "59 in. Square Dining Table"
+   }
+  ]
+ }
+}

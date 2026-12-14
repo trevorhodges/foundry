@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Mount Royal 5-piece King Bedroom Set",
      "evidence": "Mount Royal 5-piece King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Mount Royal 5-piece King Bedroom Set",
      "evidence": "Mount Royal 5-piece King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -65,14 +65,14 @@
      "value": "Mount Royal",
      "evidence": "The Mount Royal bedroom collection",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Mount Royal",
      "evidence": "The Mount Royal bedroom collection",
      "evidence_found": true,
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 2199.99,
      "evidence": "2199.99 USD",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2199.99,
      "evidence": "2199.99 USD",
      "evidence_found": true,
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 85.63,
      "evidence": "85.63\" L",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 85.63,
      "evidence": "85.63\" L",
      "evidence_found": true,
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 79.53,
      "evidence": "79.53\" W",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 79.53,
      "evidence": "79.53\" W",
      "evidence_found": true,
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 51.97,
      "evidence": "51.97\" H",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 51.97,
      "evidence": "51.97\" H",
      "evidence_found": true,
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -214,12 +214,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
@@ -232,35 +232,35 @@
      "value": 136.71,
      "evidence": "Weight: 136.71 lbs.",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 136.71,
      "evidence": "Weight: 136.71 lbs.",
      "evidence_found": true,
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   },
   "colour_variants": {
    "value": [
     {
-     "name": "Rich tobacco",
+     "name": "Tobacco",
      "family": "brown"
     }
    ],
-   "status": "agreed",
+   "status": "disputed",
    "proposals": [
     {
      "source": "claude-opus-5-5",
      "value": [
       {
-       "name": "Rich tobacco",
+       "name": "Tobacco",
        "family": "brown"
       }
      ],
-     "reasoning": "Bed dimensions are given as L x W, so the longer value (85.63) is used as width and the shorter (79.53) as depth. Brand field is blank, and the manufacturer is not used. The colour comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as 85.63\" L x 79.53\" W; per the rule, the longer value is width_in. Brand field is blank, so brand is null; the manufacturer field is not used. The single colour comes from the 'Rich tobacco finish' description."
     },
     {
      "source": "gpt-6.3-astra",
@@ -270,7 +270,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The bed’s longer horizontal measurement is recorded as width and the shorter as depth, following the L × W rule. The brand field is blank."
+     "reasoning": "The brand field is blank. The king bed's longer horizontal measurement is recorded as width and the shorter as depth, following the L × W convention."
     }
    ]
   }

@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Thomasville Dillard Fabric Convertible Sleeper Sectional",
      "evidence": "Thomasville Dillard Fabric Convertible Sleeper Sectional",
      "evidence_found": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Thomasville Dillard Fabric Convertible Sleeper Sectional",
      "evidence": "Thomasville Dillard Fabric Convertible Sleeper Sectional",
      "evidence_found": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Thomasville",
-     "evidence": "Brand: Thomasville",
+     "evidence": "Brand field: Thomasville",
      "evidence_found": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Thomasville",
      "evidence": "Brand field: Thomasville",
      "evidence_found": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Dillard",
      "evidence": "Thomasville Dillard Sleeper Sectional",
      "evidence_found": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Dillard",
      "evidence": "Thomasville Dillard Sleeper Sectional",
      "evidence_found": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "sectional",
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "sectional",
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 1499.97,
      "evidence": "1499.97 USD",
      "evidence_found": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1499.97,
-     "evidence": "1499.97 USD",
+     "evidence": "Price: 1499.97 USD",
      "evidence_found": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 121.0,
      "evidence": "121\" L x 94.3\" W x 36.2\"H",
      "evidence_found": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 121.0,
      "evidence": "121\" L",
      "evidence_found": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 94.3,
      "evidence": "121\" L x 94.3\" W x 36.2\"H",
      "evidence_found": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 94.3,
      "evidence": "94.3\" W",
      "evidence_found": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -203,14 +203,14 @@
      "value": 36.2,
      "evidence": "121\" L x 94.3\" W x 36.2\"H",
      "evidence_found": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 36.2,
      "evidence": "36.2\"H",
      "evidence_found": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -219,11 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -236,14 +236,14 @@
      "value": 334.42,
      "evidence": "Sofa Weight: 334.42 lb",
      "evidence_found": true,
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 334.42,
      "evidence": "Sofa Weight: 334.42 lb",
      "evidence_found": true,
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   },
@@ -264,7 +264,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "Typed as sectional rather than sleeper-sofa because it is an L-shaped three-piece sleeper sectional. The overall dimensions are given as L x W, so the longer (121) is width and 94.3 is depth. The weight is the overall sectional weight."
+     "reasoning": "L-shaped sectional with overall 121\" L x 94.3\" W; per the longer-is-width rule, width is 121 and depth is 94.3. Typed as sectional rather than sleeper-sofa because it is an L-shaped sectional with a pop-up sleeper."
     },
     {
      "source": "gpt-6.3-astra",
@@ -274,7 +274,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "The three pieces form a single sectional, so the overall sectional dimensions and weight are used. The longer horizontal dimension is recorded as width."
+     "reasoning": "The three pieces form one sectional, so the overall sectional dimensions and weight are used. The longer horizontal measurement is recorded as width."
     }
    ]
   }

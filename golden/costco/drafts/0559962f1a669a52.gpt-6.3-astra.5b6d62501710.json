@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "5b6d62501710",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2232,
+  "output_tokens": 276
+ },
+ "answer": {
+  "notes": "The listed 85” length is the sofa’s overall width, and the 39” width is its depth.",
+  "in_scope": true,
+  "name": "Fallon Leather Power Reclining Sofa with Power Headrests",
+  "brand": "Northridge Home",
+  "collection": "Fallon",
+  "furniture_type": "reclining-sofa",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 899.99,
+  "original_price": null,
+  "width_in": 85.0,
+  "depth_in": 39.0,
+  "height_in": 42.5,
+  "measured_piece": null,
+  "weight_lb": 267.74,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Fallon Leather Power Reclining Sofa with Power Headrests"
+   },
+   {
+    "field": "brand",
+    "quote": "Northridge Home"
+   },
+   {
+    "field": "collection",
+    "quote": "Fallon"
+   },
+   {
+    "field": "price",
+    "quote": "899.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "85” L x 39” W x 42.5” H"
+   },
+   {
+    "field": "depth_in",
+    "quote": "85” L x 39” W x 42.5” H"
+   },
+   {
+    "field": "height_in",
+    "quote": "85” L x 39” W x 42.5” H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 267.74 lb"
+   }
+  ]
+ }
+}

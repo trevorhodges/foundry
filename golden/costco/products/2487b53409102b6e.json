@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Sunbeam Contemporary Aluminum Fire Table",
      "evidence": "Sunbeam Contemporary Aluminum Fire Table",
      "evidence_found": true,
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Sunbeam Contemporary Aluminum Fire Table",
      "evidence": "Sunbeam Contemporary Aluminum Fire Table",
      "evidence_found": true,
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Sunbeam",
      "evidence": "Brand field: Sunbeam",
      "evidence_found": true,
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Sunbeam",
      "evidence": "Brand field: Sunbeam",
      "evidence_found": true,
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -68,11 +68,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "fire-pit-table",
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "fire-pit-table",
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "outdoor"
      ],
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -121,16 +121,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 1049.99,
-     "evidence": "Price: 1049.99 USD",
+     "evidence": "1049.99 USD",
      "evidence_found": true,
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1049.99,
      "evidence": "Price: 1049.99 USD",
      "evidence_found": true,
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 42.0,
      "evidence": "42 in. x 42 in. x 25 in.",
      "evidence_found": true,
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 42.0,
      "evidence": "W x L x H: 42 in. x 42 in. x 25 in.",
      "evidence_found": true,
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 42.0,
      "evidence": "42 in. x 42 in. x 25 in.",
      "evidence_found": true,
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 42.0,
      "evidence": "W x L x H: 42 in. x 42 in. x 25 in.",
      "evidence_found": true,
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 25.0,
      "evidence": "42 in. x 42 in. x 25 in.",
      "evidence_found": true,
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 25.0,
      "evidence": "W x L x H: 42 in. x 42 in. x 25 in.",
      "evidence_found": true,
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -212,11 +212,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -229,14 +229,14 @@
      "value": 85.8,
      "evidence": "Weight: 85.8 lb",
      "evidence_found": true,
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 85.8,
      "evidence": "Weight: 85.8 lb",
      "evidence_found": true,
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   },
@@ -265,7 +265,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. The colour options are Brown and Black; the description calls them Glossy Brown and Matte Black, but the option names are used. 'Contemporary' was not treated as a collection name."
+     "reasoning": "Square fire table listed as W x L x H 42 x 42 x 25 in, so width and depth are both 42. 'Contemporary' reads as a style descriptor, not a named collection."
     },
     {
      "source": "gpt-6.3-astra",
@@ -279,7 +279,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "The colour options are named Brown and Black; the description specifies Glossy Brown and Matte Black finishes. No collection is explicitly named."
+     "reasoning": "The colour options are Brown and Black, described as Glossy Brown and Matte Black respectively. Contemporary appears to describe the style rather than a named collection."
     }
    ]
   }

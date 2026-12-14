@@ -1,0 +1,43 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "5b6d62501710",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 462,
+  "output_tokens": 565,
+  "cache_read_input_tokens": 3442
+ },
+ "answer": {
+  "notes": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line.",
+  "in_scope": true,
+  "name": "Urban Islands Fire Table by Bull Outdoor Products",
+  "brand": "Urban Islands",
+  "collection": null,
+  "furniture_type": "fire-pit-table",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1599.99,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Urban Islands Fire Table by Bull Outdoor Products"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Urban Islands"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 1599.99 USD"
+   }
+  ]
+ }
+}
