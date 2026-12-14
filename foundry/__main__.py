@@ -143,10 +143,18 @@ def main(argv: list[str] | None = None) -> int:
         return _publish(args, store, parser.version)
 
     if args.command == "image-urls":
+        from foundry.config import bronze_root
+        from foundry.images import BronzeImages
         from foundry.normalize import step_version
         from foundry.run import image_urls
 
-        urls = image_urls(store, args.vendor, parser.version, step_version(args.vendor))
+        urls = image_urls(
+            store,
+            args.vendor,
+            parser.version,
+            step_version(args.vendor),
+            BronzeImages(bronze_root(), args.vendor),
+        )
         print("\n".join(urls))
         print(f"{len(urls)} image URLs", file=sys.stderr)
         return 0

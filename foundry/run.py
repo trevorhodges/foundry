@@ -141,7 +141,11 @@ def current_products(
 
 
 def image_urls(
-    store: SilverStore, vendor: str, parser_version: str, step_version: str
+    store: SilverStore,
+    vendor: str,
+    parser_version: str,
+    step_version: str,
+    bronze=None,
 ) -> list[str]:
     """Every image URL the current in-scope products' pages list, each once:
     page by page, the gallery in order, then each variant's own images. Input
@@ -159,4 +163,9 @@ def image_urls(
         for variant in ex.record.variants:
             for image in variant.images:
                 urls.setdefault(image.url)
-    return list(urls)
+    if bronze is None:
+        return list(urls)
+    # The rendition each image still needs (a larger one first; the page's own
+    # once that is gone), each once; images already final are left out.
+    due = (bronze.due(u) for u in urls)
+    return list(dict.fromkeys(u for u in due if u))
