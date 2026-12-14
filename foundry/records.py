@@ -7,7 +7,7 @@ them, prices included, so a Normalize change never needs a re-extract.
 
 from __future__ import annotations
 
-from typing import Optional
+from typing import Any, Optional
 
 from pydantic import BaseModel, Field
 
@@ -136,4 +136,25 @@ class Extracted(BaseModel):
     parser_version: str
     source: SourceRef
     record: Optional[VendorRecord] = None
+    error: Optional[str] = None
+
+
+class NormalizedRecord(BaseModel):
+    """One silver Normalize result for one extracted page.
+
+    ``in_scope`` is True (``product`` holds a validated schema 3 Product),
+    False (rejected, ``why`` says what decided it) or None (the page's structure
+    can't tell; Enrich decides). ``fields`` holds what Normalize read with
+    certainty, in the golden set's field names; missing values are Enrich's.
+    """
+
+    vendor: str
+    step_version: str
+    parser_version: str
+    source: SourceRef
+    in_scope: Optional[bool] = None
+    why: str = ""
+    fields: dict[str, Any] = Field(default_factory=dict)
+    product: Optional[dict[str, Any]] = None
+    problems: list[str] = Field(default_factory=list)
     error: Optional[str] = None

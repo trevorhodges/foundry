@@ -24,6 +24,11 @@ def main(argv: list[str] | None = None) -> int:
     )
     ex.add_argument("--limit", type=int)
 
+    nm = sub.add_parser("normalize", help="silver vendor records -> silver products")
+    nm.add_argument("--vendor", required=True)
+    nm.add_argument("--force", action="store_true", help="redo pages already done")
+    nm.add_argument("--unsure", action="store_true", help="list pages it can't decide")
+
     rp = sub.add_parser("report", help="field coverage and warnings over silver")
     rp.add_argument("--vendor", required=True)
 
@@ -90,6 +95,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f"silver: {store.root / 'extracted' / parser.vendor}")
         return 1 if run.failed else 0
 
+    if args.command == "normalize":
+        return _normalize(args, store, parser.version)
+
     if args.command.startswith("golden") or args.command == "eval":
         return _golden(args, store, parser.version)
 
@@ -97,6 +105,40 @@ def main(argv: list[str] | None = None) -> int:
     print(f"{parser.version} over {store.root / 'extracted' / parser.vendor}\n")
     print(coverage(extracts))
     return 0
+
+
+def _normalize(args, store: SilverStore, parser_version: str) -> int:
+    from foundry.normalize import step_version
+    from foundry.run import current_products, normalize_vendor
+
+    version = step_version(args.vendor)
+    run = normalize_vendor(
+        store,
+        args.vendor,
+        parser_version,
+        force=args.force,
+        progress=lambda m: print(m, file=sys.stderr),
+    )
+    print(
+        f"{version} over {parser_version}: products {run.products}, rejected "
+        f"{run.rejected}, unsure {run.unsure}, invalid {run.invalid}, failed "
+        f"{run.failed}; already done {run.skipped}; pages Extract failed {run.no_record}"
+    )
+    latest, shared = current_products(store, args.vendor, parser_version, version)
+    print(
+        f"current products: {len(latest)} pages; ids on more than one page: {len(shared)}"
+    )
+    for pid, keys in sorted(shared.items()):
+        print(f"  {pid}: {', '.join(keys)}")
+    records = list(store.iter_normalized(args.vendor, parser_version, version))
+    for rec in records:
+        if rec.error or (rec.in_scope and rec.product is None):
+            print(f"  {rec.source.url_key} {rec.error or '; '.join(rec.problems)}")
+        elif args.unsure and rec.in_scope is None:
+            title = rec.fields.get("name") or ""
+            print(f"  unsure {rec.source.url_key} {title[:60]} | {rec.why}")
+    print(f"silver: {store.root / 'normalized' / args.vendor}")
+    return 1 if run.failed or run.invalid else 0
 
 
 def _golden(args, store: SilverStore, parser_version: str) -> int:

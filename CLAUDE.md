@@ -10,9 +10,9 @@ Design and binding rules:
 root repo. Starting guide: [docs/development/foundry-agent-guide.md](../docs/development/foundry-agent-guide.md).
 Open work: the `ingestion` initiative in [docs/backlog.toml](../docs/backlog.toml).
 
-Status: Extract works for Costco (local mode). Normalize classifies and maps
-Costco records to schema 3 Products, scored by the harness; it doesn't write
-silver products yet. Enrich and Publish are not built yet.
+Status: Extract and Normalize work for Costco (local mode): bronze pages to
+silver vendor records to silver products, both scored against the golden set.
+Enrich and Publish are not built yet.
 
 ## Commands
 
@@ -21,6 +21,7 @@ make build                       # .venv (python3.11), foundry installed editabl
 make test | lint | format        # tests need no network, services or bronze
 make extract VENDOR=costco       # bronze pages -> silver/extracted/costco/
 make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
+make normalize VENDOR=costco     # silver records -> silver/normalized/costco/ (ARGS=--unsure lists undecided pages)
 make eval VENDOR=costco STEP=extract   # score a step against the golden set (or STEP=normalize)
 .venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
 .venv/bin/python -m foundry golden-select --vendor costco [--seed N]   # draw from silver
@@ -49,8 +50,8 @@ version, so re-runs cost nothing until the prompt or schema changes.
 | `foundry/extract/text.py` | Text from HTML fragments |
 | `foundry/extract/costco.py` | Costco's parser (its docstring says where each field comes from) |
 | `foundry/extract/__init__.py` | `PARSERS`: vendor -> parser and its version |
-| `foundry/silver.py` | Local silver store, keyed by content hash and parser version |
-| `foundry/run.py`, `foundry/report.py`, `foundry/__main__.py` | The Extract step, the coverage report, the CLI |
+| `foundry/silver.py` | Local silver store: extracts keyed by content hash and parser version; Normalize results by content hash, parser version and Normalize's version (rules plus vocabulary) |
+| `foundry/run.py`, `foundry/report.py`, `foundry/__main__.py` | The Extract and Normalize steps (`current_products`: the latest fetch per page, ids claimed by two pages), the coverage report, the CLI |
 | `foundry/golden.py`, `golden/<vendor>/` | Golden set: seeded selection (`selection.json`, groups say why a page was chosen), pinned `pages/`, answers in `products/`, cached model `drafts/` (all committed) |
 | `foundry/golden_answers.py` | Golden answer format: per field a value, status (`draft`, `agreed`, `disputed`, `verified`, `unknown`) and every proposal with its quote |
 | `foundry/golden_draft.py` | Model drafting: two models from different companies propose each field; agreement settles, a disagreement goes to review. Quotes are looked up in the page as an advisory flag |

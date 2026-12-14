@@ -99,6 +99,16 @@ def build_product(
     return Product.model_validate(product).model_dump(mode="json", exclude_none=True)
 
 
+def step_version(vendor: str) -> str:
+    """Normalize's version for a vendor: its rules' version plus the vocabulary's,
+    since a vocabulary change (a new type, a renamed alias) changes the output."""
+    from furnish_common.colors import vocabulary
+
+    if vendor != "costco":
+        raise ValueError(f"no Normalize for {vendor!r}")
+    return f"{costco.VERSION}-vocab{vocabulary().version}"
+
+
 def normalize(vendor: str, record: VendorRecord, fetched_at: str) -> Normalized:
     if vendor != "costco":
         raise ValueError(f"no Normalize for {vendor!r}")
