@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 2693,
+  "output_tokens": 1051,
+  "cache_read_input_tokens": 3448
+ },
+ "answer": {
+  "notes": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown.",
+  "in_scope": true,
+  "name": "Serenity Bedroom Collection",
+  "brand": "Springhill Designs",
+  "collection": "Serenity",
+  "furniture_type": "bed",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 949.99,
+  "original_price": 1249.99,
+  "width_in": 64.0,
+  "depth_in": 87.0,
+  "height_in": 60.0,
+  "measured_piece": "bed",
+  "weight_lb": 172.0,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Serenity Bedroom Collection"
+   },
+   {
+    "field": "brand",
+    "quote": "Springhill Designs"
+   },
+   {
+    "field": "collection",
+    "quote": "Serenity Bedroom Collection"
+   },
+   {
+    "field": "price",
+    "quote": "949.99 USD"
+   },
+   {
+    "field": "original_price",
+    "quote": "was 1249.99"
+   },
+   {
+    "field": "width_in",
+    "quote": "Queen Bed: 64\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "87\" D x 60\" H; Weight: 172 lbs."
+   },
+   {
+    "field": "height_in",
+    "quote": "60\" H; Weight: 172 lbs."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 172 lbs."
+   }
+  ]
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1109,
+  "output_tokens": 408,
+  "cache_read_input_tokens": 3448
+ },
+ "answer": {
+  "notes": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title.",
+  "in_scope": true,
+  "name": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
+  "brand": "NewAge",
+  "collection": "Pro 3.0 Series",
+  "furniture_type": "cabinet",
+  "rooms": [
+   "garage"
+  ],
+  "price": 5999.99,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Black",
+    "family": "black"
+   },
+   {
+    "name": "White",
+    "family": "white"
+   },
+   {
+    "name": "Red",
+    "family": "red"
+   },
+   {
+    "name": "Gray",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: NewAge"
+   },
+   {
+    "field": "collection",
+    "quote": "Pro 3.0 Series"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 5999.99 USD"
+   }
+  ]
+ }
+}

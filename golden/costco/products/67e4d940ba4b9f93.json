@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
      "evidence": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
      "evidence_found": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
      "evidence": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Bestar",
-     "evidence": "Bestar",
+     "evidence": "Brand field: Bestar",
      "evidence_found": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Bestar",
      "evidence": "Brand field: Bestar",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Boutique",
      "evidence": "expand the Boutique Collection",
      "evidence_found": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Boutique",
      "evidence": "Boutique Collection",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 2199.99,
      "evidence": "2199.99 USD",
      "evidence_found": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2199.99,
      "evidence": "Price: 2199.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 64.6,
      "evidence": "64.6 in. W",
      "evidence_found": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 64.6,
      "evidence": "64.6 in. W",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 20.3,
      "evidence": "20.3 in. D",
      "evidence_found": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 20.3,
      "evidence": "20.3 in. D",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -203,14 +203,14 @@
      "value": 89.1,
      "evidence": "89.1 in. H",
      "evidence_found": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 89.1,
      "evidence": "89.1 in. H",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 358.0,
      "evidence": "Weight: 358 lb.",
      "evidence_found": true,
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 358.0,
      "evidence": "Bed Weight: 358 lb",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "The bed is sold with two storage units, so it is treated as a bedroom-set. Dimensions are the bed's closed measurements, which are the only ones labelled W x D x H; the bed is 101 in. deep when open."
+     "reasoning": "Bed sold with two storage units, so typed as bedroom-set. Dimensions are the bed's closed dimensions; open depth is 101 in."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Dimensions are for the queen wall bed when closed. The bed requires 101 inches of clearance when open; the two storage units are measured and weighed separately."
+     "reasoning": "Dimensions and weight are for the closed queen wall bed alone, excluding the two storage units. The open bed requires 101 inches of clearance."
     }
    ]
   }

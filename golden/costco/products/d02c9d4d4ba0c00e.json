@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Parkside Bedroom Collection",
      "evidence": "Parkside Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Parkside Bedroom Collection",
      "evidence": "Parkside Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Springhill Designs",
      "evidence": "Springhill Designs",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Springhill Designs",
      "evidence": "Springhill Designs",
      "evidence_found": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Parkside",
-     "evidence": "Parkside Queen Bed",
+     "evidence": "Parkside",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Parkside",
      "evidence": "Parkside",
      "evidence_found": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 1349.99,
      "evidence": "1349.99 USD",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1349.99,
      "evidence": "1349.99 USD",
      "evidence_found": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 64.0,
      "evidence": "Queen Bed: 64\" W",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 64.0,
      "evidence": "Queen Bed: 64\" W",
      "evidence_found": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 90.0,
-     "evidence": "90\" D",
+     "evidence": "64\" W x 90\" D",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 90.0,
      "evidence": "90\" D",
      "evidence_found": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 56.0,
-     "evidence": "56\" H; Weight: 162 lbs.",
+     "evidence": "90\" D x 56\" H; Weight: 162 lbs.",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 56.0,
      "evidence": "56\" H",
      "evidence_found": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -219,11 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -236,14 +236,14 @@
      "value": 162.0,
      "evidence": "Weight: 162 lbs.",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 162.0,
      "evidence": "Weight: 162 lbs.",
      "evidence_found": true,
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   },
@@ -264,7 +264,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed and measured with the Queen Bed dimensions. The record does not say whether the 1349.99 price belongs to that variant. measured_piece is left null because a single bed is sold, though the page lists several pieces."
+     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed with Queen bed dimensions. The price is assumed to apply to the selected variant. Colour is taken from the Color spec 'Brown'; the description calls the finish 'Brownstone'."
     },
     {
      "source": "gpt-6.3-astra",
@@ -274,7 +274,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The selected variant is the queen bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
+     "reasoning": "The selected variant is the Queen Bed only, not a bedroom set. The listed color is Brown, described as a Brownstone finish."
     }
    ]
   }

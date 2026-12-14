@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2301,
+  "output_tokens": 301
+ },
+ "answer": {
+  "notes": "Dimensions are for the dining table without the extension leaf. With the 18-inch leaf installed, the table width increases to 95.75 inches.",
+  "in_scope": true,
+  "name": "Hudson Ferry 7-piece Dining Set",
+  "brand": "AICO",
+  "collection": "Hudson Ferry",
+  "furniture_type": "dining-set",
+  "rooms": [
+   "dining"
+  ],
+  "price": 1999.99,
+  "original_price": null,
+  "width_in": 77.75,
+  "depth_in": 42.0,
+  "height_in": 30.5,
+  "measured_piece": "dining table",
+  "weight_lb": 158.0,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Hudson Ferry 7-piece Dining Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: AICO"
+   },
+   {
+    "field": "collection",
+    "quote": "Dining Collections|Hudson Ferry"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 1999.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Without leaf: 42” W x 77.75” L x 30.5” H"
+   },
+   {
+    "field": "depth_in",
+    "quote": "Without leaf: 42” W x 77.75” L x 30.5” H"
+   },
+   {
+    "field": "height_in",
+    "quote": "Without leaf: 42” W x 77.75” L x 30.5” H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 158 lbs."
+   }
+  ]
+ }
+}

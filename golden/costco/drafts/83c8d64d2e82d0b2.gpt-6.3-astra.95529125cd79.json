@@ -1,0 +1,51 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2015,
+  "output_tokens": 170
+ },
+ "answer": {
+  "notes": "No dimensions or weight are stated for the selected One Door variant.",
+  "in_scope": true,
+  "name": "OVE Decors Carlow Medicine Cabinet",
+  "brand": "OVE Decors",
+  "collection": "Carlow",
+  "furniture_type": "bathroom-cabinet",
+  "rooms": [
+   "bathroom"
+  ],
+  "price": 239.99,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Chrome",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "OVE Decors Carlow Medicine Cabinet"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: OVE Decors"
+   },
+   {
+    "field": "collection",
+    "quote": "Carlow"
+   },
+   {
+    "field": "price",
+    "quote": "239.99 USD"
+   }
+  ]
+ }
+}

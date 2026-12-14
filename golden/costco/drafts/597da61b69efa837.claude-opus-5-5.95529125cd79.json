@@ -1,0 +1,55 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 476,
+  "output_tokens": 884,
+  "cache_read_input_tokens": 3448
+ },
+ "answer": {
+  "notes": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank.",
+  "in_scope": true,
+  "name": "St. Louis 7-piece Woven Dining Set",
+  "brand": null,
+  "collection": "St. Louis",
+  "furniture_type": "patio-dining-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1199.97,
+  "original_price": null,
+  "width_in": 59.8,
+  "depth_in": 59.8,
+  "height_in": 36.2,
+  "measured_piece": "dining table",
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "St. Louis 7-piece Woven Dining Set"
+   },
+   {
+    "field": "collection",
+    "quote": "St. Louis"
+   },
+   {
+    "field": "price",
+    "quote": "1199.97 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "59.8 in. x 36.2 in. Diameter"
+   },
+   {
+    "field": "depth_in",
+    "quote": "59.8 in. x 36.2 in. Diameter"
+   },
+   {
+    "field": "height_in",
+    "quote": "59.8 in. x 36.2 in. Diameter"
+   }
+  ]
+ }
+}

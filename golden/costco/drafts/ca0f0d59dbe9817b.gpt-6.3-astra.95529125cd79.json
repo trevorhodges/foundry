@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2315,
+  "output_tokens": 220
+ },
+ "answer": {
+  "notes": "The Brand field is blank. Alexandra is the product line named in the title.",
+  "in_scope": true,
+  "name": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
+  "brand": null,
+  "collection": "Alexandra",
+  "furniture_type": "vanity-table",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 749.99,
+  "original_price": null,
+  "width_in": 51.0,
+  "depth_in": 21.5,
+  "height_in": 63.5,
+  "measured_piece": null,
+  "weight_lb": 200.6,
+  "colour_variants": [
+   {
+    "name": "Bright White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Tresanti Alexandra Vanity Table with LED Lighted Mirror"
+   },
+   {
+    "field": "collection",
+    "quote": "Alexandra"
+   },
+   {
+    "field": "price",
+    "quote": "749.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "51\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "21.5\" L"
+   },
+   {
+    "field": "height_in",
+    "quote": "63.5\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 200.6 lbs"
+   }
+  ]
+ }
+}

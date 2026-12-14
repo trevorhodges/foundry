@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2043,
+  "output_tokens": 265
+ },
+ "answer": {
+  "notes": "Clear is mapped to white as the nearest available colour family. Dimensions and weight are for one end table.",
+  "in_scope": true,
+  "name": "Jeremy 2-piece Glass End Table Set",
+  "brand": "Noble House",
+  "collection": "Jeremy",
+  "furniture_type": "occasional-table-set",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 329.99,
+  "original_price": null,
+  "width_in": 19.8,
+  "depth_in": 15.8,
+  "height_in": 17.75,
+  "measured_piece": "end table",
+  "weight_lb": 43.5,
+  "colour_variants": [
+   {
+    "name": "Clear",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Jeremy 2-piece Glass End Table Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Noble House"
+   },
+   {
+    "field": "collection",
+    "quote": "Jeremy"
+   },
+   {
+    "field": "price",
+    "quote": "329.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "19.8\" L"
+   },
+   {
+    "field": "depth_in",
+    "quote": "15.8\" W"
+   },
+   {
+    "field": "height_in",
+    "quote": "17.75\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight (each): 43.5 lbs"
+   }
+  ]
+ }
+}

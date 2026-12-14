@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 643,
+  "output_tokens": 809,
+  "cache_read_input_tokens": 3448
+ },
+ "answer": {
+  "notes": "Recliner sold with an ottoman, typed as recliner (no recliner-set type); the recliner's dimensions are used. Height is given as a range (39.75–43.75\") and the maximum was taken. Collection could be 'Stressless' or 'Magic'; 'Magic' was chosen as the model line.",
+  "in_scope": true,
+  "name": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+  "brand": null,
+  "collection": "Magic",
+  "furniture_type": "recliner",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 1999.99,
+  "original_price": null,
+  "width_in": 32.0,
+  "depth_in": 30.25,
+  "height_in": 43.75,
+  "measured_piece": "recliner",
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Cream",
+    "family": "cream"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Ekornes Stressless Magic Classic Recliner & Ottoman"
+   },
+   {
+    "field": "collection",
+    "quote": "Stressless Magic Classic"
+   },
+   {
+    "field": "price",
+    "quote": "1999.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Recliner: 32\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "30.25\" D"
+   },
+   {
+    "field": "height_in",
+    "quote": "39.75 – 43.75\" H"
+   }
+  ]
+ }
+}

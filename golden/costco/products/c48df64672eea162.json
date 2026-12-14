@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": false,
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra",
@@ -29,7 +29,7 @@
      "source": "claude-opus-5-5",
      "evidence": "COSCO 3 Wide Step Folding Step Stool",
      "evidence_found": true,
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -41,7 +41,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -53,7 +53,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -65,7 +65,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -79,7 +79,7 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra",
@@ -92,7 +92,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -104,7 +104,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -116,7 +116,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -128,7 +128,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -140,7 +140,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -152,7 +152,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -164,7 +164,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -178,7 +178,7 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Step stools are explicitly out of scope, so all other fields are null or empty."
+     "reasoning": "Step stool filed under Ladders; step stools are explicitly out of scope, so all other fields are null/empty."
     },
     {
      "source": "gpt-6.3-astra",

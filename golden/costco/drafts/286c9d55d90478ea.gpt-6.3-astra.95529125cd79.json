@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1996,
+  "output_tokens": 278
+ },
+ "answer": {
+  "notes": "",
+  "in_scope": true,
+  "name": "Sandia Leather Power Recliner with Power Headrest",
+  "brand": "Cheers",
+  "collection": "Sandia",
+  "furniture_type": "recliner",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 699.99,
+  "original_price": null,
+  "width_in": 42.5,
+  "depth_in": 42.0,
+  "height_in": 42.5,
+  "measured_piece": null,
+  "weight_lb": 157.6,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Sandia Leather Power Recliner with Power Headrest"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Cheers"
+   },
+   {
+    "field": "collection",
+    "quote": "Sandia"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 699.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "W x L x H: 42.5 in. x 42 in. x 42.5 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "W x L x H: 42.5 in. x 42 in. x 42.5 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "W x L x H: 42.5 in. x 42 in. x 42.5 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Chair Weight: 157.6 lb."
+   }
+  ]
+ }
+}

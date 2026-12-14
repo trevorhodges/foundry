@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence_found": true,
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -52,36 +52,38 @@
      "value": "NewAge",
      "evidence": "Brand field: NewAge",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "NewAge",
      "evidence": "Brand field: NewAge",
      "evidence_found": true,
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
   "collection": {
    "value": "Pro 3.0",
-   "status": "disputed",
+   "status": "verified",
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "value": "Pro 3.0",
+     "value": "Pro 3.0 Series",
      "evidence": "Pro 3.0 Series",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Pro 3.0 Series",
      "evidence": "Pro 3.0 Series",
      "evidence_found": true,
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
-   ]
+   ],
+   "verified_by": "review",
+   "verified_at": "2026-12-14T03:23:08+00:00"
   },
   "furniture_type": {
    "value": "cabinet",
@@ -90,12 +92,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "cabinet",
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "cabinet",
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -110,14 +112,14 @@
      "value": [
       "garage"
      ],
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "garage"
      ],
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ],
    "verified_by": "review",
@@ -131,16 +133,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 5999.99,
-     "evidence": "5999.99 USD",
+     "evidence": "Price: 5999.99 USD",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 5999.99,
-     "evidence": "Price: 5999.99 USD",
+     "evidence": "5999.99 USD",
      "evidence_found": true,
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -149,11 +151,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -162,11 +164,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -175,11 +177,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -188,11 +190,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -201,11 +203,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -214,11 +216,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ]
   },
@@ -263,7 +265,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Garage storage cabinet set, so it is in scope. No set type fits, so it is typed as cabinet. The record gives no dimensions or weight. The colour options combine the cabinet colour with the worktop material; only the cabinet colours are listed."
+     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -285,7 +287,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "The listing gives no dimensions or weight for the cabinet set or its individual pieces. The eight options represent four distinct cabinet colours with two worktop materials."
+     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
     }
    ],
    "verified_by": "review",

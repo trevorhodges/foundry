@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
      "evidence": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
      "evidence_found": true,
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
      "evidence": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
      "evidence_found": true,
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -65,27 +65,30 @@
      "value": "Alexandra",
      "evidence": "Tresanti Alexandra Vanity Table",
      "evidence_found": true,
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Alexandra",
      "evidence": "Alexandra",
      "evidence_found": true,
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
   "furniture_type": {
+   "value": "vanity-table",
    "status": "agreed",
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "value": "vanity-table",
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "value": "vanity-table",
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -100,14 +103,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -120,14 +123,14 @@
      "value": 749.99,
      "evidence": "749.99 USD",
      "evidence_found": true,
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 749.99,
      "evidence": "749.99 USD",
      "evidence_found": true,
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -136,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -153,14 +156,14 @@
      "value": 51.0,
      "evidence": "51\" W",
      "evidence_found": true,
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 51.0,
      "evidence": "51\" W",
      "evidence_found": true,
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -173,14 +176,14 @@
      "value": 21.5,
      "evidence": "21.5\" L",
      "evidence_found": true,
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 21.5,
      "evidence": "21.5\" L",
      "evidence_found": true,
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -193,14 +196,14 @@
      "value": 63.5,
      "evidence": "63.5\" H",
      "evidence_found": true,
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 63.5,
      "evidence": "63.5\" H",
      "evidence_found": true,
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -209,11 +212,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -226,14 +229,14 @@
      "value": 200.6,
      "evidence": "Weight: 200.6 lbs",
      "evidence_found": true,
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 200.6,
      "evidence": "Weight: 200.6 lbs",
      "evidence_found": true,
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   },
@@ -254,7 +257,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "A makeup vanity table has no exact match in the type vocabulary (bathroom-vanity does not apply), so furniture_type is null. The record's 'L' value (21.5) is the shorter horizontal measurement, so it is treated as depth. 'Alexandra' is taken as the collection; Tresanti appears only in the title, so brand is null because the Brand field is blank."
+     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -264,7 +267,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "This is a bedroom makeup vanity, not a bathroom vanity, and no matching furniture type is listed. The brand field is blank."
+     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
     }
    ]
   }

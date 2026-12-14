@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "DPS Centurion Gaming Chair with Adjustable Headrest",
      "evidence": "DPS Centurion Gaming Chair with Adjustable Headrest",
      "evidence_found": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "DPS Centurion Gaming Chair with Adjustable Headrest",
      "evidence": "DPS Centurion Gaming Chair with Adjustable Headrest",
      "evidence_found": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "DPS",
-     "evidence": "Brand field: DPS",
+     "evidence": "Brand: DPS",
      "evidence_found": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "DPS",
      "evidence": "Brand field: DPS",
      "evidence_found": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Centurion",
      "evidence": "DPS Centurion Gaming Chair",
      "evidence_found": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Centurion",
      "evidence": "Centurion",
      "evidence_found": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "gaming-chair",
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "gaming-chair",
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -112,7 +112,7 @@
       "game-room",
       "home-office"
      ],
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
@@ -120,7 +120,7 @@
       "game-room",
       "home-office"
      ],
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -133,14 +133,14 @@
      "value": 149.99,
      "evidence": "149.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 149.99,
      "evidence": "Price: 149.99 USD",
      "evidence_found": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -149,11 +149,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -164,16 +164,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 28.5,
-     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 28.5,
-     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
      "evidence_found": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -184,16 +184,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 27.2,
-     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 27.2,
-     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
      "evidence_found": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -204,16 +204,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 45.7,
-     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 45.7,
-     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
      "evidence_found": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -222,11 +222,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 48.72,
      "evidence": "Chair - Weight: 48.72 lb",
      "evidence_found": true,
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 48.72,
      "evidence": "Chair - Weight: 48.72 lb",
      "evidence_found": true,
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Dimensions are from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in). The description gives 27.25 in depth and an adjustable height of 45.7-49.4 in. 'Centurion' is taken as the product line."
+     "reasoning": "Treated 'Centurion' as the product line name; that is a judgement call. Dimensions come from the spec row (W x L x H: 28.5 x 27.2 x 45.7 in.). The description instead gives 27.25 in. for the shorter side and a height range up to 49.4 in."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "The specifications give a depth of 27.2 in. and height of 45.7 in.; the description gives a slightly more precise depth of 27.25 in. and an adjustable height range of 45.7–49.4 in. The structured specification values are used."
+     "reasoning": "The specifications list a depth of 27.2 inches and height of 45.7 inches, while the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The labelled specification dimensions are used."
     }
    ]
   }

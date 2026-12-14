@@ -14,12 +14,11 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "value": true
     }
    ]
   },
@@ -32,14 +31,13 @@
      "value": "Jade Cast Stone Bench with Handles",
      "evidence": "Jade Cast Stone Bench with Handles",
      "evidence_found": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Jade Cast Stone Bench with Handles",
      "evidence": "Jade Cast Stone Bench with Handles",
-     "evidence_found": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "evidence_found": true
     }
    ]
   },
@@ -52,14 +50,13 @@
      "value": "Jade Bath",
      "evidence": "Brand field: Jade Bath",
      "evidence_found": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Jade Bath",
      "evidence": "Jade Bath",
-     "evidence_found": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "evidence_found": true
     }
    ]
   },
@@ -72,14 +69,13 @@
      "value": "Designer Series",
      "evidence": "Jade's Designer Series bench",
      "evidence_found": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Designer Series",
-     "evidence": "Designer Series",
-     "evidence_found": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "evidence": "Jade's Designer Series bench",
+     "evidence_found": true
     }
    ]
   },
@@ -90,12 +86,11 @@
     {
      "source": "claude-opus-5-5",
      "value": "bench",
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": "bench",
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "value": "bench"
     }
    ]
   },
@@ -110,14 +105,13 @@
      "value": [
       "bathroom"
      ],
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bathroom"
-     ],
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     ]
     }
    ]
   },
@@ -130,14 +124,13 @@
      "value": 134.99,
      "evidence": "Price: 134.99 USD",
      "evidence_found": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 134.99,
      "evidence": "134.99 USD",
-     "evidence_found": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "evidence_found": true
     }
    ]
   },
@@ -146,11 +139,10 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
-     "source": "gpt-6.3-astra",
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "source": "gpt-6.3-astra"
     }
    ]
   },
@@ -163,14 +155,13 @@
      "value": 15.75,
      "evidence": "15.75\"L",
      "evidence_found": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 15.75,
      "evidence": "15.75\"L",
-     "evidence_found": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "evidence_found": true
     }
    ]
   },
@@ -183,14 +174,13 @@
      "value": 11.81,
      "evidence": "11.81\"W",
      "evidence_found": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 11.81,
      "evidence": "11.81\"W",
-     "evidence_found": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "evidence_found": true
     }
    ]
   },
@@ -203,14 +193,13 @@
      "value": 16.93,
      "evidence": "16.93\"H",
      "evidence_found": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 16.93,
      "evidence": "16.93\"H",
-     "evidence_found": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "evidence_found": true
     }
    ]
   },
@@ -219,11 +208,10 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
-     "source": "gpt-6.3-astra",
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "source": "gpt-6.3-astra"
     }
    ]
   },
@@ -236,14 +224,13 @@
      "value": 8.16,
      "evidence": "8.16 lbs",
      "evidence_found": true,
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 8.16,
      "evidence": "8.16 lbs",
-     "evidence_found": true,
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     "evidence_found": true
     }
    ]
   },
@@ -264,7 +251,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "A cast stone shower/tub bench filed under Bathroom Accessories. Treated as an in-scope bench, though it could be read as a bath accessory. 'Designer Series' is taken as the collection from the description."
+     "reasoning": "A shower or tub bench filed under Bathroom Accessories; treated as in-scope bathroom furniture (bench), though it is borderline. 'Designer Series' is taken as the collection from the description. L x W gives width 15.75 and depth 11.81."
     },
     {
      "source": "gpt-6.3-astra",
@@ -273,8 +260,7 @@
        "name": "Matte White",
        "family": "white"
       }
-     ],
-     "reasoning": "This is a bathroom seating bench, not a step stool. The longer horizontal measurement is recorded as width."
+     ]
     }
    ]
   }

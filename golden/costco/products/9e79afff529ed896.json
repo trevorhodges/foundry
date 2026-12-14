@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
      "evidence": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
      "evidence_found": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
      "evidence": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
      "evidence_found": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Bestar",
      "evidence": "Bestar",
      "evidence_found": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Bestar",
      "evidence": "Brand field: Bestar",
      "evidence_found": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Baton Rouge",
-     "evidence": "Baton Rouge Queen Wall Bed",
+     "evidence": "Baton Rouge",
      "evidence_found": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Baton Rouge",
      "evidence": "Baton Rouge",
      "evidence_found": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 2799.99,
      "evidence": "2799.99 USD",
      "evidence_found": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2799.99,
      "evidence": "Price: 2799.99 USD",
      "evidence_found": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 64.6,
      "evidence": "64.6″ (W)",
      "evidence_found": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 64.6,
      "evidence": "64.6″ (W)",
      "evidence_found": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 20.3,
      "evidence": "20.3″ (D)",
      "evidence_found": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 20.3,
      "evidence": "20.3″ (D)",
      "evidence_found": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -203,30 +203,30 @@
      "value": 89.1,
      "evidence": "89.1″ (H)",
      "evidence_found": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 89.1,
      "evidence": "89.1″ (H)",
      "evidence_found": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
   "measured_piece": {
-   "value": "bed",
+   "value": "wall bed",
    "status": "agreed",
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "value": "bed",
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "value": "wall bed",
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 358.0,
      "evidence": "Weight: 358lbs.",
      "evidence_found": true,
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 358.0,
      "evidence": "Weight: 358lbs.",
      "evidence_found": true,
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Wall bed sold with two storage units, so classed as a bedroom-set and measured on the wall bed (stated dimensions are for the bed in its closed position)."
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, measured by the wall bed. The closed (stored) wall-bed dimensions are used. 'Baton Rouge' is taken as the collection."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "The selected variant includes the queen wall bed and two storage units. Dimensions and weight refer to the wall bed alone."
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, excluding the two storage units."
     }
    ]
   }

@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -31,7 +31,7 @@
      "value": "Harstine Leather Chair",
      "evidence": "Harstine Leather Chair",
      "evidence_found": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -50,7 +50,7 @@
      "value": "Simon Li",
      "evidence": "Brand field: Simon Li",
      "evidence_found": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -69,12 +69,12 @@
      "value": "Harstine",
      "evidence": "Harstine Leather Chair",
      "evidence_found": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Harstine",
-     "evidence": "Harstine Leather Chair",
+     "evidence": "Harstine",
      "evidence_found": true
     }
    ]
@@ -86,7 +86,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "accent-chair",
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -105,7 +105,7 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -122,9 +122,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 599.99,
-     "evidence": "Price: 599.99 USD",
+     "evidence": "599.99 USD",
      "evidence_found": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -139,7 +139,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra"
@@ -155,7 +155,7 @@
      "value": 35.0,
      "evidence": "35” W",
      "evidence_found": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -174,7 +174,7 @@
      "value": 33.4,
      "evidence": "33.4” L",
      "evidence_found": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -193,7 +193,7 @@
      "value": 32.0,
      "evidence": "32” H",
      "evidence_found": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -208,7 +208,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra"
@@ -224,7 +224,7 @@
      "value": 51.0,
      "evidence": "Weight: 51 lbs",
      "evidence_found": true,
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -251,7 +251,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Treated 'Harstine' as the collection or line name from the title, though the record never calls it a series. The record labels 35 in as width and 33.4 in as length, so 33.4 in is used as depth."
+     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
     },
     {
      "source": "gpt-6.3-astra",

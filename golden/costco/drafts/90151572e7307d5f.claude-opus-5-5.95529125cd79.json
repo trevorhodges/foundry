@@ -1,0 +1,60 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 411,
+  "output_tokens": 959,
+  "cache_read_input_tokens": 3448
+ },
+ "answer": {
+  "notes": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row.",
+  "in_scope": true,
+  "name": "Well Universal 9ft Shuffleboard Table",
+  "brand": "Well Universal",
+  "collection": null,
+  "furniture_type": "game-table",
+  "rooms": [
+   "game-room"
+  ],
+  "price": 599.99,
+  "original_price": null,
+  "width_in": 24.5,
+  "depth_in": null,
+  "height_in": 32.5,
+  "measured_piece": null,
+  "weight_lb": 240.0,
+  "colour_variants": [
+   {
+    "name": "Walnut",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Well Universal 9ft Shuffleboard Table"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Well Universal"
+   },
+   {
+    "field": "price",
+    "quote": "599.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Dimensions - Width: 24.5 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "Dimensions - Height: 32.5 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 240 lb."
+   }
+  ]
+ }
+}

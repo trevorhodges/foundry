@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -31,7 +31,7 @@
      "value": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
      "evidence": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
      "evidence_found": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -50,7 +50,7 @@
      "value": "Tresanti",
      "evidence": "Brand field: Tresanti",
      "evidence_found": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -69,7 +69,7 @@
      "value": "Reddington",
      "evidence": "Tresanti Reddington TV Console",
      "evidence_found": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -86,7 +86,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "tv-stand",
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -105,7 +105,7 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -122,9 +122,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 849.99,
-     "evidence": "Price: 849.99 USD",
+     "evidence": "849.99 USD",
      "evidence_found": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -139,7 +139,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra"
@@ -155,7 +155,7 @@
      "value": 68.0,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -174,7 +174,7 @@
      "value": 19.0,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -193,7 +193,7 @@
      "value": 36.38,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -208,7 +208,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra"
@@ -224,7 +224,7 @@
      "value": 198.0,
      "evidence": "Weight: 198 lb",
      "evidence_found": true,
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",
@@ -251,7 +251,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Electric fireplace TV console, typed as tv-stand. 'Reddington' is treated as the collection name. The colour comes from the finish statement in the description text hidden in the page markup."
+     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
     },
     {
      "source": "gpt-6.3-astra",

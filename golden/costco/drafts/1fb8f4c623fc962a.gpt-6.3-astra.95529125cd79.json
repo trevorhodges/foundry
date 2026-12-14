@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2176,
+  "output_tokens": 265
+ },
+ "answer": {
+  "notes": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection.",
+  "in_scope": true,
+  "name": "OFM Mid-Back Mesh Task Chair",
+  "brand": "OFM",
+  "collection": null,
+  "furniture_type": "office-chair",
+  "rooms": [
+   "home-office"
+  ],
+  "price": 179.99,
+  "original_price": null,
+  "width_in": 24.8,
+  "depth_in": 27.6,
+  "height_in": 44.1,
+  "measured_piece": null,
+  "weight_lb": 40.0,
+  "colour_variants": [
+   {
+    "name": "Black",
+    "family": "black"
+   },
+   {
+    "name": "Blue",
+    "family": "blue"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "OFM Mid-Back Mesh Task Chair"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: OFM"
+   },
+   {
+    "field": "price",
+    "quote": "179.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "24.8\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "27.6\" D"
+   },
+   {
+    "field": "height_in",
+    "quote": "40.2\"-44.1\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "40 Lbs."
+   }
+  ]
+ }
+}

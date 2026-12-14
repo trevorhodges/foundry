@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Ashlyn 3-in 1 TV Console",
      "evidence": "Ashlyn 3-in 1 TV Console",
      "evidence_found": true,
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Ashlyn 3-in 1 TV Console",
      "evidence": "Ashlyn 3-in 1 TV Console",
      "evidence_found": true,
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Whalen",
-     "evidence": "Brand: Whalen",
+     "evidence": "Whalen",
      "evidence_found": true,
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Whalen",
-     "evidence": "Brand: Whalen",
+     "evidence": "Brand field: Whalen",
      "evidence_found": true,
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Ashlyn",
-     "evidence": "Ashlyn 3-in 1 TV Console",
+     "evidence": "Ashlyn",
      "evidence_found": true,
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Ashlyn",
      "evidence": "Ashlyn",
      "evidence_found": true,
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "tv-stand",
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "tv-stand",
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 649.99,
      "evidence": "649.99 USD",
      "evidence_found": true,
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 649.99,
      "evidence": "649.99 USD",
      "evidence_found": true,
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 72.0,
      "evidence": "21 in. x 72 in. x 24.2 in.",
      "evidence_found": true,
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 72.0,
      "evidence": "21 in. x 72 in. x 24.2 in.",
      "evidence_found": true,
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 21.0,
      "evidence": "21 in. x 72 in. x 24.2 in.",
      "evidence_found": true,
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 21.0,
      "evidence": "21 in. x 72 in. x 24.2 in.",
      "evidence_found": true,
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -203,14 +203,14 @@
      "value": 24.2,
      "evidence": "21 in. x 72 in. x 24.2 in.",
      "evidence_found": true,
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 24.2,
      "evidence": "21 in. x 72 in. x 24.2 in.",
      "evidence_found": true,
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -219,11 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
@@ -232,44 +232,50 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
    ]
   },
   "colour_variants": {
    "value": [
     {
-     "name": "Gray and White Two-Tone",
+     "name": "Gray and White",
      "family": "gray"
     }
    ],
-   "status": "disputed",
+   "status": "verified",
    "proposals": [
     {
      "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      },
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Width and depth come from the W x L x H spec, with the longer horizontal measurement (72 in) taken as width. Height is the console alone (24.2 in); with the TV post it extends to 59.2 in. 'Ashlyn' is treated as the collection name. The single two-tone finish is listed as Gray and White."
+    },
+    {
+     "source": "gpt-6.3-astra",
      "value": [
       {
        "name": "Gray and White Two-Tone",
        "family": "gray"
       }
      ],
-     "reasoning": "Height 24.2 in is the console alone; the 59.2 in upper figure includes the TV post. The 134.9 lb figure is TV capacity, not product weight. The single finish is gray and white two-tone and is listed as one colour. 'Ashlyn' is taken as the collection name from the title."
-    },
-    {
-     "source": "gpt-6.3-astra",
-     "value": [
-      {
-       "name": "Gray and White",
-       "family": "gray"
-      }
-     ],
-     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The stated 134.9 lb is the TV weight limit, not the console's weight."
+     "reasoning": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight."
     }
-   ]
+   ],
+   "verified_by": "review",
+   "verified_at": "2026-12-14T03:22:48+00:00"
   }
  }
 }

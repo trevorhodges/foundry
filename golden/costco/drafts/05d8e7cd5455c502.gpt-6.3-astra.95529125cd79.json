@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2339,
+  "output_tokens": 304
+ },
+ "answer": {
+  "notes": "The console itself is 24.2 inches high; the description gives a maximum height of 59.2 inches with the TV mounting assembly. The 134.9 lb figure is the TV weight limit, not the console's weight.",
+  "in_scope": true,
+  "name": "Ashlyn 3-in 1 TV Console",
+  "brand": "Whalen",
+  "collection": "Ashlyn",
+  "furniture_type": "tv-stand",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 649.99,
+  "original_price": null,
+  "width_in": 72.0,
+  "depth_in": 21.0,
+  "height_in": 24.2,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Gray and White Two-Tone",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Ashlyn 3-in 1 TV Console"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Whalen"
+   },
+   {
+    "field": "collection",
+    "quote": "Ashlyn"
+   },
+   {
+    "field": "price",
+    "quote": "649.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "21 in. x 72 in. x 24.2 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "21 in. x 72 in. x 24.2 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "21 in. x 72 in. x 24.2 in."
+   }
+  ]
+ }
+}

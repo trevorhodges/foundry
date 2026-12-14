@@ -14,12 +14,11 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "value": true
     }
    ]
   },
@@ -32,14 +31,13 @@
      "value": "Huntlee 5-piece Cal-King Bedroom Set",
      "evidence": "Huntlee 5-piece Cal-King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Huntlee 5-piece Cal-King Bedroom Set",
      "evidence": "Huntlee 5-piece Cal-King Bedroom Set",
-     "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "evidence_found": true
     }
    ]
   },
@@ -50,16 +48,15 @@
     {
      "source": "claude-opus-5-5",
      "value": "Northridge Home",
-     "evidence": "Brand field: Northridge Home",
+     "evidence": "Northridge Home",
      "evidence_found": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Northridge Home",
      "evidence": "Brand field: Northridge Home",
-     "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "evidence_found": true
     }
    ]
   },
@@ -72,14 +69,13 @@
      "value": "Huntlee",
      "evidence": "The Huntlee Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Huntlee",
      "evidence": "The Huntlee Bedroom Collection",
-     "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "evidence_found": true
     }
    ]
   },
@@ -90,12 +86,11 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": "bedroom-set",
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "value": "bedroom-set"
     }
    ]
   },
@@ -110,14 +105,13 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
-     ],
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     ]
     }
    ]
   },
@@ -128,16 +122,15 @@
     {
      "source": "claude-opus-5-5",
      "value": 3399.99,
-     "evidence": "Price: 3399.99 USD",
+     "evidence": "3399.99 USD",
      "evidence_found": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 3399.99,
      "evidence": "Price: 3399.99 USD",
-     "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "evidence_found": true
     }
    ]
   },
@@ -146,11 +139,10 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
-     "source": "gpt-6.3-astra",
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "source": "gpt-6.3-astra"
     }
    ]
   },
@@ -161,16 +153,15 @@
     {
      "source": "claude-opus-5-5",
      "value": 75.5,
-     "evidence": "Overall: 75.5\"W",
+     "evidence": "75.5\"W",
      "evidence_found": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 75.5,
      "evidence": "75.5\"W",
-     "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "evidence_found": true
     }
    ]
   },
@@ -183,14 +174,13 @@
      "value": 89.6,
      "evidence": "89.6\"D",
      "evidence_found": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 89.6,
      "evidence": "89.6\"D",
-     "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "evidence_found": true
     }
    ]
   },
@@ -203,14 +193,13 @@
      "value": 60.0,
      "evidence": "60.0\"H",
      "evidence_found": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 60.0,
      "evidence": "60.0\"H",
-     "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "evidence_found": true
     }
    ]
   },
@@ -221,12 +210,11 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": "bed",
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "value": "bed"
     }
    ]
   },
@@ -239,14 +227,13 @@
      "value": 233.9,
      "evidence": "Weight: 233.9lbs.",
      "evidence_found": true,
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 233.9,
      "evidence": "Weight: 233.9lbs./ 106.3kg.",
-     "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     "evidence_found": true
     }
    ]
   },
@@ -267,7 +254,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Bedroom set measured by the Cal-King bed. Width and depth are taken as labelled (75.5\"W x 89.6\"D). Colour comes from the 'Color: Brown' spec row."
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed as stated. Collection taken from 'Huntlee Bedroom Collection'."
     },
     {
      "source": "gpt-6.3-astra",
@@ -276,8 +263,7 @@
        "name": "Brown",
        "family": "brown"
       }
-     ],
-     "reasoning": "Dimensions and weight are for the Cal-King bed, the primary piece of the five-piece bedroom set."
+     ]
     }
    ]
   }

@@ -1,0 +1,71 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 3264,
+  "output_tokens": 253
+ },
+ "answer": {
+  "notes": "The selected variant is the Queen Bed only, not a bedroom set. Dimensions and weight are for that bed.",
+  "in_scope": true,
+  "name": "Serenity Bedroom Collection",
+  "brand": "Springhill Designs",
+  "collection": "Serenity",
+  "furniture_type": "bed",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 949.99,
+  "original_price": 1249.99,
+  "width_in": 64.0,
+  "depth_in": 87.0,
+  "height_in": 60.0,
+  "measured_piece": null,
+  "weight_lb": 172.0,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Serenity Bedroom Collection"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Springhill Designs"
+   },
+   {
+    "field": "collection",
+    "quote": "the Serenity collection"
+   },
+   {
+    "field": "price",
+    "quote": "949.99 USD"
+   },
+   {
+    "field": "original_price",
+    "quote": "was 1249.99"
+   },
+   {
+    "field": "width_in",
+    "quote": "Queen Bed: 64\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "87\" D"
+   },
+   {
+    "field": "height_in",
+    "quote": "60\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 172 lbs."
+   }
+  ]
+ }
+}

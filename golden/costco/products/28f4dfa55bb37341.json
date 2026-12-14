@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Urban Islands Fire Table by Bull Outdoor Products",
      "evidence": "Urban Islands Fire Table by Bull Outdoor Products",
      "evidence_found": true,
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Urban Islands Fire Table by Bull Outdoor Products",
      "evidence": "Urban Islands Fire Table by Bull Outdoor Products",
      "evidence_found": true,
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Urban Islands",
      "evidence": "Brand field: Urban Islands",
      "evidence_found": true,
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Urban Islands",
      "evidence": "Brand field: Urban Islands",
      "evidence_found": true,
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -68,11 +68,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "fire-pit-table",
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "fire-pit-table",
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "outdoor"
      ],
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -121,16 +121,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 1599.99,
-     "evidence": "Price: 1599.99 USD",
+     "evidence": "1599.99 USD",
      "evidence_found": true,
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1599.99,
      "evidence": "1599.99 USD",
      "evidence_found": true,
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -152,11 +152,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -165,11 +165,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -178,11 +178,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -191,11 +191,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -204,11 +204,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   },
@@ -219,12 +219,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "No dimensions, weight or colour names are stated; the features give no colour, only fuel options. 'Urban Islands' is given as the brand, so it is not repeated as a collection, though it may be Bull's product line."
+     "reasoning": "Urban Islands appears as the Brand field, so it is not repeated as collection. No colour is named; the features mention only a two-tone tile top and stucco base. No dimensions or weight are stated. The variants differ only by fuel."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [],
-     "reasoning": "The variants differ only by fuel type. No specific colours, dimensions or weight are stated."
+     "reasoning": "The variants differ by fuel type only. No colours, dimensions or weight are stated."
     }
    ]
   }

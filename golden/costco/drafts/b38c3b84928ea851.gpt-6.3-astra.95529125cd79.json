@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2250,
+  "output_tokens": 282
+ },
+ "answer": {
+  "notes": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish.",
+  "in_scope": true,
+  "name": "North Haven Adjustable Height Desk",
+  "brand": "Springhill Designs",
+  "collection": "North Haven",
+  "furniture_type": "standing-desk",
+  "rooms": [
+   "home-office"
+  ],
+  "price": 1599.99,
+  "original_price": null,
+  "width_in": 60.0,
+  "depth_in": 28.0,
+  "height_in": 31.5,
+  "measured_piece": null,
+  "weight_lb": 186.0,
+  "colour_variants": [
+   {
+    "name": "Ivory",
+    "family": "cream"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "North Haven Adjustable Height Desk"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Springhill Designs"
+   },
+   {
+    "field": "collection",
+    "quote": "The North Haven Collection"
+   },
+   {
+    "field": "price",
+    "quote": "1599.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "60\"W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "28\"D"
+   },
+   {
+    "field": "height_in",
+    "quote": "31.5\" - 48.8\"H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "186 lbs."
+   }
+  ]
+ }
+}

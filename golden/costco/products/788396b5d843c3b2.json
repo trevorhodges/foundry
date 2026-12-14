@@ -14,11 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": false,
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": false
+     "value": false,
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -29,10 +30,11 @@
      "source": "claude-opus-5-5",
      "evidence": "Live 2 Lounge Ladies' 4-piece Essentials Lounge Set",
      "evidence_found": true,
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -41,10 +43,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -53,10 +56,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -65,10 +69,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -79,11 +84,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": []
+     "value": [],
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -92,10 +98,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -104,10 +111,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -116,10 +124,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -128,10 +137,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -140,10 +150,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -152,10 +163,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -164,10 +176,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   },
@@ -178,11 +191,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+     "reasoning": "Women's loungewear clothing set, not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": []
+     "value": [],
+     "reasoning": "This is a women's loungewear set, not furniture."
     }
    ]
   }

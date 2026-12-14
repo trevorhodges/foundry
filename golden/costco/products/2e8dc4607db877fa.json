@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Timmons Leather Power Reclining Loveseat with Power Headrest",
      "evidence": "Timmons Leather Power Reclining Loveseat with Power Headrest",
      "evidence_found": true,
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Timmons Leather Power Reclining Loveseat with Power Headrest",
      "evidence": "Timmons Leather Power Reclining Loveseat with Power Headrest",
      "evidence_found": true,
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -65,14 +65,14 @@
      "value": "Timmons",
      "evidence": "Timmons Leather Power Reclining Loveseat",
      "evidence_found": true,
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Timmons",
      "evidence": "Timmons",
      "evidence_found": true,
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "loveseat",
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "loveseat",
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 899.97,
      "evidence": "899.97 USD",
      "evidence_found": true,
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 899.97,
      "evidence": "899.97 USD",
      "evidence_found": true,
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -154,16 +154,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 57.09,
-     "evidence": "Overall: 57.09” L",
+     "evidence": "57.09” L",
      "evidence_found": true,
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 57.09,
      "evidence": "57.09” L",
      "evidence_found": true,
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -174,16 +174,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 40.16,
-     "evidence": "D 40.16” W",
+     "evidence": "40.16” W",
      "evidence_found": true,
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 40.16,
      "evidence": "D 40.16” W",
      "evidence_found": true,
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -194,16 +194,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 41.34,
-     "evidence": "H 41.34” H",
+     "evidence": "41.34” H",
      "evidence_found": true,
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 41.34,
      "evidence": "H 41.34” H",
      "evidence_found": true,
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -212,11 +212,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -229,14 +229,14 @@
      "value": 205.69,
      "evidence": "Weight: 205.69 lbs.",
      "evidence_found": true,
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 205.69,
      "evidence": "Weight: 205.69 lbs.",
      "evidence_found": true,
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   },
@@ -257,17 +257,17 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Overall dimensions are labelled oddly ('57.09” L x D 40.16” W x H 41.34” H'), so the longer horizontal measurement is taken as width and the shorter as depth. 'Timmons' is treated as the collection name from the title. Brand is blank; the manufacturer field was not used."
+     "reasoning": "Collection 'Timmons' is inferred from the title's leading name. The colour is given as 'Argento leather' and described as light grey. The dimension row 'L x D W x H' is read as width 57.09, depth 40.16, height 41.34."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       {
-       "name": "Argento",
+       "name": "Argento leather",
        "family": "gray"
       }
      ],
-     "reasoning": "The retailer names the colour Argento leather and describes it as light grey. The brand field is blank."
+     "reasoning": "The stated colour is Argento leather, described as light grey. The overall length is taken as width and the shorter horizontal measurement as depth."
     }
    ]
   }

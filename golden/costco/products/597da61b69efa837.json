@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "St. Louis 7-piece Woven Dining Set",
      "evidence": "St. Louis 7-piece Woven Dining Set",
      "evidence_found": true,
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "St. Louis 7-piece Woven Dining Set",
      "evidence": "St. Louis 7-piece Woven Dining Set",
      "evidence_found": true,
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -63,16 +63,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "St. Louis",
-     "evidence": "St. Louis 7-piece Woven Dining Set",
+     "evidence": "St. Louis",
      "evidence_found": true,
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "St. Louis",
      "evidence": "St. Louis",
      "evidence_found": true,
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "patio-dining-set",
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "patio-dining-set",
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "outdoor"
      ],
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 1199.97,
      "evidence": "1199.97 USD",
      "evidence_found": true,
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1199.97,
      "evidence": "1199.97 USD",
      "evidence_found": true,
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 59.8,
      "evidence": "59.8 in. x 36.2 in. Diameter",
      "evidence_found": true,
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 36.2,
      "evidence": "36.2 in. Diameter",
      "evidence_found": true,
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ],
    "verified_by": "review",
@@ -179,14 +179,14 @@
      "value": 59.8,
      "evidence": "59.8 in. x 36.2 in. Diameter",
      "evidence_found": true,
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 36.2,
      "evidence": "36.2 in. Diameter",
      "evidence_found": true,
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ],
    "verified_by": "review",
@@ -202,14 +202,14 @@
      "value": 36.2,
      "evidence": "59.8 in. x 36.2 in. Diameter",
      "evidence_found": true,
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 59.8,
      "evidence": "59.8 in. x 36.2 in. Diameter",
      "evidence_found": true,
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ],
    "verified_by": "review",
@@ -223,12 +223,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "dining table",
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "dining table",
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -237,11 +237,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   },
@@ -252,12 +252,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "The table is listed as '59.8 in. x 36.2 in. Diameter'. I took 59.8 as the diameter (width and depth) and 36.2 as the height, following the diameter-plus-one-unlabelled-measurement rule. This is uncertain, since 36.2 in. is tall for a dining table. No colour is stated anywhere in the record."
+     "reasoning": "The table is given as '59.8 in. x 36.2 in. Diameter'. I read 59.8 in. as the diameter (width and depth) and 36.2 in. as the height, under the diameter-plus-one rule; 36.2 in. is tall for a dining table, so this reading is uncertain. No colour is stated, and the Brand field is blank."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [],
-     "reasoning": "The record labels 36.2 in. as the diameter, leaving 59.8 in. as the height. These dimensions are unusual for a dining table but follow the stated labels."
+     "reasoning": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions."
     }
    ]
   }

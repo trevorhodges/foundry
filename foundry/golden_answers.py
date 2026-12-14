@@ -31,7 +31,7 @@ FIELDS: dict[str, tuple[str, float]] = {
     "in_scope": ("bool", 0),
     "name": ("text", 0),
     "brand": ("text", 0),
-    "collection": ("text", 0),
+    "collection": ("label", 0),
     "furniture_type": ("id", 0),
     "rooms": ("set", 0),
     "price": ("number", 0.01),
@@ -39,7 +39,7 @@ FIELDS: dict[str, tuple[str, float]] = {
     "width_in": ("number", 0.5),
     "depth_in": ("number", 0.5),
     "height_in": ("number", 0.5),
-    "measured_piece": ("text", 0),
+    "measured_piece": ("label", 0),
     "weight_lb": ("number", 1.0),
     "colour_variants": ("variants", 0),
 }
@@ -80,6 +80,14 @@ def _norm_text(v: Any) -> str:
     return re.sub(r"[^a-z0-9]+", " ", str(v).casefold()).strip()
 
 
+def _close(a: Any, b: Any) -> bool:
+    """Labels that differ only by extra words: "Walnut" and "Rich Walnut",
+    "Pro 3.0" and "Pro 3.0 Series". Models word these differently from run to
+    run; product names and brands are compared exactly instead."""
+    wa, wb = set(_norm_text(a).split()), set(_norm_text(b).split())
+    return bool(wa and wb) and (wa <= wb or wb <= wa)
+
+
 def same(field: str, a: Any, b: Any) -> bool:
     """Whether two proposed values count as the same answer for a field."""
     kind, tolerance = FIELDS[field]
@@ -92,14 +100,29 @@ def same(field: str, a: Any, b: Any) -> bool:
             return False
     if kind == "text":
         return _norm_text(a) == _norm_text(b)
+    if kind == "label":
+        return _close(a, b)
     if kind == "set":
         return {_norm_text(x) for x in a} == {_norm_text(x) for x in b}
     if kind == "variants":
-
-        def key(vs):
-            return {(_norm_text(v.get("name")), v.get("family")) for v in vs}
-
-        return key(a) == key(b)
+        # Same colours: pair each with one of the same family and a close name
+        if len(a) != len(b):
+            return False
+        left = list(b)
+        for v in a:
+            match = next(
+                (
+                    w
+                    for w in left
+                    if w.get("family") == v.get("family")
+                    and _close(v.get("name"), w.get("name"))
+                ),
+                None,
+            )
+            if match is None:
+                return False
+            left.remove(match)
+        return True
     return a == b
 
 

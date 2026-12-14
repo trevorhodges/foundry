@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -32,7 +32,7 @@
      "value": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
      "evidence": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
      "evidence_found": true,
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -52,7 +52,7 @@
      "value": "Sirio",
      "evidence": "Brand field: Sirio",
      "evidence_found": true,
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -72,7 +72,7 @@
      "value": "Richmond",
      "evidence": "Sirio Richmond 9-piece",
      "evidence_found": true,
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -90,7 +90,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "patio-dining-set",
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -110,7 +110,7 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -130,7 +130,7 @@
      "value": 2699.99,
      "evidence": "2699.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -150,7 +150,7 @@
      "value": 3799.99,
      "evidence": "was 3799.99",
      "evidence_found": true,
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -170,7 +170,7 @@
      "value": 66.3,
      "evidence": "66.3\" Square Dining Table",
      "evidence_found": true,
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -190,7 +190,7 @@
      "value": 66.3,
      "evidence": "66.3\" Square Dining Table",
      "evidence_found": true,
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -206,7 +206,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -221,7 +221,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "dining table",
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -235,7 +235,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -260,7 +260,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Dimensions come only from the feature line '66.3\" Square Dining Table', so width and depth are both 66.3. No height or weight is stated."
+     "reasoning": "Dimensions describe the dining table, given only as a 66.3\" square, so width and depth are 66.3 and height is not stated. 'Richmond' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",

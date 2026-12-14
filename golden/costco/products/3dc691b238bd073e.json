@@ -14,11 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": false,
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": false
+     "value": false,
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -29,10 +30,11 @@
      "source": "claude-opus-5-5",
      "evidence": "Licensed 5-piece Twin Bed Set, Minnie Mouse",
      "evidence_found": true,
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -41,10 +43,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -53,10 +56,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -65,10 +69,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -79,11 +84,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": []
+     "value": [],
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -92,10 +98,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -104,10 +111,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -116,10 +124,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -128,10 +137,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -140,10 +150,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -152,10 +163,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -164,10 +176,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   },
@@ -178,11 +191,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, so it is out of scope. All other fields are null or empty."
+     "reasoning": "This is a bedding set (comforter, sham, sheets, pillowcase), not furniture, despite 'Bed Set' in the title. It is out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": []
+     "value": [],
+     "reasoning": "This is a bedding set containing a comforter, sham, sheets and pillowcase, not furniture."
     }
    ]
   }

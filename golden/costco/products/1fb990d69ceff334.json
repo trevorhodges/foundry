@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "McKinley 8 Drawer Chest",
      "evidence": "McKinley 8 Drawer Chest",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "McKinley 8 Drawer Chest",
      "evidence": "McKinley 8 Drawer Chest",
      "evidence_found": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Universal Broadmoore",
      "evidence": "Brand: Universal Broadmoore",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Universal Broadmoore",
-     "evidence": "Brand field: Universal Broadmoore",
+     "evidence": "Universal Broadmoore",
      "evidence_found": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "McKinley",
      "evidence": "McKinley 8 Drawer Chest",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "McKinley",
      "evidence": "McKinley",
      "evidence_found": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "dresser",
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "dresser",
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 1149.99,
      "evidence": "Price: 1149.99 USD",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1149.99,
-     "evidence": "Price: 1149.99 USD",
+     "evidence": "1149.99 USD",
      "evidence_found": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 55.9,
-     "evidence": "55.9” W x 17.9” D x 49.2” H",
+     "evidence": "55.9” W",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 55.9,
      "evidence": "55.9” W",
      "evidence_found": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 17.9,
-     "evidence": "55.9” W x 17.9” D x 49.2” H",
+     "evidence": "17.9” D",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 17.9,
      "evidence": "17.9” D",
      "evidence_found": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 49.2,
-     "evidence": "55.9” W x 17.9” D x 49.2” H",
+     "evidence": "49.2” H",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 49.2,
      "evidence": "49.2” H",
      "evidence_found": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -219,11 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -236,14 +236,14 @@
      "value": 195.7,
      "evidence": "Chest - Overall Weight: 195.7 lb.",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 195.7,
      "evidence": "195.7 lbs",
      "evidence_found": true,
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ]
   },
@@ -264,7 +264,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Colour appears as 'White' in the Color spec row and as 'Antique White Finish' in features; I listed 'Antique White'. 'McKinley' is treated as the collection name from the title."
+     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -274,7 +274,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "The specifications list White, while the features and description specify an Antique White finish."
+     "reasoning": "The specifications list White, while the features identify the more specific finish as Antique White."
     }
    ],
    "verified_by": "review",

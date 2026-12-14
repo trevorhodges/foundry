@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -32,7 +32,7 @@
      "value": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
      "evidence": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
      "evidence_found": true,
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -52,7 +52,7 @@
      "value": "NewAge",
      "evidence": "Brand field: NewAge",
      "evidence_found": true,
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -68,7 +68,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -83,7 +83,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "cabinet",
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -97,7 +97,7 @@
     "dining",
     "living-room"
    ],
-   "status": "disputed",
+   "status": "verified",
    "proposals": [
     {
      "source": "claude-opus-5-5",
@@ -105,7 +105,7 @@
       "dining",
       "living-room"
      ],
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -114,7 +114,9 @@
      ],
      "reasoning": "The dimensions describe the assembled five-piece wine bar cabinet set, not the countertop alone."
     }
-   ]
+   ],
+   "verified_by": "review",
+   "verified_at": "2026-12-14T03:23:33+00:00"
   },
   "price": {
    "value": 1149.99,
@@ -125,12 +127,12 @@
      "value": 1149.99,
      "evidence": "1149.99 USD",
      "evidence_found": true,
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1149.99,
-     "evidence": "1149.99 USD",
+     "evidence": "Price: 1149.99 USD",
      "evidence_found": true,
      "reasoning": "The dimensions describe the assembled five-piece wine bar cabinet set, not the countertop alone."
     }
@@ -141,7 +143,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -156,14 +158,14 @@
     {
      "source": "claude-opus-5-5",
      "value": 63.0,
-     "evidence": "63 in. x 22 in. x 58 in.",
+     "evidence": "W x D x H: 63 in. x 22 in. x 58 in.",
      "evidence_found": true,
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 63.0,
-     "evidence": "63 in. x 22 in. x 58 in.",
+     "evidence": "Assembled Dimensions: W x D x H: 63 in. x 22 in. x 58 in.",
      "evidence_found": true,
      "reasoning": "The dimensions describe the assembled five-piece wine bar cabinet set, not the countertop alone."
     }
@@ -176,14 +178,14 @@
     {
      "source": "claude-opus-5-5",
      "value": 22.0,
-     "evidence": "63 in. x 22 in. x 58 in.",
+     "evidence": "W x D x H: 63 in. x 22 in. x 58 in.",
      "evidence_found": true,
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 22.0,
-     "evidence": "63 in. x 22 in. x 58 in.",
+     "evidence": "Assembled Dimensions: W x D x H: 63 in. x 22 in. x 58 in.",
      "evidence_found": true,
      "reasoning": "The dimensions describe the assembled five-piece wine bar cabinet set, not the countertop alone."
     }
@@ -196,14 +198,14 @@
     {
      "source": "claude-opus-5-5",
      "value": 58.0,
-     "evidence": "63 in. x 22 in. x 58 in.",
+     "evidence": "W x D x H: 63 in. x 22 in. x 58 in.",
      "evidence_found": true,
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 58.0,
-     "evidence": "63 in. x 22 in. x 58 in.",
+     "evidence": "Assembled Dimensions: W x D x H: 63 in. x 22 in. x 58 in.",
      "evidence_found": true,
      "reasoning": "The dimensions describe the assembled five-piece wine bar cabinet set, not the countertop alone."
     }
@@ -215,8 +217,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "value": "assembled wine bar cabinet set",
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -232,7 +233,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",
@@ -265,7 +266,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Five-piece wine bar cabinet set; no set type fits, so typed as cabinet. The assembled dimensions describe the whole set rather than one piece. 'Home Wine Bar' is not treated as a named collection."
+     "reasoning": "Modular 5-piece wine bar cabinet assembly treated as a single cabinet. The assembled W x D x H dimensions cover the whole unit, so measured_piece is null. No named collection appears."
     },
     {
      "source": "gpt-6.3-astra",

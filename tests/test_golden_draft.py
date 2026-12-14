@@ -140,6 +140,21 @@ def test_comparison_rules():
         [{"name": "dark gray", "family": "gray"}],
     )
     assert not same("colour_variants", [{"name": "Gray", "family": "gray"}], [])
+    walnut = [{"name": "Rich Walnut", "family": "brown"}]
+    assert same("colour_variants", walnut, [{"name": "Walnut", "family": "brown"}])
+    assert not same("colour_variants", walnut, [{"name": "Walnut", "family": "tan"}])
+    assert not same(
+        "colour_variants", walnut, [{"name": "Espresso", "family": "brown"}]
+    )
+    two = [
+        {"name": "Black", "family": "black"},
+        {"name": "Black Oak", "family": "black"},
+    ]
+    assert not same("colour_variants", two, [{"name": "Black", "family": "black"}])
+    assert same("collection", "Pro 3.0", "Pro 3.0 Series")
+    assert same("measured_piece", "wall bed", "bed")
+    assert not same("collection", "Ariel", "Aurora")
+    assert not same("name", "Edison Nightstand", "Edison Nightstand Set")
     assert same("brand", None, None) and not same("brand", "Sirio", None)
 
 

@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": false,
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra",
@@ -29,7 +29,7 @@
      "source": "claude-opus-5-5",
      "evidence": "Satin Nickel Cabinet Knob 10-pack",
      "evidence_found": true,
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -41,7 +41,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -53,7 +53,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -65,7 +65,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -79,7 +79,7 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra",
@@ -92,7 +92,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -104,7 +104,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -116,7 +116,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -128,7 +128,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -140,7 +140,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -152,7 +152,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -164,7 +164,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra"
@@ -178,7 +178,7 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Cabinet knobs are hardware, which is explicitly out of scope."
+     "reasoning": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty."
     },
     {
      "source": "gpt-6.3-astra",

@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "95529125cd79",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 398,
+  "output_tokens": 200,
+  "cache_read_input_tokens": 3448
+ },
+ "answer": {
+  "notes": "Cabinet knobs are hardware, which is out of scope; all other fields left null/empty.",
+  "in_scope": false,
+  "name": "Satin Nickel Cabinet Knob 10-pack",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": null,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Satin Nickel Cabinet Knob 10-pack"
+   }
+  ]
+ }
+}
