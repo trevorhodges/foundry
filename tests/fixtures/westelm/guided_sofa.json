@@ -1,0 +1,24 @@
+{
+  "fetch_id": "fdca193258e44e7296266627cc8f7316",
+  "vendor": "westelm",
+  "kind": "page",
+  "url": "https://www.westelm.com/products/byo-bodi-headboard-h14084/",
+  "url_key": "22628581507e7937",
+  "final_url": "https://www.westelm.com/products/byo-bodi-headboard-h14084/",
+  "fetcher": "zyte",
+  "options": {
+    "mode": "browser",
+    "retries": 2
+  },
+  "outcome": "ok",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "content_sha256": "aae8c00d80a78e4035721adc485a3be69ff75269f1171e0645264d272258c100",
+  "bytes": 1096165,
+  "object_key": "pages/westelm/22628581507e7937/20261214T055152830Z.zyte.html.gz",
+  "error": null,
+  "attempts": 1,
+  "started_at": "2026-12-14T05:51:52.830196Z",
+  "elapsed_ms": 17468,
+  "billed": true
+}

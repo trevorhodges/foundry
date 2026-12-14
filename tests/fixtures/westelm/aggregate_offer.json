@@ -1,0 +1,24 @@
+{
+  "fetch_id": "d57d139655c048258328490bb9bb4336",
+  "vendor": "westelm",
+  "kind": "page",
+  "url": "https://www.westelm.com/products/elwell-mix-match-nesting-coffee-tables-24-32-f1190/",
+  "url_key": "db3ea6b682fe618c",
+  "final_url": "https://www.westelm.com/products/elwell-mix-match-nesting-coffee-tables-24-32-f1190/",
+  "fetcher": "zyte",
+  "options": {
+    "mode": "browser",
+    "retries": 2
+  },
+  "outcome": "ok",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "content_sha256": "8dae2869a45b109c36c773626cb7633cd3b7d133589b6ca49a9dfe9adea1e0c6",
+  "bytes": 905434,
+  "object_key": "pages/westelm/db3ea6b682fe618c/20261214T061834214Z.zyte.html.gz",
+  "error": null,
+  "attempts": 1,
+  "started_at": "2026-12-14T06:18:34.214564Z",
+  "elapsed_ms": 19046,
+  "billed": true
+}

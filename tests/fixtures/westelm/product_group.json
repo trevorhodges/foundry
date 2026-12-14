@@ -1,0 +1,24 @@
+{
+  "fetch_id": "3f96f6cf858544c0b280b296d309a90e",
+  "vendor": "westelm",
+  "kind": "page",
+  "url": "https://www.westelm.com/products/carson-swivel-desk-chair-d18670/",
+  "url_key": "ff8ebc55772338c2",
+  "final_url": "https://www.westelm.com/products/carson-swivel-desk-chair-d18670/",
+  "fetcher": "zyte",
+  "options": {
+    "mode": "browser",
+    "retries": 2
+  },
+  "outcome": "ok",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "content_sha256": "04567a29cc1092e80d6f842ac3a0c4a22b18c208fcf22dc38c7ca2c80c0e963d",
+  "bytes": 996669,
+  "object_key": "pages/westelm/ff8ebc55772338c2/20261214T055713023Z.zyte.html.gz",
+  "error": null,
+  "attempts": 1,
+  "started_at": "2026-12-14T05:57:13.023895Z",
+  "elapsed_ms": 16957,
+  "billed": true
+}

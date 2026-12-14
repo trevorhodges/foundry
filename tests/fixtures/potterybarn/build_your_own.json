@@ -1,0 +1,24 @@
+{
+  "fetch_id": "47ac83a2a75945ddbeb3f1a64945021e",
+  "vendor": "potterybarn",
+  "kind": "page",
+  "url": "https://www.potterybarn.com/products/build-your-own-big-sur-roll-arm-deep-upholstered-sectional-comp/",
+  "url_key": "001f65cdfb87d6a5",
+  "final_url": "https://www.potterybarn.com/products/build-your-own-big-sur-roll-arm-deep-upholstered-sectional-comp/",
+  "fetcher": "zyte",
+  "options": {
+    "mode": "browser",
+    "retries": 2
+  },
+  "outcome": "ok",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "content_sha256": "b697e5dc4d24730ca9439f94e9c84fdf4a57f5110e6c07b4ea083555d5472736",
+  "bytes": 1383491,
+  "object_key": "pages/potterybarn/001f65cdfb87d6a5/20261214T061727382Z.zyte.html.gz",
+  "error": null,
+  "attempts": 1,
+  "started_at": "2026-12-14T06:17:27.382409Z",
+  "elapsed_ms": 39880,
+  "billed": true
+}

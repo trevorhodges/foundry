@@ -5,7 +5,7 @@ from __future__ import annotations
 from collections.abc import Callable
 from dataclasses import dataclass
 
-from foundry.extract import costco
+from foundry.extract import costco, wsgc
 from foundry.records import VendorRecord
 
 
@@ -18,6 +18,8 @@ class Parser:
 
 PARSERS: dict[str, Parser] = {
     "costco": Parser("costco", costco.PARSER_VERSION, costco.parse),
+    "westelm": Parser("westelm", wsgc.PARSER_VERSION, wsgc.parse),
+    "potterybarn": Parser("potterybarn", wsgc.PARSER_VERSION, wsgc.parse),
 }
 
 

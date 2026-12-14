@@ -1,0 +1,65 @@
+"""West Elm and Pottery Barn pages (the Williams-Sonoma platform), from bronze."""
+
+import pytest
+from foundry.extract import wsgc
+
+from tests.conftest import load_fixture
+
+
+def parse(vendor, name):
+    page, record = load_fixture(vendor, name)
+    return wsgc.parse(page, record["url"])
+
+
+def test_a_product_with_an_offers_list():
+    r = parse("westelm", "product_offers")
+    assert r.vendor == "westelm"
+    assert r.item_number == "emma-chamberlain-marble-bistro-table-f834"
+    assert r.title == 'Emma Chamberlain Marble Bistro Table (36")'
+    assert [c.name for c in r.breadcrumbs] == ["Furniture", "Dining Tables"]
+    assert r.categories == ["furniture|dining-tables"]
+    assert (r.offer.price, r.offer.availability) == ("1099.00", "InStock")
+    assert ("Overall", '36"diam. x 29.5"h') in [(s.name, s.value) for s in r.specs]
+    assert "Solid marble top over engineered wood." in r.features
+    assert r.brand is None  # the page doesn't say; marketplace items aren't West Elm's
+    assert r.warnings == []
+
+
+def test_a_product_group_keeps_its_variants_colours_and_images():
+    r = parse("westelm", "product_group")
+    assert len(r.variants) == 10
+    first = r.variants[0]
+    assert (first.sku, first.offer.price) == ("7885233", "449.00")
+    assert [o.value for o in first.options] == ["white/alabaster"]
+    assert len(first.images) == 2 and first.images[0].variant_sku == "7885233"
+    assert r.options[0].name == "Color" and "gray/frost-gray" in r.options[0].values
+    assert r.offer.price == "449.00"
+
+
+def test_an_aggregate_offer_gives_the_low_price_and_keeps_the_range():
+    r = parse("westelm", "aggregate_offer")
+    assert r.offer.price == "399.00"
+    assert [(s.name, s.value) for s in r.hidden_specs] == [
+        ("Price range", "399.00-1098.00")
+    ]
+    assert len(r.variants) == 15
+
+
+def test_only_the_first_dimensions_table_and_details_are_the_products():
+    # Recommended products further down the page have their own tables
+    r = parse("westelm", "guided_sofa")
+    assert [s.name for s in r.specs][:4] == ["Twin", "Full", "Queen", "King"]
+    assert r.features[0].startswith("Thickly padded")
+
+
+def test_pottery_barn_details_come_from_its_own_section():
+    r = parse("potterybarn", "build_your_own")
+    assert r.vendor == "potterybarn"
+    assert "Roll arm." in r.features
+    assert ("Seat Height", '21"') in [(s.name, s.value) for s in r.specs]
+    assert r.offer.price == "1999.00"
+
+
+def test_a_page_without_product_data_is_an_error():
+    with pytest.raises(wsgc.WsgcParseError):
+        wsgc.parse(b"<html><body>Restricted Access</body></html>", "https://x")

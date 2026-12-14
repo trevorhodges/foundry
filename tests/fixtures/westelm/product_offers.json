@@ -1,0 +1,24 @@
+{
+  "fetch_id": "2a01835ebe6f40689eaaf27a953b7693",
+  "vendor": "westelm",
+  "kind": "page",
+  "url": "https://www.westelm.com/products/emma-chamberlain-marble-bistro-table-f834/",
+  "url_key": "1908d17108520932",
+  "final_url": "https://www.westelm.com/products/emma-chamberlain-marble-bistro-table-f834/",
+  "fetcher": "zyte",
+  "options": {
+    "mode": "browser",
+    "retries": 2
+  },
+  "outcome": "ok",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "content_sha256": "259808611787d48f3a745b2f85487e662b6c8fe748f42c91c219b8766dde5421",
+  "bytes": 936391,
+  "object_key": "pages/westelm/1908d17108520932/20261214T062016055Z.zyte.html.gz",
+  "error": null,
+  "attempts": 1,
+  "started_at": "2026-12-14T06:20:16.055786Z",
+  "elapsed_ms": 18594,
+  "billed": true
+}
