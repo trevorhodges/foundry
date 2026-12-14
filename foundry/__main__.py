@@ -30,6 +30,9 @@ def main(argv: list[str] | None = None) -> int:
     gs = sub.add_parser("golden-select", help="draw the golden set from silver")
     gs.add_argument("--vendor", required=True)
     gs.add_argument("--seed", type=int, default=20261213)
+    gs.add_argument(
+        "--force", action="store_true", help="redraw even though answers exist"
+    )
 
     gp = sub.add_parser("golden-pin", help="copy the selected pages out of bronze")
     gp.add_argument("--vendor", required=True)
@@ -93,6 +96,12 @@ def _golden(args, store: SilverStore, parser_version: str) -> int:
     folder = config.golden_root() / args.vendor
     selection = folder / "selection.json"
     if args.command == "golden-select":
+        answers = folder / "products"
+        if not args.force and answers.is_dir() and any(answers.glob("*.json")):
+            raise SystemExit(
+                "golden answers exist: a redraw would replace products (new bronze pages "
+                "change the pool). Use --force only if that's what you want."
+            )
         select = golden.SELECTORS.get(args.vendor)
         if select is None:
             raise SystemExit(f"no golden-set selection for {args.vendor!r}")
