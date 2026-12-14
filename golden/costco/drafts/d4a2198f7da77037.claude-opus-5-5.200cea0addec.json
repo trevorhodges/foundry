@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1081,
+  "output_tokens": 798,
+  "cache_read_input_tokens": 3328
+ },
+ "answer": {
+  "notes": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'.",
+  "in_scope": true,
+  "name": "Hudson Ferry 7-piece Dining Set",
+  "brand": "AICO",
+  "collection": "Hudson Ferry",
+  "furniture_type": "dining-set",
+  "rooms": [
+   "dining"
+  ],
+  "price": 1999.99,
+  "original_price": null,
+  "width_in": 77.75,
+  "depth_in": 42.0,
+  "height_in": 30.5,
+  "measured_piece": "dining table",
+  "weight_lb": 158.0,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Hudson Ferry 7-piece Dining Set"
+   },
+   {
+    "field": "brand",
+    "quote": "AICO"
+   },
+   {
+    "field": "collection",
+    "quote": "Hudson Ferry"
+   },
+   {
+    "field": "price",
+    "quote": "1999.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Without leaf: 42” W x 77.75” L x 30.5” H"
+   },
+   {
+    "field": "depth_in",
+    "quote": "Without leaf: 42” W"
+   },
+   {
+    "field": "height_in",
+    "quote": "30.5” H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 158 lbs."
+   }
+  ]
+ }
+}

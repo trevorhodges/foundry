@@ -1,0 +1,58 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1663,
+  "output_tokens": 299
+ },
+ "answer": {
+  "notes": "The 9ft length in the title is treated as the depth (108 inches), since the specifications explicitly give the width. Rich Walnut is mentioned only in the features, not as a colour option or specification.",
+  "in_scope": true,
+  "name": "Well Universal 9ft Shuffleboard Table",
+  "brand": "Well Universal",
+  "collection": null,
+  "furniture_type": "game-table",
+  "rooms": [
+   "game-room"
+  ],
+  "price": 599.99,
+  "original_price": null,
+  "width_in": 24.5,
+  "depth_in": 108.0,
+  "height_in": 32.5,
+  "measured_piece": null,
+  "weight_lb": 240.0,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Well Universal 9ft Shuffleboard Table"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Well Universal"
+   },
+   {
+    "field": "price",
+    "quote": "599.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Dimensions - Width: 24.5 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "9ft Shuffleboard Table"
+   },
+   {
+    "field": "height_in",
+    "quote": "Dimensions - Height: 32.5 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 240 lb."
+   }
+  ]
+ }
+}

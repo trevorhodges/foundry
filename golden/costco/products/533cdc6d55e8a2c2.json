@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "533cdc6d55e8a2c2",
+ "content_sha256": "7f39ffdfb4fc9217b8a790d0f80f63712ec8f5fa9e99866b0e10bccff7d8feb5",
+ "url": "https://www.costco.com/dps-centurion-gaming-chair-with-adjustable-headrest.product.4000192257.html",
+ "title": "DPS Centurion Gaming Chair with Adjustable Headrest",
+ "group": "include",
+ "reason": "gaming chair (Computers)",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "name": {
+   "value": "DPS Centurion Gaming Chair with Adjustable Headrest",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "DPS Centurion Gaming Chair with Adjustable Headrest",
+     "evidence": "DPS Centurion Gaming Chair with Adjustable Headrest",
+     "evidence_found": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "DPS Centurion Gaming Chair with Adjustable Headrest",
+     "evidence": "DPS Centurion Gaming Chair with Adjustable Headrest",
+     "evidence_found": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "brand": {
+   "value": "DPS",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "DPS",
+     "evidence": "Brand: DPS",
+     "evidence_found": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "DPS",
+     "evidence": "Brand field: DPS",
+     "evidence_found": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Centurion",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Centurion",
+     "evidence": "DPS Centurion Gaming Chair",
+     "evidence_found": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Centurion",
+     "evidence": "Centurion",
+     "evidence_found": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "gaming-chair",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "gaming-chair",
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "gaming-chair",
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "game-room",
+    "home-office"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "game-room",
+      "home-office"
+     ],
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "game-room",
+      "home-office"
+     ],
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "price": {
+   "value": 149.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 149.99,
+     "evidence": "149.99 USD",
+     "evidence_found": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 149.99,
+     "evidence": "149.99 USD",
+     "evidence_found": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 28.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 28.5,
+     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence_found": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 28.5,
+     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 27.2,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 27.2,
+     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence_found": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 27.2,
+     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 45.7,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 45.7,
+     "evidence": "W x L x H: 28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence_found": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 45.7,
+     "evidence": "28.5 in. x 27.2 in. x 45.7 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 48.72,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 48.72,
+     "evidence": "Chair - Weight: 48.72 lb",
+     "evidence_found": true,
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 48.72,
+     "evidence": "Chair - Weight: 48.72 lb",
+     "evidence_found": true,
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Height ranges 45.7-49.4 in with the headrest. The spec row's 45.7 in is used. Depth uses the spec row's 27.2 in, while the description says 27.25 in. 'Centurion' is treated as the product line."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "The specifications list a depth of 27.2 inches and a height of 45.7 inches; the description gives a depth of 27.25 inches and an adjustable height of 45.7–49.4 inches. The structured specifications are used here."
+    }
+   ]
+  }
+ }
+}

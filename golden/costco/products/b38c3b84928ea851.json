@@ -1,0 +1,282 @@
+{
+ "vendor": "costco",
+ "url_key": "b38c3b84928ea851",
+ "content_sha256": "2f48b0056d9c69d9352acb6cf2986718347b48b4b9968172b83338856bb3b4c8",
+ "url": "https://www.costco.com/p/-/north-haven-adjustable-height-desk/100705811",
+ "title": "North Haven Adjustable Height Desk",
+ "group": "common",
+ "reason": "Office & Home Office Furniture > Desks & Workstations",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "name": {
+   "value": "North Haven Adjustable Height Desk",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "North Haven Adjustable Height Desk",
+     "evidence": "North Haven Adjustable Height Desk",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "North Haven Adjustable Height Desk",
+     "evidence": "North Haven Adjustable Height Desk",
+     "evidence_found": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Springhill Designs",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Springhill Designs",
+     "evidence": "Brand field: Springhill Designs",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Springhill Designs",
+     "evidence": "Brand field: Springhill Designs",
+     "evidence_found": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "collection": {
+   "value": "North Haven",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "North Haven",
+     "evidence": "The North Haven Collection",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "North Haven",
+     "evidence": "The North Haven Collection",
+     "evidence_found": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "standing-desk",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "standing-desk",
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "standing-desk",
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "home-office"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "home-office"
+     ],
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "home-office"
+     ],
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "price": {
+   "value": 1599.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1599.99,
+     "evidence": "Price: 1599.99 USD",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1599.99,
+     "evidence": "1599.99 USD",
+     "evidence_found": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 60.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 60.0,
+     "evidence": "60\"W x 28\"D",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 60.0,
+     "evidence": "60\"W",
+     "evidence_found": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 28.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 28.0,
+     "evidence": "28\"D",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 28.0,
+     "evidence": "28\"D",
+     "evidence_found": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 48.8,
+   "status": "disputed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 48.8,
+     "evidence": "31.5\" - 48.8\"H",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 31.5,
+     "evidence": "31.5\" - 48.8\"H",
+     "evidence_found": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 186.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 186.0,
+     "evidence": "186 lbs.",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 186.0,
+     "evidence": "186 lbs.",
+     "evidence_found": true,
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Ivory",
+     "family": "cream"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Ivory",
+       "family": "cream"
+      }
+     ],
+     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum, 48.8, as the overall height, though the minimum could also be argued. The colour spec row says Ivory and the finish is described as Aged Ivory."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Ivory",
+       "family": "cream"
+      }
+     ],
+     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "vendor": "costco",
+ "url_key": "020364781153512f",
+ "content_sha256": "6111d4be1bf71c0801bde332e4090a6b4e12c677cb271b2a4189e87e555a4ac3",
+ "url": "https://www.costco.com/p/-/woodston-fabric-power-reclining-sectional-with-power-headrests/100754816",
+ "title": "Woodston Fabric Power Reclining Sectional with Power Headrests",
+ "group": "edge",
+ "reason": "sectional",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "name": {
+   "value": "Woodston Fabric Power Reclining Sectional with Power Headrests",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Woodston Fabric Power Reclining Sectional with Power Headrests",
+     "evidence": "Woodston Fabric Power Reclining Sectional with Power Headrests",
+     "evidence_found": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Woodston Fabric Power Reclining Sectional with Power Headrests",
+     "evidence": "Woodston Fabric Power Reclining Sectional with Power Headrests",
+     "evidence_found": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Abbyson Home",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Abbyson Home",
+     "evidence": "Abbyson Home",
+     "evidence_found": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Abbyson Home",
+     "evidence": "Brand field: Abbyson Home",
+     "evidence_found": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Woodston",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Woodston",
+     "evidence": "Woodston",
+     "evidence_found": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Woodston",
+     "evidence": "Woodston",
+     "evidence_found": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "sectional",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "sectional",
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "sectional",
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "price": {
+   "value": 1999.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1999.99,
+     "evidence": "1999.99",
+     "evidence_found": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1999.99,
+     "evidence": "Price: 1999.99 USD",
+     "evidence_found": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 131.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 131.0,
+     "evidence": "131 in.",
+     "evidence_found": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 131.0,
+     "evidence": "131” W",
+     "evidence_found": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 118.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 118.0,
+     "evidence": "118 in.",
+     "evidence_found": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 118.0,
+     "evidence": "118” L",
+     "evidence_found": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 31.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 31.0,
+     "evidence": "31 in.",
+     "evidence_found": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 31.0,
+     "evidence": "31” H",
+     "evidence_found": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 500.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 500.0,
+     "evidence": "Sofa Weight: 500 lb",
+     "evidence_found": true,
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 500.0,
+     "evidence": "Sofa Weight: 500 lb",
+     "evidence_found": true,
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Gray",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "Sectional treated as a single item, so measured_piece is null. The record gives L 118 x W 131, so width is 131 and depth is 118. 'Woodston' is taken as the collection because the description refers to the 'entire collection'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The six pieces form a single sectional, so the overall sectional dimensions and weight are used."
+    }
+   ]
+  }
+ }
+}

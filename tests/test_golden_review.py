@@ -11,7 +11,7 @@ from tests.test_golden_draft import Fake, _answer, _run
 
 
 def test_accept_unknown_and_reset(tmp_path):
-    other = _answer(furniture_type={"value": "tv-stand", "evidence": None})
+    other = _answer(furniture_type="tv-stand")
     _, store = _run(tmp_path, Fake("m1", _answer()), Fake("m2", other))
 
     apply(

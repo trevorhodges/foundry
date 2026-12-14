@@ -1,0 +1,190 @@
+{
+ "vendor": "costco",
+ "url_key": "45a60fd27ca57070",
+ "content_sha256": "fc6de69b918e53acaa660d26d14b8e291313baffd767cbcebfbc4293187b770b",
+ "url": "https://www.costco.com/p/-/insta-bed-queen-whispair-airbed/100755750",
+ "title": "Insta-Bed Queen Whispair Airbed",
+ "group": "reject",
+ "reason": "air mattress",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "Insta-Bed Queen Whispair Airbed",
+     "evidence_found": true,
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Air mattress (airbed) is explicitly out of scope; all other fields left null/empty."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  }
+ }
+}

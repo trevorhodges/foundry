@@ -1,0 +1,282 @@
+{
+ "vendor": "costco",
+ "url_key": "51dfb9eabc9b8408",
+ "content_sha256": "41b67949c184304b87929469b9ea29bcd766edb271db1303b347322732a4d774",
+ "url": "https://www.costco.com/p/-/tresanti-riley-tv-console/100796506",
+ "title": "Tresanti Riley TV Console",
+ "group": "edge",
+ "reason": "description shows no text",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "name": {
+   "value": "Tresanti Riley TV Console",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Tresanti Riley TV Console",
+     "evidence": "Tresanti Riley TV Console",
+     "evidence_found": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Tresanti Riley TV Console",
+     "evidence": "Tresanti Riley TV Console",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Tresanti",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Tresanti",
+     "evidence": "Tresanti",
+     "evidence_found": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Tresanti",
+     "evidence": "Brand field: Tresanti",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Riley",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Riley",
+     "evidence": "Tresanti Riley TV Console",
+     "evidence_found": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Riley",
+     "evidence": "Riley",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "tv-stand",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "tv-stand",
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "tv-stand",
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "price": {
+   "value": 399.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 399.99,
+     "evidence": "399.99 USD",
+     "evidence_found": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 399.99,
+     "evidence": "399.99 USD",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 72.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 72.0,
+     "evidence": "72 in. x 17.38 in. x 35.8 in.",
+     "evidence_found": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 72.0,
+     "evidence": "72 in. x 17.38 in. x 35.8 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 17.38,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 17.38,
+     "evidence": "72 in. x 17.38 in. x 35.8 in.",
+     "evidence_found": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 17.38,
+     "evidence": "72 in. x 17.38 in. x 35.8 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 35.8,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 35.8,
+     "evidence": "72 in. x 17.38 in. x 35.8 in.",
+     "evidence_found": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 35.8,
+     "evidence": "72 in. x 17.38 in. x 35.8 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 182.6,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 182.6,
+     "evidence": "Media Console - Weight: 182.6 lb.",
+     "evidence_found": true,
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 182.6,
+     "evidence": "Media Console - Weight: 182.6 lb.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Auburn ash",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Auburn ash",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Spec row gives height 35.8 in., while the hidden description text gives 35.38; the spec row value was used. Depth is taken from the 'L' value of 17.38 in. 'Riley' is treated as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Auburn ash",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description gives 35.38 inches. The specifications are used here."
+    }
+   ]
+  }
+ }
+}

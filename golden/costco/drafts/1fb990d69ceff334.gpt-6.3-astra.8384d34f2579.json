@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2124,
+  "output_tokens": 251
+ },
+ "answer": {
+  "notes": "The color specification lists White, while the features describe the finish as Antique White Finish.",
+  "in_scope": true,
+  "name": "McKinley 8 Drawer Chest",
+  "brand": "Universal Broadmoore",
+  "collection": "McKinley",
+  "furniture_type": "dresser",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 1149.99,
+  "original_price": null,
+  "width_in": 55.9,
+  "depth_in": 17.9,
+  "height_in": 49.2,
+  "measured_piece": null,
+  "weight_lb": 195.7,
+  "colour_variants": [
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "McKinley 8 Drawer Chest"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand: Universal Broadmoore"
+   },
+   {
+    "field": "collection",
+    "quote": "McKinley"
+   },
+   {
+    "field": "price",
+    "quote": "1149.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "55.9” W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "17.9” D"
+   },
+   {
+    "field": "height_in",
+    "quote": "49.2” H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "195.7 lbs"
+   }
+  ]
+ }
+}

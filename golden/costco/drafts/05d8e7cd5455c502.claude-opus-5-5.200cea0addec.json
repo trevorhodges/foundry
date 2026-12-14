@@ -1,0 +1,64 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1103,
+  "output_tokens": 792,
+  "cache_read_input_tokens": 3328
+ },
+ "answer": {
+  "notes": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title.",
+  "in_scope": true,
+  "name": "Ashlyn 3-in 1 TV Console",
+  "brand": "Whalen",
+  "collection": "Ashlyn",
+  "furniture_type": "tv-stand",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 649.99,
+  "original_price": null,
+  "width_in": 72.0,
+  "depth_in": 21.0,
+  "height_in": 24.2,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Gray and White Two-Tone",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Ashlyn 3-in 1 TV Console"
+   },
+   {
+    "field": "brand",
+    "quote": "Whalen"
+   },
+   {
+    "field": "collection",
+    "quote": "Ashlyn 3-in 1 TV Console"
+   },
+   {
+    "field": "price",
+    "quote": "649.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "21 in. x 72 in. x 24.2 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "21 in. x 72 in. x 24.2 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "21 in. x 72 in. x 24.2 in."
+   }
+  ]
+ }
+}

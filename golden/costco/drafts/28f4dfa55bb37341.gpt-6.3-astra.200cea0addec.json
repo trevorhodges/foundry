@@ -1,0 +1,42 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1828,
+  "output_tokens": 160
+ },
+ "answer": {
+  "notes": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours.",
+  "in_scope": true,
+  "name": "Urban Islands Fire Table by Bull Outdoor Products",
+  "brand": "Urban Islands",
+  "collection": null,
+  "furniture_type": "fire-pit-table",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1599.99,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Urban Islands Fire Table by Bull Outdoor Products"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Urban Islands"
+   },
+   {
+    "field": "price",
+    "quote": "1599.99 USD"
+   }
+  ]
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "d6904b317cba9b4c",
+ "content_sha256": "2b29cf5a2a654200869a06338313f3529442e483de9f27fcf08579f12f1e55c4",
+ "url": "https://www.costco.com/p/-/liberty-sleigh-6-piece-queen-bedroom-set/100010431",
+ "title": "Liberty Sleigh 6-piece Queen Bedroom Set",
+ "group": "random",
+ "reason": "blind draw from every page",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "name": {
+   "value": "Liberty Sleigh 6-piece Queen Bedroom Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Liberty Sleigh 6-piece Queen Bedroom Set",
+     "evidence": "Liberty Sleigh 6-piece Queen Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Liberty Sleigh 6-piece Queen Bedroom Set",
+     "evidence": "Liberty Sleigh 6-piece Queen Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Liberty",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Liberty",
+     "evidence": "Brand field: Liberty",
+     "evidence_found": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Liberty",
+     "evidence": "Brand field: Liberty",
+     "evidence_found": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Liberty",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Liberty",
+     "evidence": "Collection Name: Liberty",
+     "evidence_found": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Liberty",
+     "evidence": "Collection Name: Liberty",
+     "evidence_found": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "price": {
+   "value": 4749.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 4749.99,
+     "evidence": "Price: 4749.99 USD",
+     "evidence_found": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 4749.99,
+     "evidence": "Price: 4749.99 USD",
+     "evidence_found": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 69.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 69.0,
+     "evidence": "Queen Sleigh Bed Dimensions: 69” W",
+     "evidence_found": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 69.0,
+     "evidence": "69” W",
+     "evidence_found": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 99.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 99.0,
+     "evidence": "99” D",
+     "evidence_found": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 99.0,
+     "evidence": "99” D",
+     "evidence_found": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 61.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 61.0,
+     "evidence": "61”H",
+     "evidence_found": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 61.0,
+     "evidence": "61”H",
+     "evidence_found": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 203.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 203.0,
+     "evidence": "61”H; Weight: 203 lbs",
+     "evidence_found": true,
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 203.0,
+     "evidence": "Weight: 203 lbs",
+     "evidence_found": true,
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Black",
+     "family": "black"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Black",
+       "family": "black"
+      }
+     ],
+     "reasoning": "Bedroom set of a bed plus dresser, mirror, chest and two nightstands. Dimensions and weight are for the queen sleigh bed as stated (69\" W x 99\" D). The colour is listed as Black; the description calls the finish Cobblestone Black with cherry undertones."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Black",
+       "family": "black"
+      }
+     ],
+     "reasoning": "The specification lists Black as the sole colour; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight refer to the queen sleigh bed."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 476,
+  "output_tokens": 1039,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "The table dimension '59.8 in. x 36.2 in. Diameter' is ambiguous. I read 59.8 in as the round table's diameter (width and depth); 36.2 in may be the lazy Susan or something else, so height is left null. No colour options are listed, so colour_variants is empty. Brand field is blank; the manufacturer (Agio) is not used.",
+  "in_scope": true,
+  "name": "St. Louis 7-piece Woven Dining Set",
+  "brand": null,
+  "collection": "St. Louis",
+  "furniture_type": "patio-dining-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1199.97,
+  "original_price": null,
+  "width_in": 59.8,
+  "depth_in": 59.8,
+  "height_in": null,
+  "measured_piece": "dining table",
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "St. Louis 7-piece Woven Dining Set"
+   },
+   {
+    "field": "collection",
+    "quote": "St. Louis 7-piece Woven Dining Set"
+   },
+   {
+    "field": "price",
+    "quote": "1199.97 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "59.8 in. x 36.2 in. Diameter"
+   },
+   {
+    "field": "depth_in",
+    "quote": "59.8 in. x 36.2 in. Diameter"
+   }
+  ]
+ }
+}

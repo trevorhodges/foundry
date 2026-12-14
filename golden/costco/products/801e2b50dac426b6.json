@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "801e2b50dac426b6",
+ "content_sha256": "1aac4fb05825e0a994e6416b9700d80c6ef73feedc492bd317f827de5dacf0ca",
+ "url": "https://www.costco.com/p/-/jeremy-2-piece-glass-end-table-set/100243246",
+ "title": "Jeremy 2-piece Glass End Table Set",
+ "group": "common",
+ "reason": "Living Room Furniture > Accent & Coffee Tables",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "name": {
+   "value": "Jeremy 2-piece Glass End Table Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Jeremy 2-piece Glass End Table Set",
+     "evidence": "Jeremy 2-piece Glass End Table Set",
+     "evidence_found": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Jeremy 2-piece Glass End Table Set",
+     "evidence": "Jeremy 2-piece Glass End Table Set",
+     "evidence_found": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Noble House",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Noble House",
+     "evidence": "Noble House",
+     "evidence_found": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Noble House",
+     "evidence": "Brand field: Noble House",
+     "evidence_found": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Jeremy",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Jeremy",
+     "evidence": "Jeremy 2-piece Glass End Table Set",
+     "evidence_found": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Jeremy",
+     "evidence": "Jeremy",
+     "evidence_found": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "occasional-table-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "occasional-table-set",
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "occasional-table-set",
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "price": {
+   "value": 329.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 329.99,
+     "evidence": "329.99 USD",
+     "evidence_found": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 329.99,
+     "evidence": "329.99 USD",
+     "evidence_found": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 19.8,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 19.8,
+     "evidence": "19.8\" L",
+     "evidence_found": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 19.8,
+     "evidence": "19.8\" L",
+     "evidence_found": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 15.8,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 15.8,
+     "evidence": "15.8\" W",
+     "evidence_found": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 15.8,
+     "evidence": "15.8\" W",
+     "evidence_found": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 17.75,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 17.75,
+     "evidence": "17.75\" H",
+     "evidence_found": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 17.75,
+     "evidence": "17.75\" H",
+     "evidence_found": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "end table",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "end table",
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "end table",
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 43.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 43.5,
+     "evidence": "Weight (each): 43.5 lbs",
+     "evidence_found": true,
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 43.5,
+     "evidence": "Weight (each): 43.5 lbs",
+     "evidence_found": true,
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Clear",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Clear",
+       "family": "white"
+      }
+     ],
+     "reasoning": "The furniture type is uncertain: this is a pair of identical end tables, which I treated as an occasional-table-set (side-table is the alternative). The colour 'Clear' has no natural family, so mapping it to white is a judgement call. Width is the longer stated side (19.8\" L) and depth the shorter (15.8\" W)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Clear",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Clear is mapped to white as the nearest available colour family. The longer horizontal measurement is used as width, and the weight is per end table."
+    }
+   ]
+  }
+ }
+}

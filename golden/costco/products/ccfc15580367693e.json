@@ -1,0 +1,278 @@
+{
+ "vendor": "costco",
+ "url_key": "ccfc15580367693e",
+ "content_sha256": "9d3a941830bde5154f8729fa327d3f5c75a8e62e499036192e761aceaaf15e3d",
+ "url": "https://www.costco.com/p/-/dandridge-6-piece-queen-storage-bedroom-set/100428060",
+ "title": "Dandridge 6-piece Queen Storage Bedroom Set",
+ "group": "edge",
+ "reason": "no brand",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "name": {
+   "value": "Dandridge 6-piece Queen Storage Bedroom Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Dandridge 6-piece Queen Storage Bedroom Set",
+     "evidence": "Dandridge 6-piece Queen Storage Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Dandridge 6-piece Queen Storage Bedroom Set",
+     "evidence": "Dandridge 6-piece Queen Storage Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Dandridge",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Dandridge",
+     "evidence": "the Dandridge bedroom collection",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Dandridge",
+     "evidence": "Dandridge bedroom collection",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "price": {
+   "value": 4499.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 4499.99,
+     "evidence": "4499.99 USD",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 4499.99,
+     "evidence": "4499.99 USD",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 64.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 64.0,
+     "evidence": "64\" W",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 64.0,
+     "evidence": "64\" W",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 96.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 96.0,
+     "evidence": "96\" D",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 96.0,
+     "evidence": "96\" D",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 58.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 58.0,
+     "evidence": "58\" H",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 58.0,
+     "evidence": "58\" H",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 243.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 243.0,
+     "evidence": "Weight: 243 lbs.",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 243.0,
+     "evidence": "Weight: 243 lbs.",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "River Rock",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "River Rock",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "Brand field is blank, so brand is null even though Spring Hill Designs is the manufacturer. Dimensions and weight are for the queen bed. The colour family for the River Rock finish (gray vs brown) is a judgement call."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "River Rock",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The brand field is blank. River Rock is the stated finish; gray is the inferred nearest colour family."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 458,
+  "output_tokens": 731,
+  "cache_read_input_tokens": 3328
+ },
+ "answer": {
+  "notes": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description.",
+  "in_scope": true,
+  "name": "Jade Cast Stone Bench with Handles",
+  "brand": "Jade Bath",
+  "collection": "Designer Series",
+  "furniture_type": "bench",
+  "rooms": [
+   "bathroom"
+  ],
+  "price": 134.99,
+  "original_price": null,
+  "width_in": 15.75,
+  "depth_in": 11.81,
+  "height_in": 16.93,
+  "measured_piece": null,
+  "weight_lb": 8.16,
+  "colour_variants": [
+   {
+    "name": "Matte White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Jade Cast Stone Bench with Handles"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Jade Bath"
+   },
+   {
+    "field": "collection",
+    "quote": "Jade's Designer Series bench"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 134.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "15.75\"L"
+   },
+   {
+    "field": "depth_in",
+    "quote": "11.81\"W"
+   },
+   {
+    "field": "height_in",
+    "quote": "16.93\"H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "8.16 lbs"
+   }
+  ]
+ }
+}

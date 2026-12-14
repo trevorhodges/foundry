@@ -1,0 +1,72 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1541,
+  "output_tokens": 762,
+  "cache_read_input_tokens": 0
+ },
+ "answer": {
+  "notes": "A bed sold with shelving units, so typed as bedroom-set. Dimensions are the bed's closed footprint as listed under Dimensions; open depth is 88.2 in. Features call the grey 'Bark Grey', but the options name it Gray.",
+  "in_scope": true,
+  "name": "Orion Full Wall Bed with 2 Shelving Units with Drawers",
+  "brand": "Bestar",
+  "collection": "Orion",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 2299.99,
+  "original_price": null,
+  "width_in": 58.7,
+  "depth_in": 20.3,
+  "height_in": 83.6,
+  "measured_piece": "bed",
+  "weight_lb": 354.0,
+  "colour_variants": [
+   {
+    "name": "Gray",
+    "family": "gray"
+   },
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Orion Full Wall Bed with 2 Shelving Units with Drawers"
+   },
+   {
+    "field": "brand",
+    "quote": "Bestar"
+   },
+   {
+    "field": "collection",
+    "quote": "Bestar Orion Full Wall Bed"
+   },
+   {
+    "field": "price",
+    "quote": "2299.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "Full Wall Bed: 58.7 in. × 20.3 in. × 83.6 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 354 lbs."
+   }
+  ]
+ }
+}

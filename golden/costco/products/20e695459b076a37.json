@@ -1,0 +1,278 @@
+{
+ "vendor": "costco",
+ "url_key": "20e695459b076a37",
+ "content_sha256": "47d462f815a0939e8a779904dd078ea0ba92088985c62ac8fcce9e05843379bc",
+ "url": "https://www.costco.com/p/-/sirio-richmond-9-piece-outdoor-patio-dining-set/100473354",
+ "title": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
+ "group": "edge",
+ "reason": "sale price",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "name": {
+   "value": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
+     "evidence": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
+     "evidence_found": true,
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
+     "evidence": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Sirio",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Sirio",
+     "evidence": "Brand field: Sirio",
+     "evidence_found": true,
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Sirio",
+     "evidence": "Brand field: Sirio",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Richmond",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Richmond",
+     "evidence": "Sirio Richmond 9-piece",
+     "evidence_found": true,
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Richmond",
+     "evidence": "Richmond",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "patio-dining-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "patio-dining-set",
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "patio-dining-set",
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "outdoor"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "price": {
+   "value": 2699.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 2699.99,
+     "evidence": "2699.99 USD",
+     "evidence_found": true,
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 2699.99,
+     "evidence": "2699.99 USD",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "original_price": {
+   "value": 3799.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 3799.99,
+     "evidence": "was 3799.99",
+     "evidence_found": true,
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 3799.99,
+     "evidence": "was 3799.99",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 66.3,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 66.3,
+     "evidence": "66.3\" Square Dining Table",
+     "evidence_found": true,
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 66.3,
+     "evidence": "66.3\" Square Dining Table",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 66.3,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 66.3,
+     "evidence": "66.3\" Square Dining Table",
+     "evidence_found": true,
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 66.3,
+     "evidence": "66.3\" Square Dining Table",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "dining table",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "dining table",
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "dining table",
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Gray",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "Table dimension comes from the '66.3\" Square Dining Table' feature line; being square, width and depth are both taken as 66.3. Height and weight are not stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The dining table is described as 66.3 inches square, so its width and depth are both 66.3 inches. Height and weight are not stated."
+    }
+   ]
+  }
+ }
+}

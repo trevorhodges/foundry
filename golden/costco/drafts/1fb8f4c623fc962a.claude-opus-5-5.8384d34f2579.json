@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 889,
+  "output_tokens": 698,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "Height is given as a range (40.2\"-44.1\"); I recorded the maximum, 44.1. 'Model 530' in the description reads as a model number, not a collection, so collection is null.",
+  "in_scope": true,
+  "name": "OFM Mid-Back Mesh Task Chair",
+  "brand": "OFM",
+  "collection": null,
+  "furniture_type": "office-chair",
+  "rooms": [
+   "home-office"
+  ],
+  "price": 179.99,
+  "original_price": null,
+  "width_in": 24.8,
+  "depth_in": 27.6,
+  "height_in": 44.1,
+  "measured_piece": null,
+  "weight_lb": 40.0,
+  "colour_variants": [
+   {
+    "name": "Black",
+    "family": "black"
+   },
+   {
+    "name": "Blue",
+    "family": "blue"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "OFM Mid-Back Mesh Task Chair"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: OFM"
+   },
+   {
+    "field": "price",
+    "quote": "179.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "24.8\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "27.6\" D"
+   },
+   {
+    "field": "height_in",
+    "quote": "40.2\"-44.1\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "40 Lbs."
+   }
+  ]
+ }
+}

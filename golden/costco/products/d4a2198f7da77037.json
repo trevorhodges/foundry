@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "d4a2198f7da77037",
+ "content_sha256": "b27a658ab19ae00a9e220851fae22c93424e016e14950983c46aa8421b078e30",
+ "url": "https://www.costco.com/p/-/hudson-ferry-7-piece-dining-set/100760125",
+ "title": "Hudson Ferry 7-piece Dining Set",
+ "group": "common",
+ "reason": "Kitchen & Dining Room Furniture > Kitchen & Dining Room Sets",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "name": {
+   "value": "Hudson Ferry 7-piece Dining Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Hudson Ferry 7-piece Dining Set",
+     "evidence": "Hudson Ferry 7-piece Dining Set",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Hudson Ferry 7-piece Dining Set",
+     "evidence": "Hudson Ferry 7-piece Dining Set",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "brand": {
+   "value": "AICO",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "AICO",
+     "evidence": "AICO",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "AICO",
+     "evidence": "Brand field: AICO",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Hudson Ferry",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Hudson Ferry",
+     "evidence": "Hudson Ferry",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Hudson Ferry",
+     "evidence": "Dining Collections|Hudson Ferry",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "dining-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "dining-set",
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "dining-set",
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "dining"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "dining"
+     ],
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "dining"
+     ],
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "price": {
+   "value": 1999.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1999.99,
+     "evidence": "1999.99 USD",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1999.99,
+     "evidence": "1999.99 USD",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 77.75,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 77.75,
+     "evidence": "Without leaf: 42” W x 77.75” L x 30.5” H",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 77.75,
+     "evidence": "Without leaf: 42” W x 77.75” L x 30.5” H",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 42.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 42.0,
+     "evidence": "Without leaf: 42” W",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 42.0,
+     "evidence": "Without leaf: 42” W x 77.75” L x 30.5” H",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 30.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 30.5,
+     "evidence": "30.5” H",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 30.5,
+     "evidence": "Without leaf: 42” W x 77.75” L x 30.5” H",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "dining table",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "dining table",
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "dining table",
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 158.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 158.0,
+     "evidence": "Weight: 158 lbs.",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 158.0,
+     "evidence": "Weight: 158 lbs.",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Dimensions are for the dining table without the leaf; per the L x W rule, the 77.75\" length is width_in and the 42\" W is depth_in. Colour is taken from the Color spec row (Brown); the finish is also described as 'Rustic Weathered Driftwood'."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Dimensions are for the dining table without the leaf. With the 18-inch leaf installed, the width increases to 95.75 inches."
+    }
+   ]
+  }
+ }
+}

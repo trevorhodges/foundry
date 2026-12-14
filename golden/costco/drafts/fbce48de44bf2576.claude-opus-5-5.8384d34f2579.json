@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 976,
+  "output_tokens": 746,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "Office set; dimensions and weight are for the writing desk, the primary piece. The Color spec says Brown while the features describe a Weathered Dove Gray finish; the colour is taken from the spec row.",
+  "in_scope": true,
+  "name": "Campton Writing Desk 3-piece Office Suite",
+  "brand": "Martin Furniture",
+  "collection": "Campton",
+  "furniture_type": "office-set",
+  "rooms": [
+   "home-office"
+  ],
+  "price": 2199.99,
+  "original_price": null,
+  "width_in": 54.0,
+  "depth_in": 27.0,
+  "height_in": 30.0,
+  "measured_piece": "writing desk",
+  "weight_lb": 108.0,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Campton Writing Desk 3-piece Office Suite"
+   },
+   {
+    "field": "brand",
+    "quote": "Martin Furniture"
+   },
+   {
+    "field": "collection",
+    "quote": "Campton Office fits well"
+   },
+   {
+    "field": "price",
+    "quote": "2199.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "54” W x 30” H x 27” D"
+   },
+   {
+    "field": "depth_in",
+    "quote": "54” W x 30” H x 27” D"
+   },
+   {
+    "field": "height_in",
+    "quote": "54” W x 30” H x 27” D"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 108 lbs"
+   }
+  ]
+ }
+}

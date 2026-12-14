@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1937,
+  "output_tokens": 282
+ },
+ "answer": {
+  "notes": "The dimensions are listed as width × length × height; length is used as depth. Contemporary describes the design rather than a named collection.",
+  "in_scope": true,
+  "name": "Sunbeam Contemporary Aluminum Fire Table",
+  "brand": "Sunbeam",
+  "collection": null,
+  "furniture_type": "fire-pit-table",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1049.99,
+  "original_price": null,
+  "width_in": 42.0,
+  "depth_in": 42.0,
+  "height_in": 25.0,
+  "measured_piece": null,
+  "weight_lb": 85.8,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   },
+   {
+    "name": "Black",
+    "family": "black"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Sunbeam Contemporary Aluminum Fire Table"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Sunbeam"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 1049.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "W x L x H: 42 in. x 42 in. x 25 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "W x L x H: 42 in. x 42 in. x 25 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "W x L x H: 42 in. x 42 in. x 25 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 85.8 lb"
+   }
+  ]
+ }
+}

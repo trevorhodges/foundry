@@ -1,0 +1,271 @@
+{
+ "vendor": "costco",
+ "url_key": "7432c5bfea4bcb5d",
+ "content_sha256": "8901a397563d44a77220cb58eea8dbf875a076130bf14e5cd3f04cbaa6809f8b",
+ "url": "https://www.costco.com/p/-/burlington-9-piece-outdoor-patio-dining-set/100661869",
+ "title": "Burlington 9-piece Outdoor Patio Dining Set",
+ "group": "edge",
+ "reason": "outdoor dining set",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "name": {
+   "value": "Burlington 9-piece Outdoor Patio Dining Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Burlington 9-piece Outdoor Patio Dining Set",
+     "evidence": "Burlington 9-piece Outdoor Patio Dining Set",
+     "evidence_found": true,
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Burlington 9-piece Outdoor Patio Dining Set",
+     "evidence": "Burlington 9-piece Outdoor Patio Dining Set",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "brand": {
+   "value": "OVE Decors",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "OVE Decors",
+     "evidence": "OVE Decors",
+     "evidence_found": true,
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "OVE Decors",
+     "evidence": "OVE Decors",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Burlington",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Burlington",
+     "evidence": "Burlington",
+     "evidence_found": true,
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Burlington",
+     "evidence": "Burlington",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "patio-dining-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "patio-dining-set",
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "patio-dining-set",
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "outdoor"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "price": {
+   "value": 1899.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1899.99,
+     "evidence": "1899.99",
+     "evidence_found": true,
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1899.99,
+     "evidence": "1899.99 USD",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 59.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 59.0,
+     "evidence": "59 in. Square Dining Table",
+     "evidence_found": true,
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 59.0,
+     "evidence": "59 in. Square Dining Table",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 59.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 59.0,
+     "evidence": "59 in. Square Dining Table",
+     "evidence_found": true,
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 59.0,
+     "evidence": "59 in. Square Dining Table",
+     "evidence_found": true,
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "dining table",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "dining table",
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "dining table",
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Gray",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "Dimensions come from the included '59 in. Square Dining Table', so width and depth are both 59 in. No height or weight is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The dining table is described as 59 in. square, so both width and depth are 59 inches. No height or weight is stated."
+    }
+   ]
+  }
+ }
+}

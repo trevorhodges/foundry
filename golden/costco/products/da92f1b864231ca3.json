@@ -1,0 +1,190 @@
+{
+ "vendor": "costco",
+ "url_key": "da92f1b864231ca3",
+ "content_sha256": "906cadee317b781d882bf5da38f2ab240eaddbecbb06519076b5e9b95ecd9289",
+ "url": "https://www.costco.com/p/-/carrs-table-water-crackers-variety-pack-255-oz/100387865",
+ "title": "Carr's Table Water Crackers, Variety Pack, 25.5 oz",
+ "group": "reject",
+ "reason": "unrelated department",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "Carr's Table Water Crackers, Variety Pack, 25.5 oz",
+     "evidence_found": true,
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Grocery item (crackers), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  }
+ }
+}

@@ -10,7 +10,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 # Golden-set drafting with models (golden-draft)
-golden = ["anthropic>=2.20"]
+golden = ["anthropic>=2.20", "openai>=3.68"]
 
 [build-system]
 requires = ["setuptools>=68"]

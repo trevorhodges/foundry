@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "e012bc408384f98c",
+ "content_sha256": "3d5469a498cf7edd3658aeb758c801d659192364c94022fdc39a89f14ed58204",
+ "url": "https://www.costco.com/p/-/norah-bedroom-collection-in-white/100324764",
+ "title": "Norah Bedroom Collection in White",
+ "group": "edge",
+ "reason": "bed-size variants",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "name": {
+   "value": "Norah Bedroom Collection in White",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Norah Bedroom Collection in White",
+     "evidence": "Norah Bedroom Collection in White",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Norah Bedroom Collection in White",
+     "evidence": "Norah Bedroom Collection in White",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Springhill Designs",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Springhill Designs",
+     "evidence": "Springhill Designs",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Springhill Designs",
+     "evidence": "Springhill Designs",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Norah",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Norah",
+     "evidence": "The Norah Bedroom Collection",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Norah",
+     "evidence": "Norah Bedroom Collection",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "price": {
+   "value": 4399.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 4399.99,
+     "evidence": "4399.99 USD",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 4399.99,
+     "evidence": "4399.99 USD",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 65.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 65.0,
+     "evidence": "Queen Bed: 65\" W",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 65.0,
+     "evidence": "Queen Bed: 65\" W",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 88.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 88.0,
+     "evidence": "88\" D",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 88.0,
+     "evidence": "88\" D",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 58.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 58.0,
+     "evidence": "58\" H; Weight: 274 lbs.",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 58.0,
+     "evidence": "58\" H",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 274.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 274.0,
+     "evidence": "Weight: 274 lbs.",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 274.0,
+     "evidence": "Weight: 274 lbs.",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions and weight are for the Queen bed. The dresser dimensions in the spec rows (49x19x54) conflict with the description (64x18x38), but they don't affect the measured bed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Dimensions and weight are for the queen bed in the selected 5-piece set."
+    }
+   ]
+  }
+ }
+}

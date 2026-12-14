@@ -22,27 +22,33 @@ def _record():
 
 def _answer(**overrides):
     """A complete, plausible answer for the Tablero cabinet."""
+    dims = "70”W X 19.5”D X 36”H"
     base = {
         "notes": "",
-        "in_scope": {"value": True, "evidence": None},
-        "name": {
-            "value": 'Tablero 70" Accent Cabinet',
-            "evidence": 'Tablero 70" Accent Cabinet',
-        },
-        "brand": {"value": None, "evidence": None},
-        "collection": {"value": "Tablero", "evidence": "Tablero"},
-        "furniture_type": {"value": "cabinet", "evidence": None},
-        "rooms": {"value": ["living-room"], "evidence": None},
-        "price": {"value": 399.97, "evidence": "399.97"},
-        "original_price": {"value": None, "evidence": None},
-        "width_in": {"value": 70, "evidence": "70”W X 19.5”D X 36”H"},
-        "depth_in": {"value": 19.5, "evidence": "70”W X 19.5”D X 36”H"},
-        "height_in": {"value": 36, "evidence": "70”W X 19.5”D X 36”H"},
-        "measured_piece": {"value": None, "evidence": None},
-        "weight_lb": {"value": 216, "evidence": "216 Lbs"},
-        "colour_variants": {"value": [], "evidence": None},
+        "in_scope": True,
+        "name": 'Tablero 70" Accent Cabinet',
+        "brand": None,
+        "collection": "Tablero",
+        "furniture_type": "cabinet",
+        "rooms": ["living-room"],
+        "price": 399.97,
+        "original_price": None,
+        "width_in": 70,
+        "depth_in": 19.5,
+        "height_in": 36,
+        "measured_piece": None,
+        "weight_lb": 216,
+        "colour_variants": [],
+        "evidence": [
+            {"field": "name", "quote": 'Tablero 70" Accent Cabinet'},
+            {"field": "collection", "quote": "Tablero"},
+            {"field": "price", "quote": "399.97"},
+            {"field": "width_in", "quote": dims},
+            {"field": "depth_in", "quote": dims},
+            {"field": "height_in", "quote": dims},
+            {"field": "weight_lb", "quote": "216 Lbs"},
+        ],
     }
-    base["name"]["evidence"] = 'Tablero 70" Accent Cabinet'
     base.update(overrides)
     return draft_model().model_validate(base).model_dump(mode="json")
 
@@ -85,17 +91,20 @@ def test_two_models_agreeing_with_found_quotes_settle_as_agreed(tmp_path):
 
 
 def test_a_disagreement_is_disputed(tmp_path):
-    other = _answer(furniture_type={"value": "tv-stand", "evidence": None})
+    other = _answer(furniture_type="tv-stand")
     product, _ = _run(tmp_path, Fake("m1", _answer()), Fake("m2", other))
     assert product.answers["furniture_type"].status == "disputed"
     assert product.answers["name"].status == "agreed"
 
 
-def test_an_invented_quote_disputes_even_when_models_agree(tmp_path):
-    made_up = _answer(weight_lb={"value": 216, "evidence": "Weight: 216 pounds"})
+def test_a_quote_not_in_the_page_is_flagged_but_agreement_settles(tmp_path):
+    quotes = [q for q in _answer()["evidence"] if q["field"] != "weight_lb"]
+    made_up = _answer(
+        evidence=quotes + [{"field": "weight_lb", "quote": "Weight: 216 pounds"}]
+    )
     product, _ = _run(tmp_path, Fake("m1", made_up), Fake("m2", made_up))
     weight = product.answers["weight_lb"]
-    assert weight.status == "disputed"
+    assert weight.status == "agreed"
     assert [p.evidence_found for p in weight.proposals] == [False, False]
 
 
@@ -118,7 +127,7 @@ def test_verified_answers_survive_a_redraft_and_drafts_are_cached(tmp_path):
     cached = json.loads(
         next((tmp_path / "drafts").glob(f"k1.m1.{PROMPT_VERSION}.json")).read_text()
     )
-    assert cached["answer"]["price"]["value"] == 399.97
+    assert cached["answer"]["price"] == 399.97
 
 
 def test_comparison_rules():
@@ -167,7 +176,26 @@ def test_check_reports_unsettled_and_invalid_answers(tmp_path):
     from foundry.golden_product import check
 
     record, rec = _record()
-    other = _answer(furniture_type={"value": None, "evidence": None})
+    other = _answer(furniture_type=None)
     product, _ = _run(tmp_path, Fake("m1", other), Fake("m2", other))
     result = check(product, record, rec["started_at"])
     assert "in scope but no furniture type" in result.problems
+
+
+def test_measured_piece_is_moot_without_measurements(tmp_path):
+    none = dict.fromkeys(["width_in", "depth_in", "height_in", "weight_lb"])
+    a = _answer(**none, measured_piece=None)
+    b = _answer(**none, measured_piece="chair")
+    product, _ = _run(tmp_path, Fake("m1", a), Fake("m2", b))
+    assert product.answers["measured_piece"].status == "agreed"
+
+
+def test_fields_are_moot_for_out_of_scope_products(tmp_path):
+    a = _answer(in_scope=False, rooms=[], furniture_type=None)
+    b = _answer(in_scope=False, rooms=["bathroom"], width_in=3)
+    product, _ = _run(tmp_path, Fake("m1", a), Fake("m2", b))
+    assert {x.status for x in product.answers.values()} == {"agreed"}
+    assert (
+        product.answers["rooms"].value == []
+        and product.answers["width_in"].value is None
+    )

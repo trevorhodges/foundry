@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1419,
+  "output_tokens": 1105,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "Overall sectional dimensions given as 121\" L x 94.3\" W x 36.2\" H; I took the 121\" length as side-to-side width and 94.3\" as depth for this L-shape, though the record labels 94.3 as W. The sectional is sold as one item (3 pieces), so measured_piece is null. A sleeper sectional could also be typed sleeper-sofa.",
+  "in_scope": true,
+  "name": "Thomasville Dillard Fabric Convertible Sleeper Sectional",
+  "brand": "Thomasville",
+  "collection": "Dillard",
+  "furniture_type": "sectional",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 1499.97,
+  "original_price": null,
+  "width_in": 121.0,
+  "depth_in": 94.3,
+  "height_in": 36.2,
+  "measured_piece": null,
+  "weight_lb": 334.42,
+  "colour_variants": [
+   {
+    "name": "Beige",
+    "family": "beige"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Thomasville Dillard Fabric Convertible Sleeper Sectional"
+   },
+   {
+    "field": "brand",
+    "quote": "Thomasville"
+   },
+   {
+    "field": "collection",
+    "quote": "Thomasville Dillard Sleeper Sectional"
+   },
+   {
+    "field": "price",
+    "quote": "1499.97 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "121\" L x 94.3\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "94.3\" W x 36.2\"H"
+   },
+   {
+    "field": "height_in",
+    "quote": "36.2\"H; Weight: 334.42Ibs."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Sofa Weight: 334.42 lb"
+   }
+  ]
+ }
+}

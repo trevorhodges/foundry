@@ -1,0 +1,64 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1109,
+  "output_tokens": 794,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "No vocabulary type exists for a makeup vanity table; 'desk' is the closest fit (bathroom-vanity does not apply to a bedroom piece). Depth is taken from the stated '21.5\" L'. Collection 'Alexandra' is read as the product line name under Tresanti.",
+  "in_scope": true,
+  "name": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
+  "brand": null,
+  "collection": "Alexandra",
+  "furniture_type": "desk",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 749.99,
+  "original_price": null,
+  "width_in": 51.0,
+  "depth_in": 21.5,
+  "height_in": 63.5,
+  "measured_piece": null,
+  "weight_lb": 200.6,
+  "colour_variants": [
+   {
+    "name": "Bright White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Tresanti Alexandra Vanity Table with LED Lighted Mirror"
+   },
+   {
+    "field": "collection",
+    "quote": "Tresanti Alexandra Vanity Table"
+   },
+   {
+    "field": "price",
+    "quote": "749.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "51\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "21.5\" L"
+   },
+   {
+    "field": "height_in",
+    "quote": "63.5\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 200.6 lbs"
+   }
+  ]
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "67e4d940ba4b9f93",
+ "content_sha256": "2950becacf3248d187abb09ec6e812c798841bf0495179f36ceee3df58c1ffa0",
+ "url": "https://www.costco.com/p/-/boutique-queen-wall-bed-with-two-25-open-storage-units-in-white/100191673",
+ "title": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
+ "group": "common",
+ "reason": "Bedroom Furniture > Murphy Beds & Wall Beds",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "name": {
+   "value": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
+     "evidence": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
+     "evidence": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Bestar",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Bestar",
+     "evidence": "Bestar",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Bestar",
+     "evidence": "Brand field: Bestar",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Boutique",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Boutique",
+     "evidence": "expand the Boutique Collection",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Boutique",
+     "evidence": "Boutique Collection",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "price": {
+   "value": 2199.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 2199.99,
+     "evidence": "2199.99 USD",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 2199.99,
+     "evidence": "Price: 2199.99 USD",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 64.6,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 64.6,
+     "evidence": "64.6 in. W",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 64.6,
+     "evidence": "64.6 in. W",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 20.3,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 20.3,
+     "evidence": "20.3 in. D",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 20.3,
+     "evidence": "20.3 in. D",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 89.1,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 89.1,
+     "evidence": "89.1 in. H",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 89.1,
+     "evidence": "89.1 in. H",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 358.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 358.0,
+     "evidence": "Bed Weight: 358 lb",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 358.0,
+     "evidence": "Bed Weight: 358 lb",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Dimensions and weight are for the queen wall bed alone, measured closed. The open bed requires 101 inches of clearance from the wall."
+    }
+   ]
+  }
+ }
+}

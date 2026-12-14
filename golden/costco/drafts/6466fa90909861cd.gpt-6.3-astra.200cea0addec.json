@@ -1,0 +1,27 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2097,
+  "output_tokens": 126
+ },
+ "answer": {
+  "notes": "The product is women's loungewear, not furniture.",
+  "in_scope": false,
+  "name": "",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": null,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": []
+ }
+}

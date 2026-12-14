@@ -1,0 +1,291 @@
+{
+ "vendor": "costco",
+ "url_key": "f31318c1ff07e089",
+ "content_sha256": "8d1bbc2b7941680e5d03a9c290176f3a89abd1a5c6a85b4ebcb80ac1370c47df",
+ "url": "https://www.costco.com/p/-/serenity-bedroom-collection/100687357",
+ "title": "Serenity Bedroom Collection",
+ "group": "edge",
+ "reason": "eight or more variants",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "name": {
+   "value": "Serenity Bedroom Collection",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Serenity Bedroom Collection",
+     "evidence": "Serenity Bedroom Collection",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Serenity Bedroom Collection",
+     "evidence": "Serenity Bedroom Collection",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Springhill Designs",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Springhill Designs",
+     "evidence": "Springhill Designs",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Springhill Designs",
+     "evidence": "Brand field: Springhill Designs",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Serenity",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Serenity",
+     "evidence": "the Serenity collection",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Serenity",
+     "evidence": "the Serenity collection",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "price": {
+   "value": 949.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 949.99,
+     "evidence": "949.99 USD",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 949.99,
+     "evidence": "949.99 USD",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "original_price": {
+   "value": 1249.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1249.99,
+     "evidence": "was 1249.99",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1249.99,
+     "evidence": "was 1249.99",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 64.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 64.0,
+     "evidence": "Queen Bed: 64\" W",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 64.0,
+     "evidence": "Queen Bed: 64\" W",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 87.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 87.0,
+     "evidence": "64\" W x 87\" D",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 87.0,
+     "evidence": "87\" D",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 60.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 60.0,
+     "evidence": "87\" D x 60\" H; Weight: 172 lbs.",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 60.0,
+     "evidence": "60\" H",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "disputed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 172.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 172.0,
+     "evidence": "Weight: 172 lbs.",
+     "evidence_found": true,
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 172.0,
+     "evidence": "Weight: 172 lbs.",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Selected variant is the Queen Bed Only, so typed as a bed; the dimensions and weight are the Queen bed's. It is unclear whether the shown price ($949.99, was $1249.99) applies to the selected variant. Colour comes from the Color spec 'Brown' (the description calls the finish Patina)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "The selected variant is the Queen Bed Only, not a multi-piece bedroom set. Dimensions and weight are for the queen bed."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "vendor": "costco",
+ "url_key": "61915ed3a4b6af07",
+ "content_sha256": "f6bbd34cfb3cfcf8e5663333b5d05ea2d258833bcfd2295748a27b9974eec72f",
+ "url": "https://www.costco.com/p/-/polywood-chesapeake-5-piece-outdoor-patio-deep-seating-set/100535290",
+ "title": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
+ "group": "edge",
+ "reason": "colour variants",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "name": {
+   "value": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
+     "evidence": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
+     "evidence": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
+     "evidence_found": true,
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Polywood",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Polywood",
+     "evidence": "Brand field: Polywood",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Polywood",
+     "evidence": "Brand field: Polywood",
+     "evidence_found": true,
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Chesapeake",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Chesapeake",
+     "evidence": "POLYWOOD Chesapeake 5-piece",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Chesapeake",
+     "evidence": "Chesapeake",
+     "evidence_found": true,
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "patio-seating-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "patio-seating-set",
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "patio-seating-set",
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "outdoor"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "price": {
+   "value": 2349.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 2349.99,
+     "evidence": "Price: 2349.99 USD",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 2349.99,
+     "evidence": "2349.99 USD",
+     "evidence_found": true,
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Black",
+     "family": "black"
+    },
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Black",
+       "family": "black"
+      },
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "No dimensions or weight given in the record. Selected variant is Black. Seating set measured piece would be the sofa, but no dimensions are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Black",
+       "family": "black"
+      },
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
+    }
+   ]
+  }
+ }
+}

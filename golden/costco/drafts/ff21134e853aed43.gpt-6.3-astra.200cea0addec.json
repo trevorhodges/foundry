@@ -1,0 +1,59 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1980,
+  "output_tokens": 268
+ },
+ "answer": {
+  "notes": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded.",
+  "in_scope": true,
+  "name": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+  "brand": null,
+  "collection": "Stressless Magic Classic",
+  "furniture_type": "recliner",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 1999.99,
+  "original_price": null,
+  "width_in": 32.0,
+  "depth_in": 30.25,
+  "height_in": 43.75,
+  "measured_piece": "recliner",
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Cream",
+    "family": "cream"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Ekornes Stressless Magic Classic Recliner & Ottoman"
+   },
+   {
+    "field": "collection",
+    "quote": "Stressless Magic Classic"
+   },
+   {
+    "field": "price",
+    "quote": "1999.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "32\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "30.25\" D"
+   },
+   {
+    "field": "height_in",
+    "quote": "39.75 – 43.75\" H"
+   }
+  ]
+ }
+}

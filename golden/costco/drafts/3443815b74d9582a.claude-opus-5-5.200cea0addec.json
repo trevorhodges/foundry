@@ -1,0 +1,56 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 695,
+  "output_tokens": 466,
+  "cache_read_input_tokens": 3328
+ },
+ "answer": {
+  "notes": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title.",
+  "in_scope": true,
+  "name": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
+  "brand": "Sirio",
+  "collection": "Richmond",
+  "furniture_type": "patio-seating-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 2899.99,
+  "original_price": 3999.99,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Sirio Richmond 10-piece Outdoor Patio Seating Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Sirio"
+   },
+   {
+    "field": "collection",
+    "quote": "Sirio Richmond 10-piece"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 2899.99 USD"
+   },
+   {
+    "field": "original_price",
+    "quote": "was 3999.99"
+   }
+  ]
+ }
+}

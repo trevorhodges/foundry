@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2574,
+  "output_tokens": 259
+ },
+ "answer": {
+  "notes": "The selected variant is the 5-piece Queen set. Dimensions and weight refer to the Queen bed, not the entire set.",
+  "in_scope": true,
+  "name": "Norah Bedroom Collection in White",
+  "brand": "Springhill Designs",
+  "collection": "Norah",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 4399.99,
+  "original_price": null,
+  "width_in": 65.0,
+  "depth_in": 88.0,
+  "height_in": 58.0,
+  "measured_piece": "bed",
+  "weight_lb": 274.0,
+  "colour_variants": [
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Norah Bedroom Collection in White"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Springhill Designs"
+   },
+   {
+    "field": "collection",
+    "quote": "The Norah Bedroom Collection"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 4399.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Queen Bed: 65\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "Queen Bed: 65\" W x 88\" D"
+   },
+   {
+    "field": "height_in",
+    "quote": "Queen Bed: 65\" W x 88\" D x 58\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 274 lbs."
+   }
+  ]
+ }
+}

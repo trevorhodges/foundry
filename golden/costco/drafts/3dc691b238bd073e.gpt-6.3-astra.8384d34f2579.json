@@ -1,0 +1,52 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1898,
+  "output_tokens": 230
+ },
+ "answer": {
+  "notes": "This is a bedding set, not furniture. The dimensions describe the comforter, the primary piece; the stated 6 oz is fill weight, not total weight.",
+  "in_scope": false,
+  "name": "Licensed 5-piece Twin Bed Set, Minnie Mouse",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [
+   "bedroom",
+   "kids-room"
+  ],
+  "price": 49.99,
+  "original_price": null,
+  "width_in": 66.0,
+  "depth_in": 86.0,
+  "height_in": null,
+  "measured_piece": "comforter",
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Pink",
+    "family": "pink"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Licensed 5-piece Twin Bed Set, Minnie Mouse"
+   },
+   {
+    "field": "price",
+    "quote": "49.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Comforter 66” x 86”"
+   },
+   {
+    "field": "depth_in",
+    "quote": "Comforter 66” x 86”"
+   }
+  ]
+ }
+}

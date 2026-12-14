@@ -1,0 +1,287 @@
+{
+ "vendor": "costco",
+ "url_key": "1fb8f4c623fc962a",
+ "content_sha256": "e9ec0df82e0440b6a507f7b0a5222f631355f44ccc6b503642c9cf94c06c6059",
+ "url": "https://www.costco.com/p/-/ofm-mid-back-mesh-task-chair/100458356",
+ "title": "OFM Mid-Back Mesh Task Chair",
+ "group": "common",
+ "reason": "Office & Home Office Furniture > Office & Desk Chairs",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "name": {
+   "value": "OFM Mid-Back Mesh Task Chair",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "OFM Mid-Back Mesh Task Chair",
+     "evidence": "OFM Mid-Back Mesh Task Chair",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "OFM Mid-Back Mesh Task Chair",
+     "evidence": "OFM Mid-Back Mesh Task Chair",
+     "evidence_found": true,
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "brand": {
+   "value": "OFM",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "OFM",
+     "evidence": "Brand field: OFM",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "OFM",
+     "evidence": "Brand field: OFM",
+     "evidence_found": true,
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "office-chair",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "office-chair",
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "office-chair",
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "home-office"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "home-office"
+     ],
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "home-office"
+     ],
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "price": {
+   "value": 179.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 179.99,
+     "evidence": "179.99 USD",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 179.99,
+     "evidence": "179.99 USD",
+     "evidence_found": true,
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 24.8,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 24.8,
+     "evidence": "24.8\" W",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 24.8,
+     "evidence": "24.8\" W",
+     "evidence_found": true,
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 27.6,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 27.6,
+     "evidence": "27.6\" D",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 27.6,
+     "evidence": "27.6\" D",
+     "evidence_found": true,
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 44.1,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 44.1,
+     "evidence": "40.2\"-44.1\" H",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 44.1,
+     "evidence": "40.2\"-44.1\" H",
+     "evidence_found": true,
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 40.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 40.0,
+     "evidence": "40 Lbs.",
+     "evidence_found": true,
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 40.0,
+     "evidence": "40 Lbs.",
+     "evidence_found": true,
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Black",
+     "family": "black"
+    },
+    {
+     "name": "Blue",
+     "family": "blue"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Black",
+       "family": "black"
+      },
+      {
+       "name": "Blue",
+       "family": "blue"
+      }
+     ],
+     "reasoning": "Height is given as an adjustable range (40.2\"-44.1\"); I used the maximum, 44.1. 'Model 530' in the description looks like a model number rather than a series name, so collection is null. The 40 Lbs. is taken as the chair's weight because it is listed under the assembled dimensions."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Black",
+       "family": "black"
+      },
+      {
+       "name": "Blue",
+       "family": "blue"
+      }
+     ],
+     "reasoning": "The chair's adjustable height ranges from 40.2 to 44.1 inches; height_in records the maximum. Model 530 is a model number, not a named collection."
+    }
+   ]
+  }
+ }
+}

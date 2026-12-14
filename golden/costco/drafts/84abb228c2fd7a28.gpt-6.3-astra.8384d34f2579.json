@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2504,
+  "output_tokens": 292
+ },
+ "answer": {
+  "notes": "The selected variant uses “Chamber” singular, but the title and description use “Chambers.” Dimensions and weight refer to the king bed only.",
+  "in_scope": true,
+  "name": "Chambers Dual Storage 5-piece King Bedroom Set",
+  "brand": "Virginia House",
+  "collection": "Chambers",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 3799.99,
+  "original_price": null,
+  "width_in": 82.0,
+  "depth_in": 96.0,
+  "height_in": 55.0,
+  "measured_piece": "bed",
+  "weight_lb": 485.0,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Chambers Dual Storage 5-piece King Bedroom Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Virginia House"
+   },
+   {
+    "field": "collection",
+    "quote": "Chambers Dual Storage Bed Collection"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 3799.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "82”W x 96” D x 55”H"
+   },
+   {
+    "field": "depth_in",
+    "quote": "82”W x 96” D x 55”H"
+   },
+   {
+    "field": "height_in",
+    "quote": "82”W x 96” D x 55”H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 485 lbs."
+   }
+  ]
+ }
+}

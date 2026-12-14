@@ -1,0 +1,261 @@
+{
+ "vendor": "costco",
+ "url_key": "3443815b74d9582a",
+ "content_sha256": "1c40b43d3d86fb67a9d1c4c8f19a3411cb28c3eb0661690479c6421060e691f5",
+ "url": "https://www.costco.com/p/-/sirio-richmond-10-piece-outdoor-patio-seating-set/100401316",
+ "title": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
+ "group": "random",
+ "reason": "blind draw from every page",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "name": {
+   "value": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
+     "evidence": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
+     "evidence": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Sirio",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Sirio",
+     "evidence": "Brand field: Sirio",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Sirio",
+     "evidence": "Brand field: Sirio",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Richmond",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Richmond",
+     "evidence": "Sirio Richmond 10-piece",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Richmond",
+     "evidence": "Richmond",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "patio-seating-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "patio-seating-set",
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "patio-seating-set",
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "outdoor"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "price": {
+   "value": 2899.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 2899.99,
+     "evidence": "Price: 2899.99 USD",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 2899.99,
+     "evidence": "2899.99 USD",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "original_price": {
+   "value": 3999.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 3999.99,
+     "evidence": "was 3999.99",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 3999.99,
+     "evidence": "was 3999.99",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "No dimensions or weight are stated in the record, so those fields and measured_piece are null. 'Richmond' is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "No dimensions or weights are stated, and the largest seating piece is not identified."
+    }
+   ]
+  }
+ }
+}

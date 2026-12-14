@@ -1,0 +1,260 @@
+{
+ "vendor": "costco",
+ "url_key": "6c0b23e01c54bf02",
+ "content_sha256": "881eb70b7557eff2553b76273be62565c7b52a3856c331afeeb9d54217b26c94",
+ "url": "https://www.costco.com/p/-/cowlitz-72-accent-console/100796637",
+ "title": "Cowlitz 72\" Accent Console",
+ "group": "common",
+ "reason": "Living Room Furniture > Accent Cabinets & Chests",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "name": {
+   "value": "Cowlitz 72\" Accent Console",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Cowlitz 72\" Accent Console",
+     "evidence": "Cowlitz 72\" Accent Console",
+     "evidence_found": true,
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Cowlitz 72\" Accent Console",
+     "evidence": "Cowlitz 72\" Accent Console",
+     "evidence_found": true,
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Bayside Furnishings",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Bayside Furnishings",
+     "evidence": "Bayside Furnishings",
+     "evidence_found": true,
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Bayside Furnishings",
+     "evidence": "Bayside Furnishings",
+     "evidence_found": true,
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Cowlitz",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Cowlitz",
+     "evidence": "Cowlitz",
+     "evidence_found": true,
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Cowlitz",
+     "evidence": "Cowlitz",
+     "evidence_found": true,
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "tv-stand",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "tv-stand",
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "tv-stand",
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "price": {
+   "value": 499.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 499.99,
+     "evidence": "499.99 USD",
+     "evidence_found": true,
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 499.99,
+     "evidence": "499.99 USD",
+     "evidence_found": true,
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 72.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 72.0,
+     "evidence": "72\" W",
+     "evidence_found": true,
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 72.0,
+     "evidence": "72\" W",
+     "evidence_found": true,
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 20.7,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 20.7,
+     "evidence": "20.7” D",
+     "evidence_found": true,
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 20.7,
+     "evidence": "20.7” D",
+     "evidence_found": true,
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 36.2,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 36.2,
+     "evidence": "36.2\" H",
+     "evidence_found": true,
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 36.2,
+     "evidence": "36.2\" H",
+     "evidence_found": true,
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Described as a media console for flat-panel TVs up to 82\" though filed under accent cabinets, so typed as tv-stand (cabinet is plausible). 'Cowlitz' is treated as the collection name. No colour or finish colour is stated, so no colour variants are listed."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "The console is classified as a TV stand because it is designed for flat-panel TVs and includes media storage and cable management. No finish colour is stated."
+    }
+   ]
+  }
+ }
+}

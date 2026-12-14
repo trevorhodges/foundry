@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1502,
+  "output_tokens": 835,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "Nursery set (crib, dresser, glider and accessories) classed as bedroom-set; the dimensions and weight are for the convertible crib, the bed piece. Only one colour (White) is listed.",
+  "in_scope": true,
+  "name": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair",
+  "brand": "Simmons Kids",
+  "collection": "Ariel",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "kids-room"
+  ],
+  "price": 1599.99,
+  "original_price": null,
+  "width_in": 55.0,
+  "depth_in": 31.5,
+  "height_in": 54.25,
+  "measured_piece": "crib",
+  "weight_lb": 150.0,
+  "colour_variants": [
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand: Simmons Kids"
+   },
+   {
+    "field": "collection",
+    "quote": "The Ariel Princess Collection"
+   },
+   {
+    "field": "price",
+    "quote": "1599.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Crib - 55”W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "31.5”D"
+   },
+   {
+    "field": "height_in",
+    "quote": "54.25”H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "54.25”H – 150 lbs"
+   }
+  ]
+ }
+}

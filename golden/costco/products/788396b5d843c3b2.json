@@ -1,0 +1,190 @@
+{
+ "vendor": "costco",
+ "url_key": "788396b5d843c3b2",
+ "content_sha256": "72461c5c01b312b2547625aefeb54070b14ab635964cd9a1184277225a8ad4c1",
+ "url": "https://www.costco.com/p/-/live-2-lounge-ladies-4-piece-essentials-lounge-set/100851832",
+ "title": "Live 2 Lounge Ladies' 4-piece Essentials Lounge Set",
+ "group": "reject",
+ "reason": "unrelated department",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "Live 2 Lounge Ladies' 4-piece Essentials Lounge Set",
+     "evidence_found": true,
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Women's clothing loungewear set (cardigan, tee, tank, pant), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  }
+ }
+}

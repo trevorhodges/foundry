@@ -1,0 +1,282 @@
+{
+ "vendor": "costco",
+ "url_key": "0286b48132990050",
+ "content_sha256": "00e06df9fd5c5abda0db7bf7434d4e23cd14c4bcfddbb1262aa26c3811bbf183",
+ "url": "https://www.costco.com/p/-/edison-nightstand/100809158",
+ "title": "Edison Nightstand",
+ "group": "common",
+ "reason": "Bedroom Furniture > Nightstands & Bedside Tables",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "name": {
+   "value": "Edison Nightstand",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Edison Nightstand",
+     "evidence": "Edison Nightstand",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Edison Nightstand",
+     "evidence": "Edison Nightstand",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Imagio Home",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Imagio Home",
+     "evidence": "Brand field: Imagio Home",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Imagio Home",
+     "evidence": "Imagio Home",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Edison",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Edison",
+     "evidence": "Edison Nightstand",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Edison",
+     "evidence": "Edison",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "nightstand",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "nightstand",
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "nightstand",
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "price": {
+   "value": 449.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 449.99,
+     "evidence": "449.99 USD",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 449.99,
+     "evidence": "449.99 USD",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 26.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 26.0,
+     "evidence": "W x L x H: 26 in. x 17 in. x 28 in.",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 26.0,
+     "evidence": "26 in. x 17 in. x 28 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 17.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 17.0,
+     "evidence": "26 in. x 17 in. x 28 in.",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 17.0,
+     "evidence": "26 in. x 17 in. x 28 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 28.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 28.0,
+     "evidence": "26 in. x 17 in. x 28 in.",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 28.0,
+     "evidence": "26 in. x 17 in. x 28 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 59.4,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 59.4,
+     "evidence": "Nightstand - Overall Weight: 59.4 lb.",
+     "evidence_found": true,
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 59.4,
+     "evidence": "Nightstand - Overall Weight: 59.4 lb.",
+     "evidence_found": true,
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Washed Sand",
+     "family": "beige"
+    }
+   ],
+   "status": "disputed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Washed Sand",
+       "family": "beige"
+      }
+     ],
+     "reasoning": "Dimensions and weight conflict: the spec rows give 26 x 17 x 28 in. and 59.4 lb, while the description gives 26\"W x 17\"D x 26 1/2\"H and an Item Weight of 54 (no unit). I used the structured spec values. Collection 'Edison' is inferred from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Washed Sand Finish",
+       "family": "beige"
+      }
+     ],
+     "reasoning": "The specifications list a height of 28 inches and a weight of 59.4 lb., while the description lists 26.5 inches and an item weight of 54. The structured specifications are used here."
+    }
+   ]
+  }
+ }
+}

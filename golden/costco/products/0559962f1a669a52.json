@@ -1,0 +1,268 @@
+{
+ "vendor": "costco",
+ "url_key": "0559962f1a669a52",
+ "content_sha256": "a2156a3080d37db447e3e92b4f8051f67e919f3f2421c18df21dc1e5458da27b",
+ "url": "https://www.costco.com/p/-/fallon-leather-power-reclining-sofa-with-power-headrests/100732750",
+ "title": "Fallon Leather Power Reclining Sofa with Power Headrests",
+ "group": "common",
+ "reason": "Living Room Furniture > Sofas & Couches",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true
+    }
+   ]
+  },
+  "name": {
+   "value": "Fallon Leather Power Reclining Sofa with Power Headrests",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Fallon Leather Power Reclining Sofa with Power Headrests",
+     "evidence": "Fallon Leather Power Reclining Sofa with Power Headrests",
+     "evidence_found": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Fallon Leather Power Reclining Sofa with Power Headrests",
+     "evidence": "Fallon Leather Power Reclining Sofa with Power Headrests",
+     "evidence_found": true
+    }
+   ]
+  },
+  "brand": {
+   "value": "Northridge Home",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Northridge Home",
+     "evidence": "Brand field: Northridge Home",
+     "evidence_found": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Northridge Home",
+     "evidence": "Brand field: Northridge Home",
+     "evidence_found": true
+    }
+   ]
+  },
+  "collection": {
+   "value": "Fallon",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Fallon",
+     "evidence": "The Fallon Leather Power Reclining Sofa",
+     "evidence_found": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Fallon",
+     "evidence": "Fallon",
+     "evidence_found": true
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "reclining-sofa",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "reclining-sofa",
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "reclining-sofa"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ]
+    }
+   ]
+  },
+  "price": {
+   "value": 899.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 899.99,
+     "evidence": "Price: 899.99 USD",
+     "evidence_found": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 899.99,
+     "evidence": "Price: 899.99 USD",
+     "evidence_found": true
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "value": 85.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 85.0,
+     "evidence": "85” L",
+     "evidence_found": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 85.0,
+     "evidence": "85” L x 39” W x 42.5” H",
+     "evidence_found": true
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 39.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 39.0,
+     "evidence": "39” W",
+     "evidence_found": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 39.0,
+     "evidence": "85” L x 39” W x 42.5” H",
+     "evidence_found": true
+    }
+   ]
+  },
+  "height_in": {
+   "value": 42.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 42.5,
+     "evidence": "42.5” H",
+     "evidence_found": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 42.5,
+     "evidence": "85” L x 39” W x 42.5” H",
+     "evidence_found": true
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 267.74,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 267.74,
+     "evidence": "Weight: 267.74 lb",
+     "evidence_found": true,
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 267.74,
+     "evidence": "Weight: 267.74 lb",
+     "evidence_found": true
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Dimensions given as L x W x H; the longer horizontal (85\" L) is taken as width and 39\" W as depth. 'Fallon' is treated as the collection name since a matching loveseat is sold separately."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

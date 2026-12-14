@@ -1,0 +1,56 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1820,
+  "output_tokens": 269
+ },
+ "answer": {
+  "notes": "Air beds are explicitly out of scope. The specifications list both width and length as 78 inches, but the inflated dimensions indicate a width of 60 inches and length of 78 inches.",
+  "in_scope": false,
+  "name": "Insta-Bed Queen Whispair Airbed",
+  "brand": "Insta-Bed",
+  "collection": "Whispair",
+  "furniture_type": null,
+  "rooms": [],
+  "price": 159.99,
+  "original_price": null,
+  "width_in": 60.0,
+  "depth_in": 78.0,
+  "height_in": 18.0,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Insta-Bed Queen Whispair Airbed"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand: Insta-Bed"
+   },
+   {
+    "field": "collection",
+    "quote": "Whispair"
+   },
+   {
+    "field": "price",
+    "quote": "159.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Inflated: 78\" x 60\" x 18\""
+   },
+   {
+    "field": "depth_in",
+    "quote": "Dimensions - Length: 78 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "Dimensions - Height: 18 in."
+   }
+  ]
+ }
+}

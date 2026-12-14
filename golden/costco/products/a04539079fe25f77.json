@@ -1,0 +1,204 @@
+{
+ "vendor": "costco",
+ "url_key": "a04539079fe25f77",
+ "content_sha256": "2bedd4b5a2a6f0998dad2d09e03fb5d94b6f74835e056522bba49836710e8be3",
+ "url": "https://www.costco.com/p/-/logo-brands-ncaa-round-table/100510891",
+ "title": "Logo Brands NCAA Round Table",
+ "group": "reject",
+ "reason": "camping or tailgate table",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false,
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "Logo Brands NCAA Round Table",
+     "evidence_found": true,
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Folding tailgate table filed under Tailgating Essentials; camping and tailgate tables are out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "This is a folding tailgate table, which is explicitly out of scope."
+    }
+   ]
+  }
+ }
+}

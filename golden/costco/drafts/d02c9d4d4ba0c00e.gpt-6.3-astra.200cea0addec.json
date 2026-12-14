@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2803,
+  "output_tokens": 237
+ },
+ "answer": {
+  "notes": "The selected variant is the Queen Bed only, not a bedroom set. The colour specification lists Brown, described as a Brownstone finish.",
+  "in_scope": true,
+  "name": "Parkside Bedroom Collection",
+  "brand": "Springhill Designs",
+  "collection": "Parkside",
+  "furniture_type": "bed",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 1349.99,
+  "original_price": null,
+  "width_in": 64.0,
+  "depth_in": 90.0,
+  "height_in": 56.0,
+  "measured_piece": null,
+  "weight_lb": 162.0,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Parkside Bedroom Collection"
+   },
+   {
+    "field": "brand",
+    "quote": "Springhill Designs"
+   },
+   {
+    "field": "collection",
+    "quote": "Parkside"
+   },
+   {
+    "field": "price",
+    "quote": "1349.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Queen Bed: 64\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "90\" D"
+   },
+   {
+    "field": "height_in",
+    "quote": "56\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 162 lbs."
+   }
+  ]
+ }
+}

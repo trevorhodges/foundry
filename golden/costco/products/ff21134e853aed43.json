@@ -1,0 +1,271 @@
+{
+ "vendor": "costco",
+ "url_key": "ff21134e853aed43",
+ "content_sha256": "6a6f430ad09926ee02e8c6a4e674adade60bc9cc676972bc932c367c864245d0",
+ "url": "https://www.costco.com/p/-/ekornes-stressless-magic-classic-recliner-ottoman/100672985",
+ "title": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+ "group": "common",
+ "reason": "Living Room Furniture > Recliners",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "name": {
+   "value": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+     "evidence": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+     "evidence": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+     "evidence_found": true,
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Stressless",
+   "status": "disputed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Stressless",
+     "evidence": "Stressless Magic Classic Recliner",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Stressless Magic Classic",
+     "evidence": "Stressless Magic Classic",
+     "evidence_found": true,
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "recliner",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "recliner",
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "recliner",
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "price": {
+   "value": 1999.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1999.99,
+     "evidence": "1999.99 USD",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1999.99,
+     "evidence": "1999.99 USD",
+     "evidence_found": true,
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 32.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 32.0,
+     "evidence": "Recliner: 32\" W",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 32.0,
+     "evidence": "32\" W",
+     "evidence_found": true,
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 30.25,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 30.25,
+     "evidence": "30.25\" D",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 30.25,
+     "evidence": "30.25\" D",
+     "evidence_found": true,
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 43.75,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 43.75,
+     "evidence": "43.75\" H",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 43.75,
+     "evidence": "39.75 – 43.75\" H",
+     "evidence_found": true,
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "recliner",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "recliner",
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "recliner",
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Cream",
+     "family": "cream"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Cream",
+       "family": "cream"
+      }
+     ],
+     "reasoning": "Brand field is blank, so brand is null even though the description names Ekornes. The recliner height is given as a range (39.75–43.75\"); I used the maximum. For collection I chose 'Stressless'; 'Magic' could instead be read as the model or series name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Cream",
+       "family": "cream"
+      }
+     ],
+     "reasoning": "The retailer's Brand field is blank. The recliner's adjustable height ranges from 39.75 to 43.75 inches; the maximum overall height is recorded."
+    }
+   ]
+  }
+ }
+}

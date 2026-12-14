@@ -1,0 +1,268 @@
+{
+ "vendor": "costco",
+ "url_key": "4dd55a49a7ead591",
+ "content_sha256": "b479a06273c8b7dcb9ced9682533dfbaa8d4955a68e41eac36db608acff76824",
+ "url": "https://www.costco.com/p/-/jade-cast-stone-bench-with-handles/100773469",
+ "title": "Jade Cast Stone Bench with Handles",
+ "group": "include",
+ "reason": "bench in Bath",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true
+    }
+   ]
+  },
+  "name": {
+   "value": "Jade Cast Stone Bench with Handles",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Jade Cast Stone Bench with Handles",
+     "evidence": "Jade Cast Stone Bench with Handles",
+     "evidence_found": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Jade Cast Stone Bench with Handles",
+     "evidence": "Jade Cast Stone Bench with Handles",
+     "evidence_found": true
+    }
+   ]
+  },
+  "brand": {
+   "value": "Jade Bath",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Jade Bath",
+     "evidence": "Brand field: Jade Bath",
+     "evidence_found": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Jade Bath",
+     "evidence": "Jade Bath",
+     "evidence_found": true
+    }
+   ]
+  },
+  "collection": {
+   "value": "Designer Series",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Designer Series",
+     "evidence": "Jade's Designer Series bench",
+     "evidence_found": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Designer Series",
+     "evidence": "Designer Series",
+     "evidence_found": true
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bench",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bench",
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bench"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bathroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bathroom"
+     ],
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bathroom"
+     ]
+    }
+   ]
+  },
+  "price": {
+   "value": 134.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 134.99,
+     "evidence": "Price: 134.99 USD",
+     "evidence_found": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 134.99,
+     "evidence": "134.99 USD",
+     "evidence_found": true
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "value": 15.75,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 15.75,
+     "evidence": "15.75\"L",
+     "evidence_found": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 15.75,
+     "evidence": "15.75\"L",
+     "evidence_found": true
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 11.81,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 11.81,
+     "evidence": "11.81\"W",
+     "evidence_found": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 11.81,
+     "evidence": "11.81\"W",
+     "evidence_found": true
+    }
+   ]
+  },
+  "height_in": {
+   "value": 16.93,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 16.93,
+     "evidence": "16.93\"H",
+     "evidence_found": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 16.93,
+     "evidence": "16.93\"H",
+     "evidence_found": true
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 8.16,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 8.16,
+     "evidence": "8.16 lbs",
+     "evidence_found": true,
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 8.16,
+     "evidence": "8.16 lbs",
+     "evidence_found": true
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Matte White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Matte White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Shower/tub cast-stone bench filed under bathroom accessories; treated as an in-scope bathroom bench, though it could be seen as a bath accessory. 'Designer Series' is taken as the collection from the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Matte White",
+       "family": "white"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

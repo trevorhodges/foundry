@@ -1,0 +1,268 @@
+{
+ "vendor": "costco",
+ "url_key": "286c9d55d90478ea",
+ "content_sha256": "437ac7ebbdf02d9d6c84515281320e3d690f1d1e0827ca7e7f78a0ec584f85bc",
+ "url": "https://www.costco.com/p/-/sandia-leather-power-recliner-with-power-headrest/100823023",
+ "title": "Sandia Leather Power Recliner with Power Headrest",
+ "group": "random",
+ "reason": "blind draw from every page",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true
+    }
+   ]
+  },
+  "name": {
+   "value": "Sandia Leather Power Recliner with Power Headrest",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Sandia Leather Power Recliner with Power Headrest",
+     "evidence": "Sandia Leather Power Recliner with Power Headrest",
+     "evidence_found": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Sandia Leather Power Recliner with Power Headrest",
+     "evidence": "Sandia Leather Power Recliner with Power Headrest",
+     "evidence_found": true
+    }
+   ]
+  },
+  "brand": {
+   "value": "Cheers",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Cheers",
+     "evidence": "Cheers",
+     "evidence_found": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Cheers",
+     "evidence": "Brand field: Cheers",
+     "evidence_found": true
+    }
+   ]
+  },
+  "collection": {
+   "value": "Sandia",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Sandia",
+     "evidence": "Sandia Leather Power Recliner",
+     "evidence_found": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Sandia",
+     "evidence": "Sandia",
+     "evidence_found": true
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "recliner",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "recliner",
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "recliner"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ]
+    }
+   ]
+  },
+  "price": {
+   "value": 699.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 699.99,
+     "evidence": "699.99 USD",
+     "evidence_found": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 699.99,
+     "evidence": "Price: 699.99 USD",
+     "evidence_found": true
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "value": 42.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 42.5,
+     "evidence": "W x L x H: 42.5 in.",
+     "evidence_found": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 42.5,
+     "evidence": "W x L x H: 42.5 in. x 42 in. x 42.5 in.",
+     "evidence_found": true
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 42.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 42.0,
+     "evidence": "42.5 in. x 42 in.",
+     "evidence_found": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 42.0,
+     "evidence": "W x L x H: 42.5 in. x 42 in. x 42.5 in.",
+     "evidence_found": true
+    }
+   ]
+  },
+  "height_in": {
+   "value": 42.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 42.5,
+     "evidence": "42 in. x 42.5 in.",
+     "evidence_found": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 42.5,
+     "evidence": "W x L x H: 42.5 in. x 42 in. x 42.5 in.",
+     "evidence_found": true
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 157.6,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 157.6,
+     "evidence": "Chair Weight: 157.6 lb.",
+     "evidence_found": true,
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 157.6,
+     "evidence": "Chair Weight: 157.6 lb.",
+     "evidence_found": true
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Collection 'Sandia' is inferred from the title's line name. Dimensions are given as W x L x H, so L (42 in.) is taken as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1103,
+  "output_tokens": 895,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "Height uses the console's 24.2 in; the record gives 24.2–59.2 in overall with the TV post fitted. Collection 'Ashlyn' is inferred from the title. The colour is taken from the finish description, as there are no colour options.",
+  "in_scope": true,
+  "name": "Ashlyn 3-in 1 TV Console",
+  "brand": "Whalen",
+  "collection": "Ashlyn",
+  "furniture_type": "tv-stand",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 649.99,
+  "original_price": null,
+  "width_in": 72.0,
+  "depth_in": 21.0,
+  "height_in": 24.2,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Gray and White Two-Tone",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Ashlyn 3-in 1 TV Console"
+   },
+   {
+    "field": "brand",
+    "quote": "Whalen"
+   },
+   {
+    "field": "collection",
+    "quote": "Ashlyn 3-in 1 TV Console"
+   },
+   {
+    "field": "price",
+    "quote": "649.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "72 in x 21 in x 24.2"
+   },
+   {
+    "field": "depth_in",
+    "quote": "72 in x 21 in x 24.2"
+   },
+   {
+    "field": "height_in",
+    "quote": "21 in. x 72 in. x 24.2 in."
+   }
+  ]
+ }
+}

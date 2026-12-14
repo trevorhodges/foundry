@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2312,
+  "output_tokens": 249
+ },
+ "answer": {
+  "notes": "Dimensions and weight are for the California King bed. The stated bed length is used as depth.",
+  "in_scope": true,
+  "name": "Camden 5-Piece Cal King Bedroom Set",
+  "brand": "Domus Vita Design",
+  "collection": "Camden",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 2199.99,
+  "original_price": null,
+  "width_in": 74.61,
+  "depth_in": 91.54,
+  "height_in": 52.6,
+  "measured_piece": "bed",
+  "weight_lb": 152.12,
+  "colour_variants": [
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Camden 5-Piece Cal King Bedroom Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Domus Vita Design"
+   },
+   {
+    "field": "collection",
+    "quote": "the Camden collection"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 2199.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "74.61\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "91.54\" L"
+   },
+   {
+    "field": "height_in",
+    "quote": "52.60\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 152.12 lbs"
+   }
+  ]
+ }
+}

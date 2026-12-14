@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 663,
+  "output_tokens": 200,
+  "cache_read_input_tokens": 3328
+ },
+ "answer": {
+  "notes": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope.",
+  "in_scope": false,
+  "name": "Picnic Table Centerpiece",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": null,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Picnic Table Centerpiece"
+   }
+  ]
+ }
+}

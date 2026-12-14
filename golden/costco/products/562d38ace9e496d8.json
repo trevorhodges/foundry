@@ -1,0 +1,278 @@
+{
+ "vendor": "costco",
+ "url_key": "562d38ace9e496d8",
+ "content_sha256": "eeec59f73d067346af13e30e6b97e97c1a412849a269b80e88f7bb572c7c4cfe",
+ "url": "https://www.costco.com/p/-/jordenne-4-piece-king-bedroom-set/100350425",
+ "title": "Jordenne 4-piece King Bedroom Set",
+ "group": "edge",
+ "reason": "description hidden in a comment",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "name": {
+   "value": "Jordenne 4-piece King Bedroom Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Jordenne 4-piece King Bedroom Set",
+     "evidence": "Jordenne 4-piece King Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Jordenne 4-piece King Bedroom Set",
+     "evidence": "Jordenne 4-piece King Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Jordenne",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Jordenne",
+     "evidence": "Jordenne Bedroom Collection",
+     "evidence_found": true,
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Jordenne",
+     "evidence": "Jordenne Bedroom Collection",
+     "evidence_found": true,
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "price": {
+   "value": 1999.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1999.99,
+     "evidence": "1999.99 USD",
+     "evidence_found": true,
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1999.99,
+     "evidence": "1999.99 USD",
+     "evidence_found": true,
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 100.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 100.0,
+     "evidence": "82.3 in x 100 in x 57.8 in",
+     "evidence_found": true,
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 100.0,
+     "evidence": "82.3 in x 100 in x 57.8 in",
+     "evidence_found": true,
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 82.3,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 82.3,
+     "evidence": "82.3 in x 100 in x 57.8 in",
+     "evidence_found": true,
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 82.3,
+     "evidence": "82.3 in x 100 in x 57.8 in",
+     "evidence_found": true,
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 57.8,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 57.8,
+     "evidence": "82.3 in x 100 in x 57.8 in",
+     "evidence_found": true,
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 57.8,
+     "evidence": "82.3 in x 100 in x 57.8 in",
+     "evidence_found": true,
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 414.4,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 414.4,
+     "evidence": "Weight: 414.4 lbs",
+     "evidence_found": true,
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 414.4,
+     "evidence": "Weight: 414.4 lbs",
+     "evidence_found": true,
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Rich Cherry",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Rich Cherry",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Bed dimensions are given unlabelled as 82.3 x 100 x 57.8 in. Following the rule for unlabelled horizontal measurements, the longer one (100) is width and the shorter (82.3) is depth, although the page's own W x D x H pattern would suggest the reverse. Brand is blank; Bayside appears only in the text."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Rich Cherry",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "The bed’s horizontal dimensions are unlabeled, so the longer measurement is assigned to width. The brand field is blank."
+    }
+   ]
+  }
+ }
+}

@@ -198,7 +198,14 @@ def _golden_status(folder) -> int:
     for p in products:
         for field, a in p.answers.items():
             by_field.setdefault(field, Counter())[a.status] += 1
+    flagged = sum(
+        1
+        for p in products
+        for a in p.answers.values()
+        if a.status == "agreed" and any(x.evidence_found is False for x in a.proposals)
+    )
     print(f"{len(products)} products; answers: {dict(by_status)}")
+    print(f"agreed answers with a quote not found in the page: {flagged}")
     for field, counts in by_field.items():
         line = "  ".join(f"{k} {v}" for k, v in sorted(counts.items()))
         print(f"  {field:16} {line}")

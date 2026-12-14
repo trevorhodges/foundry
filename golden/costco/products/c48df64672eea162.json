@@ -1,0 +1,190 @@
+{
+ "vendor": "costco",
+ "url_key": "c48df64672eea162",
+ "content_sha256": "98d5e310398f3ac2df721343b34c24062da5a2fb6ae785597f6933fe4a9a5ab1",
+ "url": "https://www.costco.com/p/-/cosco-3-wide-step-folding-step-stool/100573504",
+ "title": "COSCO 3 Wide Step Folding Step Stool",
+ "group": "reject",
+ "reason": "step stool",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "COSCO 3 Wide Step Folding Step Stool",
+     "evidence_found": true,
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Step stools and ladders are explicitly out of scope, so every other field is left null or empty."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  }
+ }
+}

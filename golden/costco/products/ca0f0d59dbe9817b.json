@@ -1,0 +1,272 @@
+{
+ "vendor": "costco",
+ "url_key": "ca0f0d59dbe9817b",
+ "content_sha256": "171c130a9e6b3809edddd63df838b9e5e46a53fdd718548189c5148587602def",
+ "url": "https://www.costco.com/p/-/tresanti-alexandra-vanity-table-with-led-lighted-mirror/100943181",
+ "title": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
+ "group": "common",
+ "reason": "Bedroom Furniture > Makeup Vanities & Tables",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "name": {
+   "value": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
+     "evidence": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
+     "evidence_found": true,
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
+     "evidence": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Alexandra",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Alexandra",
+     "evidence": "Tresanti Alexandra Vanity Table",
+     "evidence_found": true,
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Alexandra",
+     "evidence": "Alexandra",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "price": {
+   "value": 749.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 749.99,
+     "evidence": "749.99 USD",
+     "evidence_found": true,
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 749.99,
+     "evidence": "749.99 USD",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 51.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 51.0,
+     "evidence": "51\" W",
+     "evidence_found": true,
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 51.0,
+     "evidence": "51\" W",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 21.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 21.5,
+     "evidence": "21.5\" L",
+     "evidence_found": true,
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 21.5,
+     "evidence": "21.5\" L",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 63.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 63.5,
+     "evidence": "63.5\" H",
+     "evidence_found": true,
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 63.5,
+     "evidence": "63.5\" H",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 200.6,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 200.6,
+     "evidence": "Weight: 200.6 lbs",
+     "evidence_found": true,
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 200.6,
+     "evidence": "200.6 lbs",
+     "evidence_found": true,
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Bright White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Bright White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Makeup vanity table with no exact vocabulary type (not a bathroom vanity), so furniture_type is left null. Collection 'Alexandra' is inferred from the title; Tresanti appears only in the name and the Brand field is blank, so brand is null. Depth is taken from the stated 21.5\" L."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Bright White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "The brand field is blank. This is a bedroom makeup vanity, for which the furniture type vocabulary has no matching type."
+    }
+   ]
+  }
+ }
+}

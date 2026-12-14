@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "f13d7637c3c2863a",
+ "content_sha256": "c88f5c9bfc7d2b2212a2ea24140973687c67af18a06fe57252dccff56ea9a50a",
+ "url": "https://www.costco.com/p/-/huntlee-5-piece-cal-king-bedroom-set/100714783",
+ "title": "Huntlee 5-piece Cal-King Bedroom Set",
+ "group": "random",
+ "reason": "blind draw from every page",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "name": {
+   "value": "Huntlee 5-piece Cal-King Bedroom Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Huntlee 5-piece Cal-King Bedroom Set",
+     "evidence": "Huntlee 5-piece Cal-King Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Huntlee 5-piece Cal-King Bedroom Set",
+     "evidence": "Huntlee 5-piece Cal-King Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Northridge Home",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Northridge Home",
+     "evidence": "Northridge Home",
+     "evidence_found": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Northridge Home",
+     "evidence": "Brand field: Northridge Home",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Huntlee",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Huntlee",
+     "evidence": "The Huntlee Bedroom Collection",
+     "evidence_found": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Huntlee",
+     "evidence": "The Huntlee Bedroom Collection",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "price": {
+   "value": 3399.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 3399.99,
+     "evidence": "3399.99 USD",
+     "evidence_found": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 3399.99,
+     "evidence": "Price: 3399.99 USD",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 75.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 75.5,
+     "evidence": "Overall: 75.5\"W",
+     "evidence_found": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 75.5,
+     "evidence": "75.5\"W",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 89.6,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 89.6,
+     "evidence": "89.6\"D",
+     "evidence_found": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 89.6,
+     "evidence": "89.6\"D",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 60.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 60.0,
+     "evidence": "60.0\"H",
+     "evidence_found": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 60.0,
+     "evidence": "60.0\"H",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 233.9,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 233.9,
+     "evidence": "Weight: 233.9lbs.",
+     "evidence_found": true,
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 233.9,
+     "evidence": "Weight: 233.9lbs./ 106.3kg.",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Bedroom set; dimensions and weight are for the Cal-King bed. The record labels them W and D explicitly, so they are kept as stated (width 75.5, depth 89.6)."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "The dimensions and weight are for the California King bed, the primary piece of the five-piece set."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "vendor": "costco",
+ "url_key": "063bfa0789ac3b64",
+ "content_sha256": "c6007e71b4e3f15fa19f730ecc55ced179b3d179923ce7082e55337fa4f4450d",
+ "url": "https://www.costco.com/p/-/polywood-portside-3-piece-outdoor-patio-shellback-adirondack-set/100381923",
+ "title": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
+ "group": "edge",
+ "reason": "gallery repeats a file name",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "name": {
+   "value": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
+     "evidence": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
+     "evidence_found": true,
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
+     "evidence": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
+     "evidence_found": true,
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Polywood",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Polywood",
+     "evidence": "Brand field: Polywood",
+     "evidence_found": true,
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Polywood",
+     "evidence": "Brand field: Polywood",
+     "evidence_found": true,
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Portside",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Portside",
+     "evidence": "POLYWOOD Portside 3-piece",
+     "evidence_found": true,
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Portside",
+     "evidence": "Portside",
+     "evidence_found": true,
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "patio-seating-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "patio-seating-set",
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "patio-seating-set",
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "outdoor"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "price": {
+   "value": 629.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 629.99,
+     "evidence": "629.99 USD",
+     "evidence_found": true,
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 629.99,
+     "evidence": "629.99 USD",
+     "evidence_found": true,
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Gray",
+     "family": "gray"
+    },
+    {
+     "name": "Brown",
+     "family": "brown"
+    },
+    {
+     "name": "White",
+     "family": "white"
+    },
+    {
+     "name": "Black",
+     "family": "black"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      },
+      {
+       "name": "Brown",
+       "family": "brown"
+      },
+      {
+       "name": "White",
+       "family": "white"
+      },
+      {
+       "name": "Black",
+       "family": "black"
+      }
+     ],
+     "reasoning": "Set of two Adirondack chairs and a side table, typed patio-seating-set. The record gives no dimensions or weight, so those fields and measured_piece are null."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      },
+      {
+       "name": "Brown",
+       "family": "brown"
+      },
+      {
+       "name": "White",
+       "family": "white"
+      },
+      {
+       "name": "Black",
+       "family": "black"
+      }
+     ],
+     "reasoning": "The set includes two Adirondack chairs and a side table. No dimensions or weights are stated."
+    }
+   ]
+  }
+ }
+}

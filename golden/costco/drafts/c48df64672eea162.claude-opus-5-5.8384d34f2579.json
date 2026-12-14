@@ -1,0 +1,53 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 652,
+  "output_tokens": 589,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "Step stool, which is explicitly out of scope. Depth is only given folded (3.5\"), so it is left null. No colour is stated.",
+  "in_scope": false,
+  "name": "COSCO 3 Wide Step Folding Step Stool",
+  "brand": "COSCO",
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": 49.99,
+  "original_price": null,
+  "width_in": 19.5,
+  "depth_in": null,
+  "height_in": 50.98,
+  "measured_piece": null,
+  "weight_lb": 11.5,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "COSCO 3 Wide Step Folding Step Stool"
+   },
+   {
+    "field": "brand",
+    "quote": "COSCO"
+   },
+   {
+    "field": "price",
+    "quote": "49.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Width: 19.5\""
+   },
+   {
+    "field": "height_in",
+    "quote": "Height: 50.98\""
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 11.5 lb"
+   }
+  ]
+ }
+}

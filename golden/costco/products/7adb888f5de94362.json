@@ -1,0 +1,266 @@
+{
+ "vendor": "costco",
+ "url_key": "7adb888f5de94362",
+ "content_sha256": "3efbf187d97ce1e6dfd346fcb182f0e5442c64552b8051e08e56a7d91aaf1120",
+ "url": "https://www.costco.com/p/-/sirio-aberdeen-5-piece-modular-outdoor-patio-seating-set/100651954",
+ "title": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
+ "group": "common",
+ "reason": "Patio & Outdoor Furniture > Outdoor Patio Conversation Sets",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "name": {
+   "value": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
+     "evidence": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
+     "evidence": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
+     "evidence_found": true,
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Sirio",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Sirio",
+     "evidence": "Brand field: Sirio",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Sirio",
+     "evidence": "Brand field: Sirio",
+     "evidence_found": true,
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Aberdeen",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Aberdeen",
+     "evidence": "Sirio Aberdeen 5-piece",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Aberdeen",
+     "evidence": "Aberdeen",
+     "evidence_found": true,
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "patio-seating-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "patio-seating-set",
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "patio-seating-set",
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "outdoor"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "price": {
+   "value": 3499.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 3499.99,
+     "evidence": "3499.99 USD",
+     "evidence_found": true,
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 3499.99,
+     "evidence": "3499.99 USD",
+     "evidence_found": true,
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Gray",
+     "family": "gray"
+    },
+    {
+     "name": "Beige",
+     "family": "beige"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      },
+      {
+       "name": "Beige",
+       "family": "beige"
+      }
+     ],
+     "reasoning": "No dimensions or weight are stated, so those fields are null. Aberdeen is taken as the collection name from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Gray",
+       "family": "gray"
+      },
+      {
+       "name": "Beige",
+       "family": "beige"
+      }
+     ],
+     "reasoning": "The set includes three loveseats and two ottomans. No dimensions or weights are stated."
+    }
+   ]
+  }
+ }
+}

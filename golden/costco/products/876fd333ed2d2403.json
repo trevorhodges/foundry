@@ -1,0 +1,281 @@
+{
+ "vendor": "costco",
+ "url_key": "876fd333ed2d2403",
+ "content_sha256": "0a036dd0ae1f5b677a6b7cc1f2139b83e086ed2b20fe737504ccea00f781a499",
+ "url": "https://www.costco.com/p/-/home-wine-bar-cabinet-5-piece-set-with-display-shelf-by-newage-products/100503018",
+ "title": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
+ "group": "edge",
+ "reason": "description shows no text",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "name": {
+   "value": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
+     "evidence": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
+     "evidence_found": true,
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
+     "evidence": "Home Wine Bar Cabinet 5-piece Set with Display Shelf by NewAge Products",
+     "evidence_found": true,
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "brand": {
+   "value": "NewAge",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "NewAge",
+     "evidence": "Brand field: NewAge",
+     "evidence_found": true,
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "NewAge",
+     "evidence": "Brand field: NewAge",
+     "evidence_found": true,
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "cabinet",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "cabinet",
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "cabinet",
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "dining"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "dining"
+     ],
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "dining"
+     ],
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "price": {
+   "value": 1149.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1149.99,
+     "evidence": "1149.99 USD",
+     "evidence_found": true,
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1149.99,
+     "evidence": "1149.99 USD",
+     "evidence_found": true,
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 63.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 63.0,
+     "evidence": "W x D x H: 63 in. x 22 in. x 58 in.",
+     "evidence_found": true,
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 63.0,
+     "evidence": "Assembled Dimensions: W x D x H: 63 in. x 22 in. x 58 in.",
+     "evidence_found": true,
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 22.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 22.0,
+     "evidence": "W x D x H: 63 in. x 22 in. x 58 in.",
+     "evidence_found": true,
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 22.0,
+     "evidence": "Assembled Dimensions: W x D x H: 63 in. x 22 in. x 58 in.",
+     "evidence_found": true,
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 58.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 58.0,
+     "evidence": "W x D x H: 63 in. x 22 in. x 58 in.",
+     "evidence_found": true,
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 58.0,
+     "evidence": "Assembled Dimensions: W x D x H: 63 in. x 22 in. x 58 in.",
+     "evidence_found": true,
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "disputed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "assembled wine bar cabinet set",
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    },
+    {
+     "name": "White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      },
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Modular 5-piece wine bar cabinet set; typed as cabinet. The dimensions are the assembled overall size of the whole set rather than one piece, so measured_piece is null. No original price or weight is shown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      },
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "The dimensions describe the complete assembled cabinet set, not the countertop alone."
+    }
+   ]
+  }
+ }
+}

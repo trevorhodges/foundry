@@ -1,0 +1,56 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 726,
+  "output_tokens": 386,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "5-piece deep seating set (sofa, two chairs, side table, coffee table); no dimensions or weight stated for any piece. The colour names Black and Brown likely refer to the frame.",
+  "in_scope": true,
+  "name": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
+  "brand": "Polywood",
+  "collection": "Chesapeake",
+  "furniture_type": "patio-seating-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 2349.99,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Black",
+    "family": "black"
+   },
+   {
+    "name": "Brown",
+    "family": "brown"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Polywood"
+   },
+   {
+    "field": "collection",
+    "quote": "POLYWOOD Chesapeake 5-piece"
+   },
+   {
+    "field": "price",
+    "quote": "2349.99 USD"
+   }
+  ]
+ }
+}

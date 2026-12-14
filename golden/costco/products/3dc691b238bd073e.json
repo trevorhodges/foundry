@@ -1,0 +1,190 @@
+{
+ "vendor": "costco",
+ "url_key": "3dc691b238bd073e",
+ "content_sha256": "6a074e1889414539c82b79fc845224e715fe490ada4fd070f83b3cd56474996d",
+ "url": "https://www.costco.com/p/-/licensed-5-piece-twin-bed-set-minnie-mouse/100714684",
+ "title": "Licensed 5-piece Twin Bed Set, Minnie Mouse",
+ "group": "reject",
+ "reason": "bedding 'bed set'",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "Licensed 5-piece Twin Bed Set, Minnie Mouse",
+     "evidence_found": true,
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Bedding set (comforter, sham, sheets, pillowcase) despite 'Bed Set' title; bedding is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": []
+    }
+   ]
+  }
+ }
+}

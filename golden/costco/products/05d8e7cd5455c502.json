@@ -1,0 +1,275 @@
+{
+ "vendor": "costco",
+ "url_key": "05d8e7cd5455c502",
+ "content_sha256": "acaad5ef6d42bc2e71ac0de557317a50a60ab1801a546f0b48260b324f61a05a",
+ "url": "https://www.costco.com/p/-/ashlyn-3-in-1-tv-console/100847881",
+ "title": "Ashlyn 3-in 1 TV Console",
+ "group": "common",
+ "reason": "Living Room Furniture > TV Stands & Entertainment Centers",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "name": {
+   "value": "Ashlyn 3-in 1 TV Console",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Ashlyn 3-in 1 TV Console",
+     "evidence": "Ashlyn 3-in 1 TV Console",
+     "evidence_found": true,
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Ashlyn 3-in 1 TV Console",
+     "evidence": "Ashlyn 3-in 1 TV Console",
+     "evidence_found": true,
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Whalen",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Whalen",
+     "evidence": "Whalen",
+     "evidence_found": true,
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Whalen",
+     "evidence": "Brand field: Whalen",
+     "evidence_found": true,
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Ashlyn",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Ashlyn",
+     "evidence": "Ashlyn 3-in 1 TV Console",
+     "evidence_found": true,
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Ashlyn",
+     "evidence": "Ashlyn",
+     "evidence_found": true,
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "tv-stand",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "tv-stand",
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "tv-stand",
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "price": {
+   "value": 649.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 649.99,
+     "evidence": "649.99 USD",
+     "evidence_found": true,
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 649.99,
+     "evidence": "649.99 USD",
+     "evidence_found": true,
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 72.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 72.0,
+     "evidence": "21 in. x 72 in. x 24.2 in.",
+     "evidence_found": true,
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 72.0,
+     "evidence": "21 in. x 72 in. x 24.2 in.",
+     "evidence_found": true,
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 21.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 21.0,
+     "evidence": "21 in. x 72 in. x 24.2 in.",
+     "evidence_found": true,
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 21.0,
+     "evidence": "21 in. x 72 in. x 24.2 in.",
+     "evidence_found": true,
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 24.2,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 24.2,
+     "evidence": "21 in. x 72 in. x 24.2 in.",
+     "evidence_found": true,
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 24.2,
+     "evidence": "21 in. x 72 in. x 24.2 in.",
+     "evidence_found": true,
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Gray and White Two-Tone",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Gray and White Two-Tone",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "Height uses the console body (24.2 in); the record's 59.2 in upper figure includes the TV post. 134.9 lb is the TV weight capacity, not the product weight. The collection 'Ashlyn' is read from the title."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Gray and White Two-Tone",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The console itself is 24.2 inches high; the description lists a maximum height of 59.2 inches with the TV mounting post. The 134.9 lb figure is the TV weight limit, not the console's weight."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1787,
+  "output_tokens": 223
+ },
+ "answer": {
+  "notes": "This portable chair is categorized as a beach and camping chair and is therefore out of scope. The manufacturer is listed, but the brand field is blank.",
+  "in_scope": false,
+  "name": "Tall Swivel Outdoor Chair",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 59.99,
+  "original_price": null,
+  "width_in": 25.57,
+  "depth_in": 25.18,
+  "height_in": 36.0,
+  "measured_piece": null,
+  "weight_lb": 10.12,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Tall Swivel Outdoor Chair"
+   },
+   {
+    "field": "price",
+    "quote": "59.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "25.57” W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "25.18” L"
+   },
+   {
+    "field": "height_in",
+    "quote": "36” H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "10.12 lbs"
+   }
+  ]
+ }
+}

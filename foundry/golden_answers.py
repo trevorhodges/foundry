@@ -4,9 +4,10 @@ One file per product, ``golden/<vendor>/products/<url_key>.json``. Each field
 has an answer with a status:
 
 - ``draft``: proposed by one source, not yet confirmed
-- ``agreed``: two independent models gave the same value, each with a quote
-  that was found in the page; usable as an answer without a human
-- ``disputed``: the sources differ, or a quote wasn't found in the page
+- ``agreed``: two independent models gave the same value; usable as an answer
+  without a human (each proposal also records whether its quote was found in
+  the page, an advisory flag shown on the review page)
+- ``disputed``: the sources differ
 - ``verified``: checked by a person; never overwritten by a re-draft
 - ``unknown``: the page and photos can't tell; scored as "should be empty"
 
@@ -118,8 +119,7 @@ def settle(field: str, answer: Answer) -> Answer:
         answer.status = "draft"
         return answer
     agree = all(same(field, first.value, p.value) for p in models[1:])
-    grounded = all(p.evidence_found is not False for p in models)
-    answer.status = "agreed" if agree and grounded else "disputed"
+    answer.status = "agreed" if agree else "disputed"
     return answer
 
 

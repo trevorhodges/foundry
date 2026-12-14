@@ -1,0 +1,64 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2706,
+  "output_tokens": 293
+ },
+ "answer": {
+  "notes": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest.",
+  "in_scope": true,
+  "name": "Caramia Kids Emily Staircase Bunk Bed and Chest",
+  "brand": null,
+  "collection": "Emily",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "kids-room",
+   "bedroom"
+  ],
+  "price": 1699.99,
+  "original_price": null,
+  "width_in": 94.44,
+  "depth_in": 56.4,
+  "height_in": 66.53,
+  "measured_piece": "bunk bed",
+  "weight_lb": 338.0,
+  "colour_variants": [
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Caramia Kids Emily Staircase Bunk Bed and Chest"
+   },
+   {
+    "field": "collection",
+    "quote": "The Emily Bunk Beds with Stairs"
+   },
+   {
+    "field": "price",
+    "quote": "1699.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "L 94.44”"
+   },
+   {
+    "field": "depth_in",
+    "quote": "W 56.4”"
+   },
+   {
+    "field": "height_in",
+    "quote": "H 66.53”"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 338 lbs"
+   }
+  ]
+ }
+}

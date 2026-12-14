@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "8d6fb9fa132fbc1a",
+ "content_sha256": "7f2c4b68749ef3ee2abf11a4fcf4b8e447d7a28bbf1a0e7fb02322535bae25a7",
+ "url": "https://www.costco.com/p/-/simmons-kids-ariel-7-piece-nursery-furniture-set-with-glider-chair/100537429",
+ "title": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair",
+ "group": "include",
+ "reason": "nursery furniture (Baby)",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "name": {
+   "value": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair",
+     "evidence": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair",
+     "evidence_found": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair",
+     "evidence": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair",
+     "evidence_found": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Simmons Kids",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Simmons Kids",
+     "evidence": "Simmons Kids",
+     "evidence_found": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Simmons Kids",
+     "evidence": "Brand field: Simmons Kids",
+     "evidence_found": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Ariel",
+   "status": "disputed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Ariel",
+     "evidence": "Ariel Princess Collection",
+     "evidence_found": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Ariel Princess",
+     "evidence": "The Ariel Princess Collection by Simmons Kids",
+     "evidence_found": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "kids-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "kids-room"
+     ],
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "kids-room"
+     ],
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "price": {
+   "value": 1599.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1599.99,
+     "evidence": "1599.99 USD",
+     "evidence_found": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1599.99,
+     "evidence": "Price: 1599.99 USD",
+     "evidence_found": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 55.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 55.0,
+     "evidence": "Crib - 55”W",
+     "evidence_found": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 55.0,
+     "evidence": "Crib - 55”W",
+     "evidence_found": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 31.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 31.5,
+     "evidence": "31.5”D",
+     "evidence_found": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 31.5,
+     "evidence": "31.5”D",
+     "evidence_found": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 54.25,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 54.25,
+     "evidence": "54.25”H",
+     "evidence_found": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 54.25,
+     "evidence": "54.25”H",
+     "evidence_found": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "crib",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "crib",
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "crib",
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 150.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 150.0,
+     "evidence": "54.25”H – 150 lbs",
+     "evidence_found": true,
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 150.0,
+     "evidence": "150 lbs",
+     "evidence_found": true,
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "Nursery set of a convertible crib, a 7-drawer dresser and a glider, so it is typed as a bedroom-set and measured by the crib (the bed piece). The collection is taken as 'Ariel' from the title and from 'Ariel Princess Collection' in the description."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "The description names the line the Ariel Princess Collection, while the title shortens it to Ariel. Dimensions and weight refer to the convertible crib, the primary piece of the nursery set."
+    }
+   ]
+  }
+ }
+}

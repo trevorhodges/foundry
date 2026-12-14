@@ -1,0 +1,204 @@
+{
+ "vendor": "costco",
+ "url_key": "6466fa90909861cd",
+ "content_sha256": "5f53175ae83dba33a40f6383854fca5ac581aa1274225d5dce72ff4fba5b3dee",
+ "url": "https://www.costco.com/p/-/max-and-mia-ladies-lounge-set/100763506",
+ "title": "Max and Mia Ladies' Lounge Set",
+ "group": "reject",
+ "reason": "unrelated department",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false,
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "Max and Mia Ladies' Lounge Set",
+     "evidence_found": true,
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "The product is women's loungewear, not furniture."
+    }
+   ]
+  }
+ }
+}

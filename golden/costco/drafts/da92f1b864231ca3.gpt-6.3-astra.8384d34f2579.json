@@ -1,0 +1,40 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1747,
+  "output_tokens": 200
+ },
+ "answer": {
+  "notes": "This is a grocery product, not furniture. The stated ounces refer to the crackers' net contents, not a furniture piece.",
+  "in_scope": false,
+  "name": "Carr's Table Water Crackers, Variety Pack, 25.5 oz",
+  "brand": "Carr's",
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": 14.99,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Carr's Table Water Crackers, Variety Pack, 25.5 oz"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Carr's"
+   },
+   {
+    "field": "price",
+    "quote": "14.99 USD"
+   }
+  ]
+ }
+}

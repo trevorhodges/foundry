@@ -1,0 +1,292 @@
+{
+ "vendor": "costco",
+ "url_key": "215cf4c4cd6561b8",
+ "content_sha256": "258b39607dab08f403b9c43196854bafe340f92c351e328a738fc84a49b06d10",
+ "url": "https://www.costco.com/p/-/midtown-7-piece-dining-table-set/100689031",
+ "title": "Midtown 7-piece Dining Table Set",
+ "group": "edge",
+ "reason": "sale price",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "name": {
+   "value": "Midtown 7-piece Dining Table Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Midtown 7-piece Dining Table Set",
+     "evidence": "Midtown 7-piece Dining Table Set",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Midtown 7-piece Dining Table Set",
+     "evidence": "Midtown 7-piece Dining Table Set",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Imagio Home",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Imagio Home",
+     "evidence": "Imagio Home",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Imagio Home",
+     "evidence": "Brand: Imagio Home",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Midtown",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Midtown",
+     "evidence": "The Midtown Dining Set",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Midtown",
+     "evidence": "Dining Collections > Midtown",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "dining-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "dining-set",
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "dining-set",
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "dining"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "dining"
+     ],
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "dining"
+     ],
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "price": {
+   "value": 1249.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1249.99,
+     "evidence": "1249.99 USD",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1249.99,
+     "evidence": "1249.99 USD",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "original_price": {
+   "value": 1599.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1599.99,
+     "evidence": "was 1599.99",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1599.99,
+     "evidence": "was 1599.99",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 60.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 60.0,
+     "evidence": "42 in. x 60 in. x 30 in.",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 60.0,
+     "evidence": "Table Dimensions: W x L x H: 42 in. x 60 in. x 30 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 42.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 42.0,
+     "evidence": "42 in. x 60 in. x 30 in.",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 42.0,
+     "evidence": "Table Dimensions: W x L x H: 42 in. x 60 in. x 30 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 30.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 30.0,
+     "evidence": "42 in. x 60 in. x 30 in.",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 30.0,
+     "evidence": "Table Dimensions: W x L x H: 42 in. x 60 in. x 30 in.",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "dining table",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "dining table",
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "dining table",
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 137.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 137.0,
+     "evidence": "137 lbs.",
+     "evidence_found": true,
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 137.0,
+     "evidence": "137 lbs.",
+     "evidence_found": true,
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Dimensions are for the dining table, with width = 60 in (closed length, longer side) and depth = 42 in. Table height conflicts: the spec row says 30 in, the description says 36 in; I used the spec row's 30. The colour spec row says Brown, though the description calls the finish two-tone Black and Brown."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "The specifications give a table height of 30 inches, while the description gives 36 inches; the specification value is used. The table is 60 inches long unextended and 78 inches with the leaf."
+    }
+   ]
+  }
+ }
+}

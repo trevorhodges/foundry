@@ -1,0 +1,275 @@
+{
+ "vendor": "costco",
+ "url_key": "2e8dc4607db877fa",
+ "content_sha256": "0303a307761655c132a231d0a811890dcecf2da6a35228ecf1bf2ede004caa89",
+ "url": "https://www.costco.com/p/-/timmons-leather-power-reclining-loveseat-with-power-headrest/100514228",
+ "title": "Timmons Leather Power Reclining Loveseat with Power Headrest",
+ "group": "common",
+ "reason": "Living Room Furniture > Loveseats",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "name": {
+   "value": "Timmons Leather Power Reclining Loveseat with Power Headrest",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Timmons Leather Power Reclining Loveseat with Power Headrest",
+     "evidence": "Timmons Leather Power Reclining Loveseat with Power Headrest",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Timmons Leather Power Reclining Loveseat with Power Headrest",
+     "evidence": "Timmons Leather Power Reclining Loveseat with Power Headrest",
+     "evidence_found": true,
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Timmons",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Timmons",
+     "evidence": "Timmons Leather Power Reclining Loveseat",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Timmons",
+     "evidence": "Timmons",
+     "evidence_found": true,
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "loveseat",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "loveseat",
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "loveseat",
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "price": {
+   "value": 899.97,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 899.97,
+     "evidence": "899.97 USD",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 899.97,
+     "evidence": "899.97 USD",
+     "evidence_found": true,
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 57.09,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 57.09,
+     "evidence": "57.09” L",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 57.09,
+     "evidence": "57.09” L",
+     "evidence_found": true,
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 40.16,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 40.16,
+     "evidence": "40.16” W",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 40.16,
+     "evidence": "D 40.16” W",
+     "evidence_found": true,
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 41.34,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 41.34,
+     "evidence": "41.34” H",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 41.34,
+     "evidence": "H 41.34” H",
+     "evidence_found": true,
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 205.69,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 205.69,
+     "evidence": "Weight: 205.69 lbs.",
+     "evidence_found": true,
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 205.69,
+     "evidence": "Weight: 205.69 lbs.",
+     "evidence_found": true,
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Argento leather",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Argento leather",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "Brand field is blank, so brand is null; the manufacturer is not used. 'Timmons' is taken as the collection/model name from the title. The dimensions read '57.09” L x D 40.16” W x H 41.34” H', so the longer measurement (57.09) is the width and 40.16 is the depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Argento leather",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The overall dimensions use mixed labels; 57.09 inches is the side-to-side width and 40.16 inches is the depth. The description identifies Argento leather as light grey."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "vendor": "costco",
+ "url_key": "c82dd751eb6b6b09",
+ "content_sha256": "763c62f3e651700d95d0ecd94a0ca31371654c7758f77c5dd9752e60dc269683",
+ "url": "https://www.costco.com/p/-/jordie-leather-pedestal-recliner/100806491",
+ "title": "Jordie Leather Pedestal Recliner",
+ "group": "edge",
+ "reason": "variants named only in titles",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "name": {
+   "value": "Jordie Leather Pedestal Recliner",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Jordie Leather Pedestal Recliner",
+     "evidence": "Jordie Leather Pedestal Recliner",
+     "evidence_found": true,
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Jordie Leather Pedestal Recliner",
+     "evidence": "Jordie Leather Pedestal Recliner",
+     "evidence_found": true,
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Jordie",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Jordie",
+     "evidence": "Jordie Pushback Recliner",
+     "evidence_found": true,
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Jordie",
+     "evidence": "Jordie",
+     "evidence_found": true,
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "recliner",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "recliner",
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "recliner",
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "price": {
+   "value": 299.97,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 299.97,
+     "evidence": "299.97 USD",
+     "evidence_found": true,
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 299.97,
+     "evidence": "299.97 USD",
+     "evidence_found": true,
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 36.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 36.0,
+     "evidence": "36” L",
+     "evidence_found": true,
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 36.0,
+     "evidence": "36” L",
+     "evidence_found": true,
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 29.5,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 29.5,
+     "evidence": "29.5” W",
+     "evidence_found": true,
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 29.5,
+     "evidence": "29.5” W",
+     "evidence_found": true,
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 41.1,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 41.1,
+     "evidence": "41.1” H",
+     "evidence_found": true,
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 41.1,
+     "evidence": "41.1” H",
+     "evidence_found": true,
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 87.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 87.0,
+     "evidence": "Weight: 87 lbs.",
+     "evidence_found": true,
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 87.0,
+     "evidence": "Weight: 87 lbs.",
+     "evidence_found": true,
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    },
+    {
+     "name": "Black",
+     "family": "black"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      },
+      {
+       "name": "Black",
+       "family": "black"
+      }
+     ],
+     "reasoning": "Dimensions are given as L × W, so the longer 36 in is width and 29.5 in is depth. 'Jordie' is treated as the collection name from the title, though it may simply be the model name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      },
+      {
+       "name": "Black",
+       "family": "black"
+      }
+     ],
+     "reasoning": "The record gives dimensions as L × W × H, so the longer horizontal measurement is assigned to width and the shorter to depth. The brand field is blank."
+    }
+   ]
+  }
+ }
+}

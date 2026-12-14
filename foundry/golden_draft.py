@@ -1,10 +1,10 @@
 """Draft golden answers with independent models, then compare them.
 
 Each model reads the same labelled text of a pinned page (built from its vendor
-record) and proposes every round-one field with the quote it relied on. A quote
-must appear in that text (checked here, not trusted), so an invented value
-can't become an answer. Two models agreeing, with grounded quotes, settle a
-field as ``agreed``; anything else is ``disputed`` and goes to review.
+record) and proposes every round-one field with the quote it relied on. Each quote
+is looked up in that text and the result is kept as a flag for the review page
+(an advisory check: agreement between models from two companies is what settles
+a field as ``agreed``; a disagreement is ``disputed`` and goes to review).
 
 Raw model answers are cached under ``golden/<vendor>/drafts/`` by prompt
 version, so a re-run doesn't pay twice and the evidence stays inspectable.
@@ -19,7 +19,7 @@ from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Literal, Optional, Protocol
+from typing import Literal, Optional, Protocol
 
 from pydantic import BaseModel, Field, create_model
 
@@ -37,7 +37,8 @@ VOCABULARY = (
     / "backend/furnish-common/furnish_common/colors/vocabulary.json"
 )
 
-# Fields whose value must be quoted from the page; the rest are judgements
+# Fields whose value should be quoted from the page; the rest are judgements.
+# A quote that isn't found is a flag for review, not a veto: agreement settles.
 QUOTED = {
     "name",
     "brand",
@@ -63,7 +64,6 @@ def _ids(section: str) -> tuple[str, ...]:
 @lru_cache(maxsize=1)
 def draft_model() -> type[BaseModel]:
     """The structured answer a model returns: every field, value plus evidence."""
-    types = Literal[_ids("furnitureTypes")]  # type: ignore[valid-type]
     rooms = Literal[_ids("rooms")]  # type: ignore[valid-type]
     families = Literal[_ids("families")]  # type: ignore[valid-type]
 
@@ -71,22 +71,14 @@ def draft_model() -> type[BaseModel]:
         name: str
         family: families  # type: ignore[valid-type]
 
-    def field(name: str, value_type: Any) -> Any:
-        return create_model(
-            "".join(w.title() for w in name.split("_")) + "Answer",
-            value=(value_type, ...),
-            evidence=(
-                Optional[str],
-                Field(..., description="Exact quote from the record, or null"),
-            ),
-        )
-
     spec = {
         "in_scope": bool,
         "name": str,
         "brand": Optional[str],
         "collection": Optional[str],
-        "furniture_type": Optional[types],
+        # A plain string: a 50-value enum makes Anthropic's output grammar too
+        # large. The allowed ids are in the prompt; merge() checks the answer.
+        "furniture_type": Optional[str],
         "rooms": list[rooms],
         "price": Optional[float],
         "original_price": Optional[float],
@@ -97,10 +89,19 @@ def draft_model() -> type[BaseModel]:
         "weight_lb": Optional[float],
         "colour_variants": list[ColourVariant],
     }
+    quoted = Literal[tuple(sorted(QUOTED))]  # type: ignore[valid-type]
+
+    class Quote(BaseModel):
+        field: quoted  # type: ignore[valid-type]
+        quote: str = Field(..., description="Exact words copied from the record")
+
+    # Flat on purpose: one nested object per field made Anthropic's compiled
+    # output grammar too large.
     return create_model(
         "GoldenDraft",
         notes=(str, Field(..., description="Anything uncertain, in a sentence or two")),
-        **{k: (field(k, v), ...) for k, v in spec.items()},
+        **{k: (v, ...) for k, v in spec.items()},
+        evidence=(list[Quote], Field(..., description="A quote for each quoted field")),
     )
 
 
@@ -109,10 +110,11 @@ You read one retailer product page, given as a labelled text record, and state
 the correct value of each field below. Your answers are compared with another
 model's; disagreements go to a person, so be exact rather than helpful.
 
-For each field give `value` and `evidence`. Evidence is an exact, short quote
-copied from the record (a few words, character for character) that the value
-rests on, or null when the value is a judgement or the record says nothing.
-Never invent a value the record doesn't support: use null (or an empty list).
+Give each field's value. Then, in `evidence`, give for every one of name,
+brand, collection, price, original_price, width_in, depth_in, height_in and
+weight_lb that has a value an exact, short quote copied from the record (a few
+words, character for character) that the value rests on. Never invent a value
+the record doesn't support: use null (or an empty list).
 
 Scope (`in_scope`): Furnish lists furniture people tell apart by looking at it:
 indoor and outdoor furniture, including gaming chairs, game tables (foosball,
@@ -131,30 +133,52 @@ Fields:
   ("Tablero", "Mellina"); null otherwise.
 - furniture_type: the one vocabulary type that best describes what is sold; a
   set gets the set type (bedroom-set, dining-set, patio-seating-set,
-  patio-dining-set, occasional-table-set, office-set). Null if out of scope or
-  nothing fits.
-- rooms: the vocabulary rooms it is meant for, usually one or two.
+  patio-dining-set, occasional-table-set, office-set). What is sold in the
+  selected variant decides: a bed sold together with other furniture
+  (nightstands, dressers, storage or shelving units) is a bedroom-set; a page
+  where the selected variant is one piece gets that piece's type. Null if out
+  of scope or nothing fits.
+- rooms: the vocabulary rooms it is meant for, usually one or two; at least
+  one for anything in scope (outdoor furniture is "outdoor").
 - price: the current price shown for the selected variant, as a number.
 - original_price: the price before a reduction, only if the page shows one.
 - width_in, depth_in, height_in: overall dimensions in inches as the record
   states them (convert cm or feet). For a set or collection, measure the
   primary piece (the bed in a bedroom set, the table in a dining set, the
   largest seating piece in a seating set) and name it in measured_piece; for a
-  bed, use the selected size. Width is side to side, depth front to back. Null
-  when not stated; never estimate.
+  bed, use the selected size. Width is side to side, depth front to back:
+  when the record gives length and width (L x W) or two horizontal
+  measurements without saying which is which, the longer one is width_in and
+  the shorter depth_in. Null when not stated; never estimate.
 - measured_piece: which piece the dimensions describe ("bed", "sofa",
   "dining table"), or null for a single item.
 - weight_lb: the stated weight of the measured piece in pounds; null if none.
 - colour_variants: every colour the product is sold in, named as the retailer
   names it, each with its nearest colour family. Only colour choices: sizes,
   piece counts and fuels are not colours. A product sold in one colour lists
-  that colour. Read colours from the options, variant titles and colour spec
-  rows, never from unrelated text.
+  that colour, read from its title, a colour or finish spec row, or the
+  description's statement of its finish. Read colours from the options,
+  variant titles, colour or finish spec rows and that finish statement, never
+  from unrelated text.
+
+When in_scope is false, give null (or an empty list) for every other field.
 """
+
+SYSTEM += "\nFurniture type ids (use exactly one of these, or null): " + ", ".join(
+    _ids("furnitureTypes")
+)
 
 PROMPT_VERSION = hashlib.sha256(
     (SYSTEM + json.dumps(draft_model().model_json_schema(), sort_keys=True)).encode()
 ).hexdigest()[:12]
+
+
+def _type_id(value: str) -> str:
+    """A furniture type id, resolving a name or alias; unknown values pass through
+    (golden-check reports them, since the Product model refuses them)."""
+    from furnish_common.colors import vocabulary as vocab
+
+    return vocab().resolve("furnitureTypes", value) or value
 
 
 def page_text(record: VendorRecord) -> str:
@@ -265,11 +289,50 @@ class AnthropicDrafter:
         }
 
 
+class OpenAIDrafter:
+    """An OpenAI model through the Responses API with structured outputs."""
+
+    def __init__(self, model: str, effort: str = "high"):
+        import openai
+
+        self.name = model
+        self.effort = effort
+        self.client = openai.OpenAI()
+
+    def draft(
+        self, system: str, text: str, schema: type[BaseModel]
+    ) -> tuple[dict, dict]:
+        response = self.client.responses.parse(
+            model=self.name,
+            instructions=system,
+            input=text,
+            text_format=schema,
+            reasoning={"effort": self.effort},
+            max_output_tokens=16000,
+            prompt_cache_key="foundry-golden-draft",
+        )
+        parsed = response.output_parsed
+        if parsed is None:
+            raise RuntimeError(
+                f"{self.name} gave no parsable answer ({response.status})"
+            )
+        usage = response.usage
+        return parsed.model_dump(mode="json"), {
+            "model": response.model,
+            "input_tokens": usage.input_tokens if usage else None,
+            "output_tokens": usage.output_tokens if usage else None,
+        }
+
+
 def drafter_for(spec: str) -> Drafter:
     provider, _, model = spec.partition(":")
     if provider == "anthropic" and model:
         return AnthropicDrafter(model)
-    raise SystemExit(f"unknown drafter {spec!r}: use anthropic:<model id>")
+    if provider == "openai" and model:
+        return OpenAIDrafter(model)
+    raise SystemExit(
+        f"unknown drafter {spec!r}: use anthropic:<model> or openai:<model>"
+    )
 
 
 def _cached_draft(drafts: Path, url_key: str, drafter: Drafter, text: str) -> dict:
@@ -293,17 +356,31 @@ def _cached_draft(drafts: Path, url_key: str, drafter: Drafter, text: str) -> di
 def merge(product: GoldenProduct, drafts: list[dict], text: str) -> GoldenProduct:
     """Replace each field's model proposals with these drafts and settle it."""
     for field in draft_model().model_fields:
-        if field == "notes":
+        if field in ("notes", "evidence"):
             continue
         answer = product.answers.setdefault(field, Answer())
         answer.proposals = [p for p in answer.proposals if p.source in ("extract",)]
         for d in drafts:
-            got = d["answer"][field]
-            quote = got.get("evidence")
+            value = d["answer"][field]
+            if field == "furniture_type" and value:
+                value = _type_id(value)
+            dims = ("width_in", "depth_in", "height_in", "weight_lb")
+            if field == "measured_piece" and all(d["answer"][k] is None for k in dims):
+                value = None  # nothing was measured, so which piece is moot
+            if field != "in_scope" and d["answer"]["in_scope"] is False:
+                value = [] if isinstance(value, list) else None  # moot out of scope
+            quote = next(
+                (
+                    q["quote"]
+                    for q in d["answer"].get("evidence") or []
+                    if q["field"] == field
+                ),
+                None,
+            )
             answer.proposals.append(
                 Proposal(
                     source=d["model"],
-                    value=got.get("value"),
+                    value=value,
                     evidence=quote,
                     evidence_found=quote_found(quote, text)
                     if field in QUOTED

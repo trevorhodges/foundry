@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "4e3bf06718410b01",
+ "content_sha256": "114b6fdcf6c5c5a24d87ffe92d1f5baed2a251d2cdc8d656520e47a29604514b",
+ "url": "https://www.costco.com/p/-/camden-5-piece-cal-king-bedroom-set/100310066",
+ "title": "Camden 5-Piece Cal King Bedroom Set",
+ "group": "common",
+ "reason": "Bedroom Furniture > Bedroom Sets",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "name": {
+   "value": "Camden 5-Piece Cal King Bedroom Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Camden 5-Piece Cal King Bedroom Set",
+     "evidence": "Camden 5-Piece Cal King Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Camden 5-Piece Cal King Bedroom Set",
+     "evidence": "Camden 5-Piece Cal King Bedroom Set",
+     "evidence_found": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Domus Vita Design",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Domus Vita Design",
+     "evidence": "Domus Vita Design",
+     "evidence_found": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Domus Vita Design",
+     "evidence": "Domus Vita Design",
+     "evidence_found": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Camden",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Camden",
+     "evidence": "the Camden collection",
+     "evidence_found": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Camden",
+     "evidence": "the Camden collection",
+     "evidence_found": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "price": {
+   "value": 2199.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 2199.99,
+     "evidence": "2199.99 USD",
+     "evidence_found": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 2199.99,
+     "evidence": "2199.99 USD",
+     "evidence_found": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 91.54,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 91.54,
+     "evidence": "91.54\" L",
+     "evidence_found": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 91.54,
+     "evidence": "91.54\" L",
+     "evidence_found": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 74.61,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 74.61,
+     "evidence": "74.61\" W",
+     "evidence_found": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 74.61,
+     "evidence": "74.61\" W",
+     "evidence_found": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 52.6,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 52.6,
+     "evidence": "52.60\" H",
+     "evidence_found": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 52.6,
+     "evidence": "52.60\" H",
+     "evidence_found": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 152.12,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 152.12,
+     "evidence": "Weight: 152.12 lbs",
+     "evidence_found": true,
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 152.12,
+     "evidence": "Weight: 152.12 lbs",
+     "evidence_found": true,
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Bedroom set measured by the Cal King bed. The record gives the bed as L x W, so the longer 91.54\" is width_in and 74.61\" is depth_in. The colour is taken from the Color spec 'Brown'; the description calls the finish tobacco."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "The bed dimensions are listed as L × W, so the longer measurement is recorded as width and the shorter as depth. The specified colour is Brown, with a tobacco finish."
+    }
+   ]
+  }
+ }
+}

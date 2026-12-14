@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2256,
+  "output_tokens": 283
+ },
+ "answer": {
+  "notes": "Weathered Gray is the stated console finish; Antique Black refers only to the hardware.",
+  "in_scope": true,
+  "name": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
+  "brand": "Tresanti",
+  "collection": "Reddington",
+  "furniture_type": "tv-stand",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 849.99,
+  "original_price": null,
+  "width_in": 68.0,
+  "depth_in": 19.0,
+  "height_in": 36.38,
+  "measured_piece": null,
+  "weight_lb": 198.0,
+  "colour_variants": [
+   {
+    "name": "Weathered Gray",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Tresanti"
+   },
+   {
+    "field": "collection",
+    "quote": "Reddington"
+   },
+   {
+    "field": "price",
+    "quote": "849.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "68\"W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "19\"D"
+   },
+   {
+    "field": "height_in",
+    "quote": "36.38\"H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 198 lb"
+   }
+  ]
+ }
+}

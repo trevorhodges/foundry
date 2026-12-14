@@ -1,0 +1,50 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 1696,
+  "output_tokens": 423
+ },
+ "answer": {
+  "notes": "The table dimensions are ambiguously written as “59.8 in. x 36.2 in. Diameter.” The explicitly labelled diameter is used for width and depth; the other measurement is not identified as height.",
+  "in_scope": true,
+  "name": "St. Louis 7-piece Woven Dining Set",
+  "brand": null,
+  "collection": "St. Louis",
+  "furniture_type": "patio-dining-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1199.97,
+  "original_price": null,
+  "width_in": 36.2,
+  "depth_in": 36.2,
+  "height_in": null,
+  "measured_piece": "dining table",
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "St. Louis 7-piece Woven Dining Set"
+   },
+   {
+    "field": "collection",
+    "quote": "St. Louis"
+   },
+   {
+    "field": "price",
+    "quote": "1199.97 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "36.2 in. Diameter"
+   },
+   {
+    "field": "depth_in",
+    "quote": "36.2 in. Diameter"
+   }
+  ]
+ }
+}

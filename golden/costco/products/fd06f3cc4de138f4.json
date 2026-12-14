@@ -1,0 +1,281 @@
+{
+ "vendor": "costco",
+ "url_key": "fd06f3cc4de138f4",
+ "content_sha256": "f00bdb49930a4f6785a356400775e060db8d2c5243df68506b3ea7917e9b9c25",
+ "url": "https://www.costco.com/p/-/caramia-kids-emily-staircase-bunk-bed-and-chest/100392984",
+ "title": "Caramia Kids Emily Staircase Bunk Bed and Chest",
+ "group": "common",
+ "reason": "Kids' & Baby Furniture > Bunk & Loft Beds",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "name": {
+   "value": "Caramia Kids Emily Staircase Bunk Bed and Chest",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Caramia Kids Emily Staircase Bunk Bed and Chest",
+     "evidence": "Caramia Kids Emily Staircase Bunk Bed and Chest",
+     "evidence_found": true,
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Caramia Kids Emily Staircase Bunk Bed and Chest",
+     "evidence": "Caramia Kids Emily Staircase Bunk Bed and Chest",
+     "evidence_found": true,
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Emily",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Emily",
+     "evidence": "The Emily Bunk Beds with Stairs",
+     "evidence_found": true,
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Emily",
+     "evidence": "The Emily Bunk Beds with Stairs",
+     "evidence_found": true,
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "kids-room",
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "kids-room",
+      "bedroom"
+     ],
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "kids-room",
+      "bedroom"
+     ],
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "price": {
+   "value": 1699.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1699.99,
+     "evidence": "1699.99 USD",
+     "evidence_found": true,
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1699.99,
+     "evidence": "1699.99 USD",
+     "evidence_found": true,
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 94.44,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 94.44,
+     "evidence": "L 94.44”",
+     "evidence_found": true,
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 94.44,
+     "evidence": "L 94.44”",
+     "evidence_found": true,
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 56.4,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 56.4,
+     "evidence": "W 56.4”",
+     "evidence_found": true,
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 56.4,
+     "evidence": "W 56.4”",
+     "evidence_found": true,
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 66.53,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 66.53,
+     "evidence": "H 66.53”",
+     "evidence_found": true,
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 66.53,
+     "evidence": "H 66.53”",
+     "evidence_found": true,
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bunk bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bunk bed",
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bunk bed",
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 338.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 338.0,
+     "evidence": "Weight: 338 lbs",
+     "evidence_found": true,
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 338.0,
+     "evidence": "Weight: 338 lbs",
+     "evidence_found": true,
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "White",
+     "family": "white"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "A bunk bed sold with a 4-drawer chest, so the type is bedroom-set and the dimensions are the bunk bed's. Its L x W was mapped so the longer side is width. Brand field is blank, so brand is null. 'Emily' is taken as the collection name."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "White",
+       "family": "white"
+      }
+     ],
+     "reasoning": "The Brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
+    }
+   ]
+  }
+ }
+}

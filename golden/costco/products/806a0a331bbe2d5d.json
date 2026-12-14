@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "806a0a331bbe2d5d",
+ "content_sha256": "822c3efdd4f6d6393763e68f45df5b307910758136036aa137f602f4d1254691",
+ "url": "https://www.costco.com/thomasville-tisdale-modular-sectional-6-piece-beige-with-storage-ottoman.product.4000287736.html",
+ "title": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
+ "group": "common",
+ "reason": "Living Room Furniture > Sectional Sofas",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "name": {
+   "value": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
+     "evidence": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
+     "evidence_found": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
+     "evidence": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
+     "evidence_found": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Thomasville",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Thomasville",
+     "evidence": "Thomasville",
+     "evidence_found": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Thomasville",
+     "evidence": "Brand field: Thomasville",
+     "evidence_found": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Tisdale",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Tisdale",
+     "evidence": "Thomasville Tisdale Modular Sectional",
+     "evidence_found": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Tisdale",
+     "evidence": "Tisdale",
+     "evidence_found": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "sectional",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "sectional",
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "sectional",
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "living-room"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "living-room"
+     ],
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "price": {
+   "value": 1849.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1849.99,
+     "evidence": "1849.99 USD",
+     "evidence_found": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1849.99,
+     "evidence": "1849.99 USD",
+     "evidence_found": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 142.52,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 142.52,
+     "evidence": "142.52 in.",
+     "evidence_found": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 142.52,
+     "evidence": "142.52 in.",
+     "evidence_found": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 71.26,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 71.26,
+     "evidence": "71.26 in.",
+     "evidence_found": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 71.26,
+     "evidence": "71.26 in.",
+     "evidence_found": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 36.73,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 36.73,
+     "evidence": "36.73 in.",
+     "evidence_found": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 36.73,
+     "evidence": "36.73 in.",
+     "evidence_found": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "sectional",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "sectional",
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "sectional",
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 375.89,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 375.89,
+     "evidence": "Overall Sectional Weight: 375.89 lb",
+     "evidence_found": true,
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 375.89,
+     "evidence": "Overall Sectional Weight: 375.89 lb",
+     "evidence_found": true,
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Beige",
+     "family": "beige"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Beige",
+       "family": "beige"
+      }
+     ],
+     "reasoning": "Sectional sold with a storage ottoman; dimensions are the overall sectional's. The record gives W x L, so the longer value (142.52) is used as width and 71.26 as depth."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Beige",
+       "family": "beige"
+      }
+     ],
+     "reasoning": "The overall sectional dimensions and weight are used rather than the separately listed ottoman measurements. The longer horizontal dimension is treated as width."
+    }
+   ]
+  }
+ }
+}

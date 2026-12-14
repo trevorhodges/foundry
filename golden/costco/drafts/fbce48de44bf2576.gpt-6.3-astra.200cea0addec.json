@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2178,
+  "output_tokens": 307
+ },
+ "answer": {
+  "notes": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant.",
+  "in_scope": true,
+  "name": "Campton Writing Desk 3-piece Office Suite",
+  "brand": "Martin Furniture",
+  "collection": "Campton",
+  "furniture_type": "office-set",
+  "rooms": [
+   "home-office"
+  ],
+  "price": 2199.99,
+  "original_price": null,
+  "width_in": 54.0,
+  "depth_in": 27.0,
+  "height_in": 30.0,
+  "measured_piece": "writing desk",
+  "weight_lb": 108.0,
+  "colour_variants": [
+   {
+    "name": "Weathered Dove Gray",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Campton Writing Desk 3-piece Office Suite"
+   },
+   {
+    "field": "brand",
+    "quote": "Martin Furniture"
+   },
+   {
+    "field": "collection",
+    "quote": "Campton"
+   },
+   {
+    "field": "price",
+    "quote": "2199.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "54” W x 30” H x 27” D"
+   },
+   {
+    "field": "depth_in",
+    "quote": "54” W x 30” H x 27” D"
+   },
+   {
+    "field": "height_in",
+    "quote": "54” W x 30” H x 27” D"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 108 lbs"
+   }
+  ]
+ }
+}

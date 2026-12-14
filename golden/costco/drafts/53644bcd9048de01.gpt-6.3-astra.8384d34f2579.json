@@ -1,0 +1,58 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2287,
+  "output_tokens": 365
+ },
+ "answer": {
+  "notes": "The description mentions a rich tobacco finish, but no colour is listed in the options, variant title or colour specifications. The bed's stated length is used as its depth.",
+  "in_scope": true,
+  "name": "Mount Royal 5-piece King Bedroom Set",
+  "brand": null,
+  "collection": "Mount Royal",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 2199.99,
+  "original_price": null,
+  "width_in": 79.53,
+  "depth_in": 85.63,
+  "height_in": 51.97,
+  "measured_piece": "bed",
+  "weight_lb": 136.71,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Mount Royal 5-piece King Bedroom Set"
+   },
+   {
+    "field": "collection",
+    "quote": "Mount Royal bedroom collection"
+   },
+   {
+    "field": "price",
+    "quote": "2199.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "79.53\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "85.63\" L"
+   },
+   {
+    "field": "height_in",
+    "quote": "51.97\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 136.71 lbs."
+   }
+  ]
+ }
+}

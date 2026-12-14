@@ -1,0 +1,232 @@
+{
+ "vendor": "costco",
+ "url_key": "28f4dfa55bb37341",
+ "content_sha256": "5bc5bac6e8254cff1106e3d8ad23816daed762d3e7686d9c0fb46530304ee310",
+ "url": "https://www.costco.com/p/-/urban-islands-fire-table-by-bull-outdoor-products/100047660",
+ "title": "Urban Islands Fire Table by Bull Outdoor Products",
+ "group": "edge",
+ "reason": "variants named only in titles",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "name": {
+   "value": "Urban Islands Fire Table by Bull Outdoor Products",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Urban Islands Fire Table by Bull Outdoor Products",
+     "evidence": "Urban Islands Fire Table by Bull Outdoor Products",
+     "evidence_found": true,
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Urban Islands Fire Table by Bull Outdoor Products",
+     "evidence": "Urban Islands Fire Table by Bull Outdoor Products",
+     "evidence_found": true,
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Urban Islands",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Urban Islands",
+     "evidence": "Brand field: Urban Islands",
+     "evidence_found": true,
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Urban Islands",
+     "evidence": "Brand field: Urban Islands",
+     "evidence_found": true,
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "fire-pit-table",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "fire-pit-table",
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "fire-pit-table",
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "outdoor"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "price": {
+   "value": 1599.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1599.99,
+     "evidence": "Price: 1599.99 USD",
+     "evidence_found": true,
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1599.99,
+     "evidence": "1599.99 USD",
+     "evidence_found": true,
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Urban Islands is given as the Brand field; it may also be Bull's product line, but it was not repeated as the collection. No colour is stated (the variants are fuels), and no dimensions or weight are given."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "The variants differ by fuel type, not colour. The two-tone tile top is described without naming any colours."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "9e79afff529ed896",
+ "content_sha256": "e665064d50d0eba29d60921f339575e458c3fdb240ee6fdd941ac76ad14addd4",
+ "url": "https://www.costco.com/p/-/baton-rouge-queen-wall-bed-with-one-36-storage-one-25-storage/100379429",
+ "title": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
+ "group": "common",
+ "reason": "Bedroom Furniture > Murphy Beds & Wall Beds",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "name": {
+   "value": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
+     "evidence": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
+     "evidence": "Baton Rouge Queen Wall Bed with One 36\" Storage & One 25\" Storage",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Bestar",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Bestar",
+     "evidence": "Bestar",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Bestar",
+     "evidence": "Brand field: Bestar",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Baton Rouge",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Baton Rouge",
+     "evidence": "The Baton Rouge Queen Wall Bed",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Baton Rouge",
+     "evidence": "Baton Rouge",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bedroom-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bedroom-set",
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bedroom-set",
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "price": {
+   "value": 2799.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 2799.99,
+     "evidence": "2799.99 USD",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 2799.99,
+     "evidence": "Price: 2799.99 USD",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 64.6,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 64.6,
+     "evidence": "64.6″ (W)",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 64.6,
+     "evidence": "64.6″ (W)",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 20.3,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 20.3,
+     "evidence": "20.3″ (D)",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 20.3,
+     "evidence": "20.3″ (D)",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 89.1,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 89.1,
+     "evidence": "89.1″ (H)",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 89.1,
+     "evidence": "89.1″ (H)",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed",
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 358.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 358.0,
+     "evidence": "Weight: 358lbs.",
+     "evidence_found": true,
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 358.0,
+     "evidence": "Weight: 358lbs.",
+     "evidence_found": true,
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Bark Grey",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Bark Grey",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "A wall bed sold with two storage units, so typed as bedroom-set; dimensions and weight are for the wall bed. The 36\" unit's height is mislabelled (D) on the page, but that does not affect the bed measurements."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Bark Grey",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The dimensions and weight are for the queen wall bed only, excluding both storage units."
+    }
+   ]
+  }
+ }
+}

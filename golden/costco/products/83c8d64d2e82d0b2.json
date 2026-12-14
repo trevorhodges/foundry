@@ -1,0 +1,254 @@
+{
+ "vendor": "costco",
+ "url_key": "83c8d64d2e82d0b2",
+ "content_sha256": "d0088507a44c4adfc5b7be45e02e00805c8633a58a506be2e3c74568faf6b337",
+ "url": "https://www.costco.com/p/-/ove-decors-carlow-medicine-cabinet/100410415",
+ "title": "OVE Decors Carlow Medicine Cabinet",
+ "group": "include",
+ "reason": "bath cabinet",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "name": {
+   "value": "OVE Decors Carlow Medicine Cabinet",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "OVE Decors Carlow Medicine Cabinet",
+     "evidence": "OVE Decors Carlow Medicine Cabinet",
+     "evidence_found": true,
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "OVE Decors Carlow Medicine Cabinet",
+     "evidence": "OVE Decors Carlow Medicine Cabinet",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "brand": {
+   "value": "OVE Decors",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "OVE Decors",
+     "evidence": "Brand field: OVE Decors",
+     "evidence_found": true,
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "OVE Decors",
+     "evidence": "Brand field: OVE Decors",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Carlow",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Carlow",
+     "evidence": "Carlow Medicine Cabinet",
+     "evidence_found": true,
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Carlow",
+     "evidence": "Carlow",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bathroom-cabinet",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bathroom-cabinet",
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bathroom-cabinet",
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bathroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bathroom"
+     ],
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bathroom"
+     ],
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "price": {
+   "value": 239.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 239.99,
+     "evidence": "Price: 239.99 USD",
+     "evidence_found": true,
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 239.99,
+     "evidence": "Price: 239.99 USD",
+     "evidence_found": true,
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Chrome",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Chrome",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Chrome",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The selected variant is the one-door cabinet. No dimensions or weight are stated."
+    }
+   ]
+  }
+ }
+}

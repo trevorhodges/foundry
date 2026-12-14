@@ -1,0 +1,204 @@
+{
+ "vendor": "costco",
+ "url_key": "a70e65e31b4b6268",
+ "content_sha256": "95437a7d2a813e1dc3a53b94078f79df0c8ff3a5adec67949a9cf7ec53cc9464",
+ "url": "https://www.costco.com/p/-/picnic-table-centerpiece/100768582",
+ "title": "Picnic Table Centerpiece",
+ "group": "include",
+ "reason": "patio table in Lawn Care",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false,
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "Picnic Table Centerpiece",
+     "evidence_found": true,
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "A miniature picnic-table-shaped decorative centerpiece/planter with greens; this is decor, not furniture, so it is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "This is a miniature decorative centerpiece that doubles as a planter or bird feeder, not a functional picnic table."
+    }
+   ]
+  }
+ }
+}

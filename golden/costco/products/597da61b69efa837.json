@@ -1,0 +1,249 @@
+{
+ "vendor": "costco",
+ "url_key": "597da61b69efa837",
+ "content_sha256": "23460bbb2092bdeb6cbfffc98dc06078345c7464142ee00209f99907d3b5522f",
+ "url": "https://www.costco.com/p/-/st-louis-7-piece-woven-dining-set/100410215",
+ "title": "St. Louis 7-piece Woven Dining Set",
+ "group": "common",
+ "reason": "Patio & Outdoor Furniture > Outdoor Patio Dining Sets",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "name": {
+   "value": "St. Louis 7-piece Woven Dining Set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "St. Louis 7-piece Woven Dining Set",
+     "evidence": "St. Louis 7-piece Woven Dining Set",
+     "evidence_found": true,
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "St. Louis 7-piece Woven Dining Set",
+     "evidence": "St. Louis 7-piece Woven Dining Set",
+     "evidence_found": true,
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "collection": {
+   "value": "St. Louis",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "St. Louis",
+     "evidence": "St. Louis 7-piece Woven Dining Set",
+     "evidence_found": true,
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "St. Louis",
+     "evidence": "St. Louis",
+     "evidence_found": true,
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "patio-dining-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "patio-dining-set",
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "patio-dining-set",
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "outdoor"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "outdoor"
+     ],
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "price": {
+   "value": 1199.97,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 1199.97,
+     "evidence": "1199.97 USD",
+     "evidence_found": true,
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 1199.97,
+     "evidence": "1199.97 USD",
+     "evidence_found": true,
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 59.8,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 59.8,
+     "evidence": "59.8 in. x 36.2 in. Diameter",
+     "evidence_found": true,
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 59.8,
+     "evidence": "59.8 in. x 36.2 in. Diameter",
+     "evidence_found": true,
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 59.8,
+   "status": "disputed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 59.8,
+     "evidence": "59.8 in. x 36.2 in. Diameter",
+     "evidence_found": true,
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 36.2,
+     "evidence": "59.8 in. x 36.2 in. Diameter",
+     "evidence_found": true,
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "dining table",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "dining table",
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "dining table",
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Table size is given as '59.8 in. x 36.2 in. Diameter' for a round table. I read 59.8 in. as the diameter (used for width and depth). 36.2 in. may be the height but isn't labelled, so height is left null. No colour is stated."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "The table is described as round, but the two measurements are both grouped under “Diameter.” They are recorded as width and depth in descending order; no height is explicitly identified."
+    }
+   ]
+  }
+ }
+}

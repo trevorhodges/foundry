@@ -1,0 +1,42 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 797,
+  "output_tokens": 505,
+  "cache_read_input_tokens": 3112
+ },
+ "answer": {
+  "notes": "Bedding (comforter/sheet set), not furniture, so out of scope. 'Minnie Mouse' is a licensed character theme rather than a product line, so collection is null. The listed dimensions are for textile pieces, not furniture, so dimensions are null.",
+  "in_scope": false,
+  "name": "Licensed 5-piece Twin Bed Set, Minnie Mouse",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": 49.99,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Pink",
+    "family": "pink"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Licensed 5-piece Twin Bed Set, Minnie Mouse"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 49.99 USD"
+   }
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "8384d34f2579",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2112,
+  "output_tokens": 271
+ },
+ "answer": {
+  "notes": "This is a women's clothing set, not furniture. Only Gray appears in the selectable options, but the product description explicitly lists four colors.",
+  "in_scope": false,
+  "name": "Live 2 Lounge Ladies' 4-piece Essentials Lounge Set",
+  "brand": "Live2Lounge",
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": 9.97,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Black",
+    "family": "black"
+   },
+   {
+    "name": "Gray",
+    "family": "gray"
+   },
+   {
+    "name": "Green",
+    "family": "green"
+   },
+   {
+    "name": "Red",
+    "family": "red"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Live 2 Lounge Ladies' 4-piece Essentials Lounge Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Live2Lounge"
+   },
+   {
+    "field": "price",
+    "quote": "9.97 USD"
+   }
+  ]
+ }
+}

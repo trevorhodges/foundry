@@ -1,0 +1,204 @@
+{
+ "vendor": "costco",
+ "url_key": "12d8d38abfe139a9",
+ "content_sha256": "ddd463c357aa17bc118daa380cce8e14cd711e4dea51294fbfa9c4f635acfa28",
+ "url": "https://www.costco.com/p/-/tall-swivel-outdoor-chair/100478603",
+ "title": "Tall Swivel Outdoor Chair",
+ "group": "reject",
+ "reason": "camping chair",
+ "answers": {
+  "in_scope": {
+   "value": false,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": false,
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": false,
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "name": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "evidence": "Tall Swivel Outdoor Chair",
+     "evidence_found": true,
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "brand": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "collection": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "furniture_type": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "width_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "depth_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "height_in": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "weight_lb": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [],
+     "reasoning": "Portable folding swivel chair with carry case, filed under Beach & Camping Chairs and Tailgating; treated as a camping chair, which is out of scope."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [],
+     "reasoning": "This is a portable camping chair, which is explicitly out of scope."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "vendor": "costco",
+ "url_key": "f10173824cf9268c",
+ "content_sha256": "ecbbe84d3fd00917f0e8c89ee786d61129cd63d505fc611ee3dad472ec71e7df",
+ "url": "https://www.costco.com/p/-/conner-king-storage-bed/100711393",
+ "title": "Conner King Storage Bed",
+ "group": "common",
+ "reason": "Bedroom Furniture > Beds & Bed Frames",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true
+    }
+   ]
+  },
+  "name": {
+   "value": "Conner King Storage Bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Conner King Storage Bed",
+     "evidence": "Conner King Storage Bed",
+     "evidence_found": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Conner King Storage Bed",
+     "evidence": "Conner King Storage Bed",
+     "evidence_found": true
+    }
+   ]
+  },
+  "brand": {
+   "value": "Northridge Home",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Northridge Home",
+     "evidence": "Brand field: Northridge Home",
+     "evidence_found": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Northridge Home",
+     "evidence": "Northridge Home",
+     "evidence_found": true
+    }
+   ]
+  },
+  "collection": {
+   "value": "Conner",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Conner",
+     "evidence": "the Conner Collection",
+     "evidence_found": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Conner",
+     "evidence": "Conner Collection",
+     "evidence_found": true
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "bed",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "bed",
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "bed"
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "bedroom"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "bedroom"
+     ],
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "bedroom"
+     ]
+    }
+   ]
+  },
+  "price": {
+   "value": 849.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 849.99,
+     "evidence": "849.99 USD",
+     "evidence_found": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 849.99,
+     "evidence": "849.99 USD",
+     "evidence_found": true
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "width_in": {
+   "value": 84.2,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 84.2,
+     "evidence": "84.2\" W",
+     "evidence_found": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 84.2,
+     "evidence": "84.2\" W",
+     "evidence_found": true
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 90.4,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 90.4,
+     "evidence": "90.4\" D",
+     "evidence_found": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 90.4,
+     "evidence": "90.4\" D",
+     "evidence_found": true
+    }
+   ]
+  },
+  "height_in": {
+   "value": 61.9,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 61.9,
+     "evidence": "61.9\" H",
+     "evidence_found": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 61.9,
+     "evidence": "61.9\" H",
+     "evidence_found": true
+    }
+   ]
+  },
+  "measured_piece": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra"
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 356.2,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 356.2,
+     "evidence": "Weight: 356.2lbs.",
+     "evidence_found": true,
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 356.2,
+     "evidence": "Weight: 356.2lbs.",
+     "evidence_found": true
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Brown",
+     "family": "brown"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ],
+     "reasoning": "Single king storage bed with no set pieces. Dimensions are taken as labelled (W 84.2, D 90.4). The colour comes from the 'Color: Brown' spec row; the description also mentions a walnut finish."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Brown",
+       "family": "brown"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

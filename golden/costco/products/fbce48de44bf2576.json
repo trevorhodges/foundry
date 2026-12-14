@@ -1,0 +1,285 @@
+{
+ "vendor": "costco",
+ "url_key": "fbce48de44bf2576",
+ "content_sha256": "9e393ec1df412cfd710c36aa7ad899034d599463d62af236d24fc59455871733",
+ "url": "https://www.costco.com/p/-/campton-writing-desk-3-piece-office-suite/100716344",
+ "title": "Campton Writing Desk 3-piece Office Suite",
+ "group": "random",
+ "reason": "blind draw from every page",
+ "answers": {
+  "in_scope": {
+   "value": true,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "name": {
+   "value": "Campton Writing Desk 3-piece Office Suite",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Campton Writing Desk 3-piece Office Suite",
+     "evidence": "Campton Writing Desk 3-piece Office Suite",
+     "evidence_found": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Campton Writing Desk 3-piece Office Suite",
+     "evidence": "Campton Writing Desk 3-piece Office Suite",
+     "evidence_found": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "brand": {
+   "value": "Martin Furniture",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Martin Furniture",
+     "evidence": "Martin Furniture",
+     "evidence_found": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Martin Furniture",
+     "evidence": "Martin Furniture",
+     "evidence_found": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "collection": {
+   "value": "Campton",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "Campton",
+     "evidence": "Campton Office fits well",
+     "evidence_found": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "Campton",
+     "evidence": "Campton",
+     "evidence_found": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "furniture_type": {
+   "value": "office-set",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "office-set",
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "office-set",
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "rooms": {
+   "value": [
+    "home-office"
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      "home-office"
+     ],
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      "home-office"
+     ],
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "price": {
+   "value": 2199.99,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 2199.99,
+     "evidence": "2199.99 USD",
+     "evidence_found": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 2199.99,
+     "evidence": "2199.99 USD",
+     "evidence_found": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "original_price": {
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "width_in": {
+   "value": 54.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 54.0,
+     "evidence": "54” W x 30” H x 27” D",
+     "evidence_found": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 54.0,
+     "evidence": "54” W x 30” H x 27” D",
+     "evidence_found": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "depth_in": {
+   "value": 27.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 27.0,
+     "evidence": "54” W x 30” H x 27” D",
+     "evidence_found": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 27.0,
+     "evidence": "54” W x 30” H x 27” D",
+     "evidence_found": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "height_in": {
+   "value": 30.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 30.0,
+     "evidence": "54” W x 30” H x 27” D",
+     "evidence_found": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 30.0,
+     "evidence": "54” W x 30” H x 27” D",
+     "evidence_found": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "measured_piece": {
+   "value": "writing desk",
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": "writing desk",
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": "writing desk",
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "weight_lb": {
+   "value": 108.0,
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": 108.0,
+     "evidence": "Weight: 108 lbs",
+     "evidence_found": true,
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": 108.0,
+     "evidence": "Weight: 108 lbs",
+     "evidence_found": true,
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  },
+  "colour_variants": {
+   "value": [
+    {
+     "name": "Weathered Dove Gray",
+     "family": "gray"
+    }
+   ],
+   "status": "agreed",
+   "proposals": [
+    {
+     "source": "claude-opus-5-5",
+     "value": [
+      {
+       "name": "Weathered Dove Gray",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "Office suite (desk, bookcase, lateral file); dimensions and weight are for the writing desk. The Color spec says 'Brown' but the finish is described as 'Weathered Dove Gray'. I listed the finish name; the Brown spec value is a possible alternative."
+    },
+    {
+     "source": "gpt-6.3-astra",
+     "value": [
+      {
+       "name": "Weathered Dove Gray",
+       "family": "gray"
+      }
+     ],
+     "reasoning": "The colour specification says Brown, but the features explicitly name the finish Weathered Dove Gray. The named finish is used for the single colour variant."
+    }
+   ]
+  }
+ }
+}

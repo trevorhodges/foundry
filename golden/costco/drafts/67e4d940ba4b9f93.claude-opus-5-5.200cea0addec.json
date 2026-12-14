@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "200cea0addec",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1457,
+  "output_tokens": 777,
+  "cache_read_input_tokens": 3328
+ },
+ "answer": {
+  "notes": "A wall bed sold with two storage units is classed as a bedroom-set, with the bed as the measured piece. Dimensions are the closed configuration (64.6 W x 20.3 D x 89.1 H). When open, the bed extends 101 in. from the wall.",
+  "in_scope": true,
+  "name": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White",
+  "brand": "Bestar",
+  "collection": "Boutique",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 2199.99,
+  "original_price": null,
+  "width_in": 64.6,
+  "depth_in": 20.3,
+  "height_in": 89.1,
+  "measured_piece": "bed",
+  "weight_lb": 358.0,
+  "colour_variants": [
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Boutique Queen Wall Bed with Two 25\" Open Storage Units in White"
+   },
+   {
+    "field": "brand",
+    "quote": "Bestar"
+   },
+   {
+    "field": "collection",
+    "quote": "expand the Boutique Collection"
+   },
+   {
+    "field": "price",
+    "quote": "2199.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "64.6 in. W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "20.3 in. D"
+   },
+   {
+    "field": "height_in",
+    "quote": "89.1 in. H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Bed Weight: 358 lb"
+   }
+  ]
+ }
+}
