@@ -1,0 +1,26 @@
+{
+ "fetch_id": "8907f4c9fb524e7896a3abdf81a0801f",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/caramia-kids-emily-staircase-bunk-bed-and-chest/100392984",
+ "url_key": "fd06f3cc4de138f4",
+ "final_url": "https://www.costco.com/p/-/caramia-kids-emily-staircase-bunk-bed-and-chest/100392984",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "f00bdb49930a4f6785a356400775e060db8d2c5243df68506b3ea7917e9b9c25",
+ "bytes": 3336277,
+ "object_key": "pages/costco/fd06f3cc4de138f4/20261213T093602784Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T09:36:02.784643Z",
+ "elapsed_ms": 3115,
+ "billed": false
+}

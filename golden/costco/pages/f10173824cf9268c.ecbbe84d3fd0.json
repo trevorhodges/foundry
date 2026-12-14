@@ -1,0 +1,26 @@
+{
+ "fetch_id": "cb36fabe5b2348948de9ffa7fb1d6036",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/conner-king-storage-bed/100711393",
+ "url_key": "f10173824cf9268c",
+ "final_url": "https://www.costco.com/p/-/conner-king-storage-bed/100711393",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "ecbbe84d3fd00917f0e8c89ee786d61129cd63d505fc611ee3dad472ec71e7df",
+ "bytes": 3329871,
+ "object_key": "pages/costco/f10173824cf9268c/20261213T191356302Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T19:13:56.302863Z",
+ "elapsed_ms": 2988,
+ "billed": false
+}

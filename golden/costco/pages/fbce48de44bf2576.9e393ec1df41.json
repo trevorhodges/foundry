@@ -1,0 +1,26 @@
+{
+ "fetch_id": "9595a4aa2e794b03bf2653fb3fd3e0f4",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/campton-writing-desk-3-piece-office-suite/100716344",
+ "url_key": "fbce48de44bf2576",
+ "final_url": "https://www.costco.com/p/-/campton-writing-desk-3-piece-office-suite/100716344",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "9e393ec1df412cfd710c36aa7ad899034d599463d62af236d24fc59455871733",
+ "bytes": 3368351,
+ "object_key": "pages/costco/fbce48de44bf2576/20261213T195722996Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T19:57:22.996552Z",
+ "elapsed_ms": 2515,
+ "billed": false
+}

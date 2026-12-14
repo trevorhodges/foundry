@@ -1,0 +1,26 @@
+{
+ "fetch_id": "e88bb865efd446a5beac5aae3d38a3c2",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/chambers-dual-storage-5-piece-king-bedroom-set/100244930",
+ "url_key": "84abb228c2fd7a28",
+ "final_url": "https://www.costco.com/p/-/chambers-dual-storage-5-piece-king-bedroom-set/100244930",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "9bfa72e0cebfe1a0f8bae50c0498feceb06293fbfb7584b836a7bba326c849b7",
+ "bytes": 3387424,
+ "object_key": "pages/costco/84abb228c2fd7a28/20261213T044537863Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T04:45:37.863211Z",
+ "elapsed_ms": 3420,
+ "billed": false
+}

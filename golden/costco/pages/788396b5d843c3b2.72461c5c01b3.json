@@ -1,0 +1,26 @@
+{
+ "fetch_id": "87679c7346ba4648bd7c565b68ca4c61",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/live-2-lounge-ladies-4-piece-essentials-lounge-set/100851832",
+ "url_key": "788396b5d843c3b2",
+ "final_url": "https://www.costco.com/p/-/live-2-lounge-ladies-4-piece-essentials-lounge-set/100851832",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "72461c5c01b312b2547625aefeb54070b14ab635964cd9a1184277225a8ad4c1",
+ "bytes": 3565387,
+ "object_key": "pages/costco/788396b5d843c3b2/20261214T015146503Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T01:51:46.503967Z",
+ "elapsed_ms": 3044,
+ "billed": false
+}

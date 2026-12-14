@@ -1,0 +1,26 @@
+{
+ "fetch_id": "75822ab47d014156b70bc8ea05ff5b4e",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/carrs-table-water-crackers-variety-pack-255-oz/100387865",
+ "url_key": "da92f1b864231ca3",
+ "final_url": "https://www.costco.com/p/-/carrs-table-water-crackers-variety-pack-255-oz/100387865",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "906cadee317b781d882bf5da38f2ab240eaddbecbb06519076b5e9b95ecd9289",
+ "bytes": 3365839,
+ "object_key": "pages/costco/da92f1b864231ca3/20261213T093045757Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T09:30:45.757228Z",
+ "elapsed_ms": 3249,
+ "billed": false
+}

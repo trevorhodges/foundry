@@ -1,0 +1,26 @@
+{
+ "fetch_id": "e1ab5ffc0ebb4c5c9773af256f73b3b5",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/polywood-chesapeake-5-piece-outdoor-patio-deep-seating-set/100535290",
+ "url_key": "61915ed3a4b6af07",
+ "final_url": "https://www.costco.com/p/-/polywood-chesapeake-5-piece-outdoor-patio-deep-seating-set/100535290",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "f6bbd34cfb3cfcf8e5663333b5d05ea2d258833bcfd2295748a27b9974eec72f",
+ "bytes": 3482242,
+ "object_key": "pages/costco/61915ed3a4b6af07/20261213T143033106Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T14:30:33.106352Z",
+ "elapsed_ms": 3300,
+ "billed": false
+}

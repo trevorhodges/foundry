@@ -13,9 +13,10 @@ help:
 	@echo "make report VENDOR=costco      - field coverage and warnings over silver"
 
 build: .venv/.installed
-.venv/.installed: pyproject.toml
+.venv/.installed: pyproject.toml ../backend/furnish-common/setup.py
 	python3.11 -m venv .venv
-	.venv/bin/pip install -q -e '.[dev]'
+	.venv/bin/pip install -q -e ../backend/furnish-common
+	.venv/bin/pip install -q -e '.[dev,golden]'
 	touch $@
 
 rebuild:

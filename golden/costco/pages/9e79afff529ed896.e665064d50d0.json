@@ -1,0 +1,26 @@
+{
+ "fetch_id": "8ca87cc9d2094c3b906cd82cacefd51f",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/baton-rouge-queen-wall-bed-with-one-36-storage-one-25-storage/100379429",
+ "url_key": "9e79afff529ed896",
+ "final_url": "https://www.costco.com/p/-/baton-rouge-queen-wall-bed-with-one-36-storage-one-25-storage/100379429",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "e665064d50d0eba29d60921f339575e458c3fdb240ee6fdd941ac76ad14addd4",
+ "bytes": 3356713,
+ "object_key": "pages/costco/9e79afff529ed896/20261213T090335250Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T09:03:35.250314Z",
+ "elapsed_ms": 3098,
+ "billed": false
+}

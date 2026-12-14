@@ -1,0 +1,26 @@
+{
+ "fetch_id": "b512327f482e497fb8ef35896508f70f",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/cowlitz-72-accent-console/100796637",
+ "url_key": "6c0b23e01c54bf02",
+ "final_url": "https://www.costco.com/p/-/cowlitz-72-accent-console/100796637",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "881eb70b7557eff2553b76273be62565c7b52a3856c331afeeb9d54217b26c94",
+ "bytes": 3384125,
+ "object_key": "pages/costco/6c0b23e01c54bf02/20261213T234054839Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T23:40:54.839385Z",
+ "elapsed_ms": 3005,
+ "billed": false
+}

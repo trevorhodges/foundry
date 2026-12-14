@@ -1,0 +1,23 @@
+{
+ "fetch_id": "6de5a3853122439ab2101be8776030d8",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/thomasville-tisdale-modular-sectional-6-piece-beige-with-storage-ottoman.product.4000287736.html",
+ "url_key": "806a0a331bbe2d5d",
+ "final_url": "https://www.costco.com/p/-/thomasville-tisdale-modular-sectional-6-piece-beige-with-storage-ottoman/4000287736",
+ "fetcher": "playwright",
+ "options": {
+  "headless": true
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "822c3efdd4f6d6393763e68f45df5b307910758136036aa137f602f4d1254691",
+ "bytes": 3091569,
+ "object_key": "pages/costco/806a0a331bbe2d5d/20261212T235037286Z.playwright.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-12T23:50:37.286086Z",
+ "elapsed_ms": 1228,
+ "billed": false
+}

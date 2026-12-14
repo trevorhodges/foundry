@@ -91,7 +91,7 @@ def _both(a: Predicate, b: Predicate) -> Predicate:
 
 
 # Outside the Furniture department, but in scope (the user's decision,
-# 2026-12-13): hard positives for Normalize's "is it furniture" call.
+# 2026-12-13; camping gear stays out): hard positives for Normalize's "is it furniture" call.
 COSTCO_OUTSIDE_IN_SCOPE: list[tuple[str, int, Predicate]] = [
     ("gaming chair (Computers)", 1, _path_has("Gaming Chairs")),
     (
@@ -105,14 +105,6 @@ COSTCO_OUTSIDE_IN_SCOPE: list[tuple[str, int, Predicate]] = [
         _both(lambda r: "Bath" in " ".join(crumbs(r)), _title_has("cabinet")),
     ),
     ("game table", 1, _path_has("Air Hockey & Foosball Tables")),
-    (
-        "camping or tailgate table",
-        1,
-        lambda r: (
-            _title_has("table")(r)
-            and ("Camping Accessories" in crumbs(r) or "Sports Fan Shop" in crumbs(r))
-        ),
-    ),
     ("outdoor fire table", 1, _path_has("Fire Pits & Fire Pit Tables")),
     ("nursery furniture (Baby)", 1, _path_has("Nursery & Baby Furniture")),
     (
@@ -130,6 +122,14 @@ COSTCO_OUTSIDE_IN_SCOPE: list[tuple[str, int, Predicate]] = [
 # Furniture-like, but out of scope by the design's scope rules: hard negatives.
 COSTCO_HARD_REJECTS: list[tuple[str, int, Predicate]] = [
     ("camping chair", 1, _path_has("Beach & Camping Chairs")),
+    (
+        "camping or tailgate table",
+        1,
+        lambda r: (
+            _title_has("table")(r)
+            and ("Camping Accessories" in crumbs(r) or "Sports Fan Shop" in crumbs(r))
+        ),
+    ),
     ("air mattress", 1, _path_has("Air Mattresses & Sleeping Pads")),
     ("bedding 'bed set'", 1, _both(_path_has("Bedding"), _title_has("bed set"))),
     ("cabinet knob", 1, _title_has("knob")),
@@ -246,6 +246,23 @@ def write_selection(path: Path, vendor: str, seed: int, picks: list[Pick]) -> No
     path.write_text(
         json.dumps(body, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
     )
+
+
+def pinned_records(vendor: str, pages_dir: Path) -> dict[str, VendorRecord]:
+    """Each pinned page parsed by the vendor's current parser, by url_key."""
+    import gzip
+
+    from foundry.extract import parser_for
+
+    parser = parser_for(vendor)
+    out: dict[str, VendorRecord] = {}
+    for page in sorted(pages_dir.glob("*.html.gz")):
+        record = json.loads(
+            page.with_name(page.name[: -len(".html.gz")] + ".json").read_text()
+        )
+        with gzip.open(page, "rb") as f:
+            out[page.name.split(".")[0]] = parser.parse(f.read(), record["url"])
+    return out
 
 
 def pin(selection_path: Path, bronze: Path, pages_dir: Path) -> tuple[int, list[str]]:

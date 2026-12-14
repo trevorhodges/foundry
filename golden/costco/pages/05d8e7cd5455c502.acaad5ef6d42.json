@@ -1,0 +1,26 @@
+{
+ "fetch_id": "1598e37160ea42babcebe50afb1ffe16",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/ashlyn-3-in-1-tv-console/100847881",
+ "url_key": "05d8e7cd5455c502",
+ "final_url": "https://www.costco.com/p/-/ashlyn-3-in-1-tv-console/100847881",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "acaad5ef6d42bc2e71ac0de557317a50a60ab1801a546f0b48260b324f61a05a",
+ "bytes": 3552812,
+ "object_key": "pages/costco/05d8e7cd5455c502/20261214T013346087Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T01:33:46.087210Z",
+ "elapsed_ms": 3127,
+ "billed": false
+}

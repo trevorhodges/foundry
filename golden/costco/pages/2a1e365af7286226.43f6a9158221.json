@@ -1,0 +1,26 @@
+{
+ "fetch_id": "d5c8f139ddcf4fd98262657e1b9fb2cc",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/tresanti-reddington-tv-console-with-classic-flame-electric-fireplace/100511310",
+ "url_key": "2a1e365af7286226",
+ "final_url": "https://www.costco.com/p/-/tresanti-reddington-tv-console-with-classic-flame-electric-fireplace/100511310",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "43f6a91582217867900c0c1c9c1ed76ce7e0dc831a91855eea543a00073a76ac",
+ "bytes": 3365971,
+ "object_key": "pages/costco/2a1e365af7286226/20261213T131358355Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T13:13:58.355746Z",
+ "elapsed_ms": 3021,
+ "billed": false
+}

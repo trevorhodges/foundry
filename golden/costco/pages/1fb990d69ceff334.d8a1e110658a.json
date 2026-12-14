@@ -1,0 +1,26 @@
+{
+ "fetch_id": "9a2a411c3b624f31bc07d07791ba5530",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/mckinley-8-drawer-chest/100948271",
+ "url_key": "1fb990d69ceff334",
+ "final_url": "https://www.costco.com/p/-/mckinley-8-drawer-chest/100948271",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "d8a1e110658a6ab3729de0c7724dcff73e78b0de36181f0dc9398228e8bae9ec",
+ "bytes": 3546512,
+ "object_key": "pages/costco/1fb990d69ceff334/20261214T022048590Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T02:20:48.590125Z",
+ "elapsed_ms": 3507,
+ "billed": false
+}

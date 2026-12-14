@@ -1,0 +1,26 @@
+{
+ "fetch_id": "badb1ef7b637491085bfb57a89f9ab1b",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/logo-brands-ncaa-round-table/100510891",
+ "url_key": "a04539079fe25f77",
+ "final_url": "https://www.costco.com/p/-/logo-brands-ncaa-round-table/100510891",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "2bedd4b5a2a6f0998dad2d09e03fb5d94b6f74835e056522bba49836710e8be3",
+ "bytes": 3554424,
+ "object_key": "pages/costco/a04539079fe25f77/20261213T131024414Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T13:10:24.414860Z",
+ "elapsed_ms": 3789,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "0b1a10c7dbeb492eab86ee91ed640403",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/sirio-richmond-10-piece-outdoor-patio-seating-set/100401316",
+ "url_key": "3443815b74d9582a",
+ "final_url": "https://www.costco.com/p/-/sirio-richmond-10-piece-outdoor-patio-seating-set/100401316",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "1c40b43d3d86fb67a9d1c4c8f19a3411cb28c3eb0661690479c6421060e691f5",
+ "bytes": 3573894,
+ "object_key": "pages/costco/3443815b74d9582a/20261213T101302429Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T10:13:02.429262Z",
+ "elapsed_ms": 2873,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "e8b48a4de5784012b0742f0c9a6bf9e9",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/tresanti-alexandra-vanity-table-with-led-lighted-mirror/100943181",
+ "url_key": "ca0f0d59dbe9817b",
+ "final_url": "https://www.costco.com/p/-/tresanti-alexandra-vanity-table-with-led-lighted-mirror/100943181",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "171c130a9e6b3809edddd63df838b9e5e46a53fdd718548189c5148587602def",
+ "bytes": 3367396,
+ "object_key": "pages/costco/ca0f0d59dbe9817b/20261214T021542014Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T02:15:42.014578Z",
+ "elapsed_ms": 3019,
+ "billed": false
+}

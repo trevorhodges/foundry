@@ -34,6 +34,26 @@ def main(argv: list[str] | None = None) -> int:
     gp = sub.add_parser("golden-pin", help="copy the selected pages out of bronze")
     gp.add_argument("--vendor", required=True)
 
+    gd = sub.add_parser("golden-draft", help="draft golden answers with models")
+    gd.add_argument("--vendor", required=True)
+    gd.add_argument(
+        "--models",
+        required=True,
+        help="comma-separated drafters, e.g. anthropic:claude-opus-5-5,anthropic:<other>",
+    )
+    gd.add_argument("--only", action="append", help="only these url_keys")
+    gd.add_argument("--workers", type=int, default=4)
+
+    gt = sub.add_parser("golden-status", help="how many answers are settled")
+    gt.add_argument("--vendor", required=True)
+
+    gc = sub.add_parser("golden-check", help="unsettled answers; valid Products")
+    gc.add_argument("--vendor", required=True)
+
+    gr = sub.add_parser("golden-review", help="review page on localhost")
+    gr.add_argument("--vendor", required=True)
+    gr.add_argument("--port", type=int, default=8765)
+
     args = ap.parse_args(argv)
     parser = parser_for(args.vendor)
     store = SilverStore(config.silver_root())
@@ -86,11 +106,93 @@ def _golden(args, store: SilverStore, parser_version: str) -> int:
             )
         print(f"\n{len(picks)} products -> {selection}")
         return 0
+    if args.command == "golden-draft":
+        return _golden_draft(args, folder, selection)
+    if args.command == "golden-check":
+        return _golden_check(args.vendor, folder)
+    if args.command == "golden-status":
+        return _golden_status(folder)
+    if args.command == "golden-review":
+        from foundry.golden_review import serve
+
+        serve(args.vendor, folder, port=args.port)
+        return 0
     copied, missing = golden.pin(selection, config.bronze_root(), folder / "pages")
     print(f"pinned {copied} pages into {folder / 'pages'}")
     if missing:
         print("not found in bronze (re-run golden-select):", ", ".join(missing))
     return 1 if missing else 0
+
+
+def _golden_draft(args, folder, selection_path) -> int:
+    import json
+
+    from foundry import golden
+    from foundry.golden_answers import AnswerStore
+    from foundry.golden_draft import draft_products, drafter_for
+
+    selection = json.loads(selection_path.read_text())
+    if args.only:
+        selection["products"] = [
+            p for p in selection["products"] if p["url_key"] in args.only
+        ]
+    drafters = [drafter_for(s.strip()) for s in args.models.split(",") if s.strip()]
+    records = golden.pinned_records(args.vendor, folder / "pages")
+    products = draft_products(
+        selection,
+        records,
+        drafters,
+        AnswerStore(folder / "products"),
+        folder / "drafts",
+        workers=args.workers,
+        progress=lambda m: print("drafted", m, file=sys.stderr),
+    )
+    print(f"drafted {len(products)} products")
+    return _golden_status(folder)
+
+
+def _golden_check(vendor: str, folder) -> int:
+    import json
+
+    from foundry import golden
+    from foundry.golden_answers import AnswerStore
+    from foundry.golden_product import check
+
+    records = golden.pinned_records(vendor, folder / "pages")
+    fetched = {
+        p.name.split(".")[0]: json.loads(p.read_text())["started_at"]
+        for p in (folder / "pages").glob("*.json")
+    }
+    bad = 0
+    for product in AnswerStore(folder / "products").all():
+        result = check(product, records[product.url_key], fetched[product.url_key])
+        if result.unsettled or result.problems:
+            bad += 1
+            print(f"{result.url_key}  {result.title}")
+            if result.unsettled:
+                print("   unsettled:", ", ".join(result.unsettled))
+            for problem in result.problems:
+                print("   problem:", problem)
+    print(f"{bad} products need attention")
+    return 1 if bad else 0
+
+
+def _golden_status(folder) -> int:
+    from collections import Counter
+
+    from foundry.golden_answers import AnswerStore
+
+    products = AnswerStore(folder / "products").all()
+    by_status = Counter(a.status for p in products for a in p.answers.values())
+    by_field: dict[str, Counter] = {}
+    for p in products:
+        for field, a in p.answers.items():
+            by_field.setdefault(field, Counter())[a.status] += 1
+    print(f"{len(products)} products; answers: {dict(by_status)}")
+    for field, counts in by_field.items():
+        line = "  ".join(f"{k} {v}" for k, v in sorted(counts.items()))
+        print(f"  {field:16} {line}")
+    return 0
 
 
 if __name__ == "__main__":

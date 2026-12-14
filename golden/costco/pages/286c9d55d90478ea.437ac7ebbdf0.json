@@ -1,0 +1,26 @@
+{
+ "fetch_id": "332a8438eaed42c3884ef6973bc4108c",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/sandia-leather-power-recliner-with-power-headrest/100823023",
+ "url_key": "286c9d55d90478ea",
+ "final_url": "https://www.costco.com/p/-/sandia-leather-power-recliner-with-power-headrest/100823023",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "437ac7ebbdf02d9d6c84515281320e3d690f1d1e0827ca7e7f78a0ec584f85bc",
+ "bytes": 3414957,
+ "object_key": "pages/costco/286c9d55d90478ea/20261214T005213390Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T00:52:13.390146Z",
+ "elapsed_ms": 3046,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "4873ec8a998f463ca164e8a822f07b9a",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/edison-nightstand/100809158",
+ "url_key": "0286b48132990050",
+ "final_url": "https://www.costco.com/p/-/edison-nightstand/100809158",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "00e06df9fd5c5abda0db7bf7434d4e23cd14c4bcfddbb1262aa26c3811bbf183",
+ "bytes": 3537604,
+ "object_key": "pages/costco/0286b48132990050/20261214T002656077Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T00:26:56.077944Z",
+ "elapsed_ms": 3079,
+ "billed": false
+}

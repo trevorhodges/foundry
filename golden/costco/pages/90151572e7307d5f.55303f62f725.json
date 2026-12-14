@@ -1,0 +1,26 @@
+{
+ "fetch_id": "c79ad3edb31b4c40aaa9a31a0b595a58",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/well-universal-9ft-shuffleboard-table/100488302",
+ "url_key": "90151572e7307d5f",
+ "final_url": "https://www.costco.com/p/-/well-universal-9ft-shuffleboard-table/100488302",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "55303f62f72559a9ea1d81c43d7a9137c12313c90f162b3b44a37be752547361",
+ "bytes": 3467606,
+ "object_key": "pages/costco/90151572e7307d5f/20261213T123510916Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T12:35:10.916091Z",
+ "elapsed_ms": 2989,
+ "billed": false
+}

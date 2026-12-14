@@ -1,0 +1,26 @@
+{
+ "fetch_id": "95d59ce428c84770aecd3abd943158a1",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/hudson-ferry-7-piece-dining-set/100760125",
+ "url_key": "d4a2198f7da77037",
+ "final_url": "https://www.costco.com/p/-/hudson-ferry-7-piece-dining-set/100760125",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "b27a658ab19ae00a9e220851fae22c93424e016e14950983c46aa8421b078e30",
+ "bytes": 3400552,
+ "object_key": "pages/costco/d4a2198f7da77037/20261213T220939786Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T22:09:39.786967Z",
+ "elapsed_ms": 3015,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "4d9117d98a2541e489262ca2786c69fe",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/jeremy-2-piece-glass-end-table-set/100243246",
+ "url_key": "801e2b50dac426b6",
+ "final_url": "https://www.costco.com/p/-/jeremy-2-piece-glass-end-table-set/100243246",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "1aac4fb05825e0a994e6416b9700d80c6ef73feedc492bd317f827de5dacf0ca",
+ "bytes": 3277417,
+ "object_key": "pages/costco/801e2b50dac426b6/20261213T044215631Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T04:42:15.631678Z",
+ "elapsed_ms": 6414,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "5f941f9c61b64824bd4ee9fa31d642f2",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/boutique-queen-wall-bed-with-two-25-open-storage-units-in-white/100191673",
+ "url_key": "67e4d940ba4b9f93",
+ "final_url": "https://www.costco.com/p/-/boutique-queen-wall-bed-with-two-25-open-storage-units-in-white/100191673",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "2950becacf3248d187abb09ec6e812c798841bf0495179f36ceee3df58c1ffa0",
+ "bytes": 3351884,
+ "object_key": "pages/costco/67e4d940ba4b9f93/20261213T034508344Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T03:45:08.344603Z",
+ "elapsed_ms": 3007,
+ "billed": false
+}

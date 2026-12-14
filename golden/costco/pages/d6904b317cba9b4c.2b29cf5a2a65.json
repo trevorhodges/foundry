@@ -1,0 +1,26 @@
+{
+ "fetch_id": "da93bc89c4284885b3abff8938b3e3cb",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/liberty-sleigh-6-piece-queen-bedroom-set/100010431",
+ "url_key": "d6904b317cba9b4c",
+ "final_url": "https://www.costco.com/p/-/liberty-sleigh-6-piece-queen-bedroom-set/100010431",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "2b29cf5a2a654200869a06338313f3529442e483de9f27fcf08579f12f1e55c4",
+ "bytes": 3384937,
+ "object_key": "pages/costco/d6904b317cba9b4c/20261213T014719260Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T01:47:19.260163Z",
+ "elapsed_ms": 3152,
+ "billed": false
+}

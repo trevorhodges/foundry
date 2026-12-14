@@ -1,0 +1,26 @@
+{
+ "fetch_id": "8ce6babbe163497eb230821f15caee74",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/home-wine-bar-cabinet-5-piece-set-with-display-shelf-by-newage-products/100503018",
+ "url_key": "876fd333ed2d2403",
+ "final_url": "https://www.costco.com/p/-/home-wine-bar-cabinet-5-piece-set-with-display-shelf-by-newage-products/100503018",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "0a036dd0ae1f5b677a6b7cc1f2139b83e086ed2b20fe737504ccea00f781a499",
+ "bytes": 3329622,
+ "object_key": "pages/costco/876fd333ed2d2403/20261213T130038522Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T13:00:38.522937Z",
+ "elapsed_ms": 3163,
+ "billed": false
+}

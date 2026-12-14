@@ -1,0 +1,26 @@
+{
+ "fetch_id": "5798dba11f354493a8c4130d27c15a1f",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/camden-5-piece-cal-king-bedroom-set/100310066",
+ "url_key": "4e3bf06718410b01",
+ "final_url": "https://www.costco.com/p/-/camden-5-piece-cal-king-bedroom-set/100310066",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "114b6fdcf6c5c5a24d87ffe92d1f5baed2a251d2cdc8d656520e47a29604514b",
+ "bytes": 3384532,
+ "object_key": "pages/costco/4e3bf06718410b01/20261213T062102601Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T06:21:02.601369Z",
+ "elapsed_ms": 2973,
+ "billed": false
+}

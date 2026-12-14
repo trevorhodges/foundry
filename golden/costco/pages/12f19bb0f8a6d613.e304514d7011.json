@@ -1,0 +1,26 @@
+{
+ "fetch_id": "09d2f4f1a8e54bbb8c1385dfd611d66a",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/thomasville-dillard-fabric-convertible-sleeper-sectional/100972305",
+ "url_key": "12f19bb0f8a6d613",
+ "final_url": "https://www.costco.com/p/-/thomasville-dillard-fabric-convertible-sleeper-sectional/100972305",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "e304514d7011492ac592c37837bc981de8378ae9581f0e0d79297c34a5590ad9",
+ "bytes": 3557994,
+ "object_key": "pages/costco/12f19bb0f8a6d613/20261214T022750242Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T02:27:50.242315Z",
+ "elapsed_ms": 3280,
+ "billed": false
+}

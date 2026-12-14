@@ -23,7 +23,15 @@ make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
 .venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
 .venv/bin/python -m foundry golden-select --vendor costco [--seed N]   # draw from silver
 .venv/bin/python -m foundry golden-pin --vendor costco                 # copy pages out of bronze
+.venv/bin/python -m foundry golden-draft --vendor costco --models anthropic:claude-opus-5-5,anthropic:<second>
+.venv/bin/python -m foundry golden-status --vendor costco   # settled answers per field
+.venv/bin/python -m foundry golden-check --vendor costco    # unsettled answers; valid Products
+.venv/bin/python -m foundry golden-review --vendor costco   # review page on 127.0.0.1:8765
 ```
+
+Golden drafting calls the Anthropic API (credentials from `ANTHROPIC_API_KEY` or
+`ant auth login`); model answers are cached in `golden/<vendor>/drafts/` by prompt
+version, so re-runs cost nothing until the prompt or schema changes.
 
 `FOUNDRY_BRONZE` (default `../furnace/bronze`) and `FOUNDRY_SILVER` (default
 `./silver`, gitignored) move the stores.
@@ -41,6 +49,9 @@ make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
 | `foundry/silver.py` | Local silver store, keyed by content hash and parser version |
 | `foundry/run.py`, `foundry/report.py`, `foundry/__main__.py` | The Extract step, the coverage report, the CLI |
 | `foundry/golden.py`, `golden/<vendor>/` | Golden set: seeded selection (`selection.json`, groups say why a page was chosen) and pinned pages (committed) |
+| `foundry/golden_answers.py` | Golden answer format: per field a value, status (`draft`, `agreed`, `disputed`, `verified`, `unknown`) and every proposal with its quote |
+| `foundry/golden_draft.py` | Model drafting: two models propose each field with a quote; quotes are checked against the page; agreement settles |
+| `foundry/golden_review.py`, `foundry/golden_product.py` | The review page; golden answers as a validated schema 3 `Product` |
 | `tests/fixtures/<vendor>/` | Real bronze pages (gzipped) with their fetch records, headers removed |
 
 ## Rules
@@ -64,6 +75,8 @@ make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
 - Each bug fix comes with a fixture page that fails without it. Copy fixtures
   from bronze with the fetch record's `headers` removed (they carry bot-check
   tokens).
+- **Human answers win.** A `verified` or `unknown` golden answer is never
+  changed by a re-draft; only the review page's reset undoes it.
 - Don't fetch from vendor sites. If bronze lacks something, file an `ING-` item
   for Furnace.
 

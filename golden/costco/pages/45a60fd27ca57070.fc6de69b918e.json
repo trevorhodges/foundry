@@ -1,0 +1,26 @@
+{
+ "fetch_id": "ddc33ab95ed74589962bb1ef1ae1e282",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/insta-bed-queen-whispair-airbed/100755750",
+ "url_key": "45a60fd27ca57070",
+ "final_url": "https://www.costco.com/p/-/insta-bed-queen-whispair-airbed/100755750",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "fc6de69b918e53acaa660d26d14b8e291313baffd767cbcebfbc4293187b770b",
+ "bytes": 3272137,
+ "object_key": "pages/costco/45a60fd27ca57070/20261213T213656287Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T21:36:56.287312Z",
+ "elapsed_ms": 2985,
+ "billed": false
+}

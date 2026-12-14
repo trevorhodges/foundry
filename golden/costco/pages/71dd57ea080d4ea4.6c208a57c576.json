@@ -1,0 +1,26 @@
+{
+ "fetch_id": "e6cc4e5836624e36ac1ebd91e85c9775",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/harstine-leather-chair/100695172",
+ "url_key": "71dd57ea080d4ea4",
+ "final_url": "https://www.costco.com/p/-/harstine-leather-chair/100695172",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "6c208a57c5767cd2263dcd0d657c1cf91dbc14df0c8150877c355cb97d39bdde",
+ "bytes": 3849928,
+ "object_key": "pages/costco/71dd57ea080d4ea4/20261213T182112188Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T18:21:12.188459Z",
+ "elapsed_ms": 3004,
+ "billed": false
+}

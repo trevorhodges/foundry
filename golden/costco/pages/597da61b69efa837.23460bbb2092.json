@@ -1,0 +1,26 @@
+{
+ "fetch_id": "f3bd8c66d5c54addae226ba341835773",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/st-louis-7-piece-woven-dining-set/100410215",
+ "url_key": "597da61b69efa837",
+ "final_url": "https://www.costco.com/p/-/st-louis-7-piece-woven-dining-set/100410215",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "23460bbb2092bdeb6cbfffc98dc06078345c7464142ee00209f99907d3b5522f",
+ "bytes": 3519728,
+ "object_key": "pages/costco/597da61b69efa837/20261213T103120441Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T10:31:20.441741Z",
+ "elapsed_ms": 2962,
+ "billed": false
+}

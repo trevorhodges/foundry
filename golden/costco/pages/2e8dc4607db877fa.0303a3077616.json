@@ -1,0 +1,26 @@
+{
+ "fetch_id": "acf63b3d2b344ec3a46e891a770a7330",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/timmons-leather-power-reclining-loveseat-with-power-headrest/100514228",
+ "url_key": "2e8dc4607db877fa",
+ "final_url": "https://www.costco.com/p/-/timmons-leather-power-reclining-loveseat-with-power-headrest/100514228",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "0303a307761655c132a231d0a811890dcecf2da6a35228ecf1bf2ede004caa89",
+ "bytes": 3363403,
+ "object_key": "pages/costco/2e8dc4607db877fa/20261213T133239470Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T13:32:39.470799Z",
+ "elapsed_ms": 2949,
+ "billed": false
+}

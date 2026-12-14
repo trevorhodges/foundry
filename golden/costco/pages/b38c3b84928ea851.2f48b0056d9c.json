@@ -1,0 +1,26 @@
+{
+ "fetch_id": "02567f1b79794a54802a3b111194df89",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/north-haven-adjustable-height-desk/100705811",
+ "url_key": "b38c3b84928ea851",
+ "final_url": "https://www.costco.com/p/-/north-haven-adjustable-height-desk/100705811",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "2f48b0056d9c69d9352acb6cf2986718347b48b4b9968172b83338856bb3b4c8",
+ "bytes": 3350844,
+ "object_key": "pages/costco/b38c3b84928ea851/20261213T185603806Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T18:56:03.806795Z",
+ "elapsed_ms": 3275,
+ "billed": false
+}

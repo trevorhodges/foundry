@@ -1,0 +1,26 @@
+{
+ "fetch_id": "0ff5f9991a4f42c1a4abe1524ebf19a7",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/orion-full-wall-bed-with-2-shelving-units-with-drawers/100713155",
+ "url_key": "776fe009cd94ca95",
+ "final_url": "https://www.costco.com/p/-/orion-full-wall-bed-with-2-shelving-units-with-drawers/100713155",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "b6df0b8aee2aec14277b29ff66879cac07644d8da078265651e3925dd40b6c7a",
+ "bytes": 3386158,
+ "object_key": "pages/costco/776fe009cd94ca95/20261213T192015199Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T19:20:15.199169Z",
+ "elapsed_ms": 5076,
+ "billed": false
+}

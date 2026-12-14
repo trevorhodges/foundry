@@ -1,0 +1,26 @@
+{
+ "fetch_id": "7cf3fe62047742b39ab57c51dc37ac9f",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/ofm-mid-back-mesh-task-chair/100458356",
+ "url_key": "1fb8f4c623fc962a",
+ "final_url": "https://www.costco.com/p/-/ofm-mid-back-mesh-task-chair/100458356",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "e9ec0df82e0440b6a507f7b0a5222f631355f44ccc6b503642c9cf94c06c6059",
+ "bytes": 3291444,
+ "object_key": "pages/costco/1fb8f4c623fc962a/20261213T113222204Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T11:32:22.204238Z",
+ "elapsed_ms": 2928,
+ "billed": false
+}
