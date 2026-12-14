@@ -20,6 +20,7 @@ make build                       # .venv (python3.11), foundry installed editabl
 make test | lint | format        # tests need no network, services or bronze
 make extract VENDOR=costco       # bronze pages -> silver/extracted/costco/
 make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
+make eval VENDOR=costco STEP=extract   # score a step against the golden set
 .venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
 .venv/bin/python -m foundry golden-select --vendor costco [--seed N]   # draw from silver
 .venv/bin/python -m foundry golden-pin --vendor costco                 # copy pages out of bronze
@@ -27,6 +28,7 @@ make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
 .venv/bin/python -m foundry golden-status --vendor costco   # settled answers per field
 .venv/bin/python -m foundry golden-check --vendor costco    # unsettled answers; valid Products
 .venv/bin/python -m foundry golden-review --vendor costco   # review page on 127.0.0.1:8765
+.venv/bin/python -m foundry eval --vendor costco --step extract --misses [--save-baseline]
 ```
 
 Golden drafting calls the Anthropic and OpenAI APIs (`ANTHROPIC_API_KEY`,
@@ -52,6 +54,7 @@ version, so re-runs cost nothing until the prompt or schema changes.
 | `foundry/golden_answers.py` | Golden answer format: per field a value, status (`draft`, `agreed`, `disputed`, `verified`, `unknown`) and every proposal with its quote |
 | `foundry/golden_draft.py` | Model drafting: two models from different companies propose each field; agreement settles, a disagreement goes to review. Quotes are looked up in the page as an advisory flag |
 | `foundry/golden_review.py`, `foundry/golden_product.py` | The review page; golden answers as a validated schema 3 `Product` |
+| `foundry/harness.py`, `golden/<vendor>/scores/` | The evaluation harness: a step's answers (golden field names) scored as correct, wrong, missed or invented; per-step baselines of right answers, which `make test` holds |
 | `tests/fixtures/<vendor>/` | Real bronze pages (gzipped) with their fetch records, headers removed |
 
 ## Rules
@@ -77,6 +80,9 @@ version, so re-runs cost nothing until the prompt or schema changes.
   tokens).
 - **Human answers win.** A `verified` or `unknown` golden answer is never
   changed by a re-draft; only the review page's reset undoes it.
+- **Scores only go up.** `make test` fails if a step loses an answer its
+  baseline had right. Save a new baseline (`eval --save-baseline`) only when a
+  run is at least as good, and commit it with the change.
 - Don't fetch from vendor sites. If bronze lacks something, file an `ING-` item
   for Furnace.
 

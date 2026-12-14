@@ -4,7 +4,7 @@ PYTHON := .venv/bin/python
 RUFF := $(firstword $(wildcard ../.tools/bin/ruff) $(shell command -v ruff 2>/dev/null))
 VENDOR ?= costco
 
-.PHONY: help build rebuild up down clean test lint format extract report
+.PHONY: help build rebuild up down clean test lint format extract report eval
 
 help:
 	@echo "make build                     - create .venv and install foundry (editable)"
@@ -45,3 +45,7 @@ extract: build
 
 report: build
 	$(PYTHON) -m foundry report --vendor $(VENDOR) $(ARGS)
+
+STEP ?= extract
+eval: build
+	$(PYTHON) -m foundry eval --vendor $(VENDOR) --step $(STEP) $(ARGS)

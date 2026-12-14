@@ -53,6 +53,14 @@ def main(argv: list[str] | None = None) -> int:
     gc = sub.add_parser("golden-check", help="unsettled answers; valid Products")
     gc.add_argument("--vendor", required=True)
 
+    ev = sub.add_parser("eval", help="score a step against the golden set")
+    ev.add_argument("--vendor", required=True)
+    ev.add_argument("--step", default="extract")
+    ev.add_argument("--misses", action="store_true", help="list every miss")
+    ev.add_argument(
+        "--save-baseline", action="store_true", help="record this run as the baseline"
+    )
+
     gr = sub.add_parser("golden-review", help="review page on localhost")
     gr.add_argument("--vendor", required=True)
     gr.add_argument("--port", type=int, default=8765)
@@ -82,7 +90,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"silver: {store.root / 'extracted' / parser.vendor}")
         return 1 if run.failed else 0
 
-    if args.command.startswith("golden"):
+    if args.command.startswith("golden") or args.command == "eval":
         return _golden(args, store, parser.version)
 
     extracts = list(store.iter_extracted(parser.vendor, parser.version))
@@ -118,6 +126,8 @@ def _golden(args, store: SilverStore, parser_version: str) -> int:
         return 0
     if args.command == "golden-draft":
         return _golden_draft(args, folder, selection)
+    if args.command == "eval":
+        return _eval(args, folder)
     if args.command == "golden-check":
         return _golden_check(args.vendor, folder)
     if args.command == "golden-status":
@@ -159,6 +169,35 @@ def _golden_draft(args, folder, selection_path) -> int:
     )
     print(f"drafted {len(products)} products")
     return _golden_status(folder)
+
+
+def _eval(args, folder) -> int:
+    import json
+
+    from foundry import golden, harness
+    from foundry.golden_answers import AnswerStore
+
+    records = golden.pinned_records(args.vendor, folder / "pages")
+    score = harness.evaluate(args.step, AnswerStore(folder / "products").all(), records)
+    print(score.table())
+    if args.misses:
+        for m in sorted(score.misses, key=lambda m: (m.field, m.outcome, m.title)):
+            print(
+                f"  {m.field:15} {m.outcome:8} {m.title[:45]:45} "
+                f"expected={json.dumps(m.expected)[:60]} got={json.dumps(m.got)[:60]}"
+            )
+    path = harness.baseline_path(folder, args.step)
+    if args.save_baseline:
+        harness.save_baseline(score, path)
+        print(f"baseline saved: {path}")
+        return 0
+    if path.exists():
+        lost = score.regressions(json.loads(path.read_text()))
+        print(f"regressions against the baseline: {len(lost)}")
+        for line in lost:
+            print("  lost", line)
+        return 1 if lost else 0
+    return 0
 
 
 def _golden_check(vendor: str, folder) -> int:
