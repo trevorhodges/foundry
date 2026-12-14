@@ -10,8 +10,9 @@ Design and binding rules:
 root repo. Starting guide: [docs/development/foundry-agent-guide.md](../docs/development/foundry-agent-guide.md).
 Open work: the `ingestion` initiative in [docs/backlog.toml](../docs/backlog.toml).
 
-Status: Extract works for Costco (local mode). Normalize, Enrich and Publish
-are not built yet.
+Status: Extract works for Costco (local mode). Normalize classifies and maps
+Costco records to schema 3 Products, scored by the harness; it doesn't write
+silver products yet. Enrich and Publish are not built yet.
 
 ## Commands
 
@@ -20,7 +21,7 @@ make build                       # .venv (python3.11), foundry installed editabl
 make test | lint | format        # tests need no network, services or bronze
 make extract VENDOR=costco       # bronze pages -> silver/extracted/costco/
 make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
-make eval VENDOR=costco STEP=extract   # score a step against the golden set
+make eval VENDOR=costco STEP=extract   # score a step against the golden set (or STEP=normalize)
 .venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
 .venv/bin/python -m foundry golden-select --vendor costco [--seed N]   # draw from silver
 .venv/bin/python -m foundry golden-pin --vendor costco                 # copy pages out of bronze
@@ -54,6 +55,9 @@ version, so re-runs cost nothing until the prompt or schema changes.
 | `foundry/golden_answers.py` | Golden answer format: per field a value, status (`draft`, `agreed`, `disputed`, `verified`, `unknown`) and every proposal with its quote |
 | `foundry/golden_draft.py` | Model drafting: two models from different companies propose each field; agreement settles, a disagreement goes to review. Quotes are looked up in the page as an advisory flag |
 | `foundry/golden_review.py`, `foundry/golden_product.py` | The review page; golden answers as a validated schema 3 `Product` |
+| `foundry/normalize/__init__.py` | `normalize()`: scope decision, the fields read with certainty, a validated Product; `build_product` (also used for golden products) |
+| `foundry/normalize/costco.py` | Costco's reviewed category map (scope, type, rooms; the title picks among a category's allowed types) and its spec-row measurements and colours |
+| `foundry/normalize/common.py` | Measurements in inches and pounds, types named in titles, colour variants |
 | `foundry/harness.py`, `golden/<vendor>/scores/` | The evaluation harness: a step's answers (golden field names) scored as correct, wrong, missed or invented; per-step baselines of right answers, which `make test` holds |
 | `tests/fixtures/<vendor>/` | Real bronze pages (gzipped) with their fetch records, headers removed |
 
@@ -80,6 +84,9 @@ version, so re-runs cost nothing until the prompt or schema changes.
   tokens).
 - **Human answers win.** A `verified` or `unknown` golden answer is never
   changed by a re-draft; only the review page's reset undoes it.
+- **Normalize leaves a field empty rather than guess.** An empty field is
+  "missed" and Enrich can fill it; a guess can be "invented", and the tests fail
+  on any invented answer. Free-text dimensions are Enrich's.
 - **Scores only go up.** `make test` fails if a step loses an answer its
   baseline had right. Save a new baseline (`eval --save-baseline`) only when a
   run is at least as good, and commit it with the change.

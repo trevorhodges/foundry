@@ -178,7 +178,13 @@ def _eval(args, folder) -> int:
     from foundry.golden_answers import AnswerStore
 
     records = golden.pinned_records(args.vendor, folder / "pages")
-    score = harness.evaluate(args.step, AnswerStore(folder / "products").all(), records)
+    fetched = {
+        p.name.split(".")[0]: json.loads(p.read_text())["started_at"]
+        for p in (folder / "pages").glob("*.json")
+    }
+    score = harness.evaluate(
+        args.step, AnswerStore(folder / "products").all(), records, fetched
+    )
     print(score.table())
     if args.misses:
         for m in sorted(score.misses, key=lambda m: (m.field, m.outcome, m.title)):

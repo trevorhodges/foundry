@@ -16,69 +16,12 @@ from typing import Any
 from foundry.golden_answers import FIELDS, SCORED, GoldenProduct
 from foundry.records import VendorRecord
 
-SITE_NAMES = {"costco": "Costco", "westelm": "West Elm", "potterybarn": "Pottery Barn"}
-
 
 def to_product(golden: GoldenProduct, record: VendorRecord, fetched_at: str) -> dict:
-    from furnish_common.ids import product_id
-    from furnish_common.product_models import Product
+    from foundry.normalize import build_product
 
-    a = {k: v.value for k, v in golden.answers.items()}
-    pid = product_id(golden.vendor, record.item_number or "")
-    images: list[dict[str, Any]] = []
-    for image in record.images:
-        images.append(
-            {
-                "url": f"images/{golden.vendor}/{pid}/image_{len(images)}.jpg",
-                "sourceUrl": image.url,
-                "position": image.position,
-                "width": image.width,
-                "height": image.height,
-            }
-        )
-    dims = {k: a.get(f"{k}_in") for k in ("width", "depth", "height")}
-    offer = record.offer
-    product = {
-        "id": pid,
-        "vendorSku": record.item_number,
-        "name": a.get("name") or record.title,
-        "description": record.description_text or record.hidden_description_text or "",
-        "url": record.url,
-        "brand": a.get("brand"),
-        "collection": a.get("collection"),
-        "price": {
-            "amount": a.get("price") or 0,
-            "currency": (offer.currency if offer else None) or "USD",
-            "originalAmount": a.get("original_price"),
-        },
-        # Stock is a fact about the fetch's location; unknown counts as in stock
-        "stock": {"inStock": (offer.availability if offer else None) != "OutOfStock"},
-        "images": images,
-        "variants": [
-            {"name": v["name"], "family": v["family"]}
-            for v in a.get("colour_variants") or []
-        ],
-        "furnitureType": a.get("furniture_type"),
-        "rooms": a.get("rooms") or [],
-        "specifications": {
-            "dimensions": dims if any(v is not None for v in dims.values()) else None,
-            "weight": a.get("weight_lb"),
-        },
-        "reviews": (
-            {
-                "averageRating": float(record.rating),
-                "reviewCount": record.rating_count or 0,
-            }
-            if record.rating
-            else None
-        ),
-        "source": {
-            "vendorName": golden.vendor,
-            "siteName": SITE_NAMES.get(golden.vendor),
-        },
-        "metadata": {"scrapedAt": fetched_at, "scraperVersion": "foundry-golden"},
-    }
-    return Product.model_validate(product).model_dump(mode="json", exclude_none=True)
+    values = {k: v.value for k, v in golden.answers.items()}
+    return build_product(golden.vendor, record, values, fetched_at, "foundry-golden")
 
 
 @dataclass

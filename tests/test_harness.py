@@ -3,6 +3,7 @@ pinned golden pages, which must not lose an answer the baseline had right."""
 
 import json
 
+import pytest
 from foundry.config import golden_root
 from foundry.golden_answers import Answer, AnswerStore, GoldenProduct
 
@@ -78,9 +79,24 @@ def test_product_answers_read_a_schema_3_product():
     assert harness.product_answers(None) is None
 
 
-def test_extract_keeps_its_golden_score():
+@pytest.fixture(scope="module")
+def costco_golden():
     folder = golden_root() / "costco"
     records = golden.pinned_records("costco", folder / "pages")
-    score = harness.evaluate("extract", AnswerStore(folder / "products").all(), records)
-    baseline = json.loads(harness.baseline_path(folder, "extract").read_text())
+    return folder, records, AnswerStore(folder / "products").all()
+
+
+@pytest.mark.parametrize("step", sorted(harness.STEPS))
+def test_steps_keep_their_golden_scores(costco_golden, step):
+    folder, records, goldens = costco_golden
+    score = harness.evaluate(step, goldens, records)
+    baseline = json.loads(harness.baseline_path(folder, step).read_text())
     assert score.regressions(baseline) == []
+    assert score.problems == {}
+
+
+def test_normalize_invents_nothing_on_the_golden_set(costco_golden):
+    """The pipeline's rule: leave a field empty rather than guess."""
+    _, records, goldens = costco_golden
+    score = harness.evaluate("normalize", goldens, records)
+    assert [m for m in score.misses if m.outcome == "invented"] == []

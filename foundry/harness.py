@@ -63,6 +63,7 @@ class Score:
     by_field: dict[str, Counter] = field(default_factory=dict)
     misses: list[Miss] = field(default_factory=list)
     correct: dict[str, list[str]] = field(default_factory=dict)  # field -> url_keys
+    problems: dict[str, list[str]] = field(default_factory=dict)  # url_key -> why
 
     def add(self, golden: GoldenProduct, answers: Optional[Answers]) -> None:
         self.products += 1
@@ -104,6 +105,8 @@ class Score:
             total = sum(counts.values())
             row = "  ".join(f"{counts.get(o, 0):>8}" for o in OUTCOMES)
             lines.append(f"  {name:16} {counts['correct'] / total:>8.1%}  {row}")
+        for key, problems in self.problems.items():
+            lines.append(f"  not a valid Product: {key} {'; '.join(problems)}")
         return "\n".join(lines)
 
     def baseline(self) -> dict:
@@ -170,8 +173,20 @@ def product_answers(product: Optional[dict]) -> Optional[Answers]:
     }
 
 
-STEPS: dict[str, Callable[[VendorRecord], Optional[Answers]]] = {
-    "extract": extract_answers,
+def normalize_answers(record: VendorRecord, fetched_at: str) -> Answers:
+    """Normalize's fields: what it read with certainty; empty where it can't."""
+    from foundry.normalize import normalize
+
+    result = normalize("costco", record, fetched_at)
+    answers = dict(result.fields)
+    if result.problems:
+        answers["_problems"] = result.problems
+    return answers
+
+
+STEPS: dict[str, Callable[[VendorRecord, str], Optional[Answers]]] = {
+    "extract": lambda record, fetched_at: extract_answers(record),
+    "normalize": normalize_answers,
 }
 
 
@@ -179,11 +194,16 @@ def evaluate(
     step: str,
     goldens: list[GoldenProduct],
     records: dict[str, VendorRecord],
+    fetched: Optional[dict[str, str]] = None,
 ) -> Score:
     run = STEPS[step]
     score = Score(step)
     for golden in sorted(goldens, key=lambda g: g.url_key):
-        score.add(golden, run(records[golden.url_key]))
+        when = (fetched or {}).get(golden.url_key, "1970-01-01T00:00:00+00:00")
+        answers = run(records[golden.url_key], when)
+        if answers and answers.get("_problems"):
+            score.problems[golden.url_key] = answers.pop("_problems")
+        score.add(golden, answers)
     return score
 
 
