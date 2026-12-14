@@ -16,7 +16,7 @@ from foundry.normalize.common import colour_variants, pounds, types_in
 from foundry.normalize.costco import Category, Decision, _c
 from foundry.records import VendorRecord
 
-VERSION = "wsgc-normalize-1"
+VERSION = "wsgc-normalize-2"
 
 ANY = "*"  # the title names the type, any furniture type
 LIVING, BED, DINING, OFFICE = "living-room", "bedroom", "dining", "home-office"
@@ -36,8 +36,8 @@ CATEGORIES: dict[str, Category] = {
     "Build Your Own Sectionals": _c("sectional", LIVING),
     "Coffee Tables": _c("coffee-table", LIVING),
     "End & Side Tables": _c("side-table", LIVING),
-    "Console & Sofa Tables": _c("console-table", LIVING),
-    "Console Tables": _c("console-table", LIVING),
+    "Console & Sofa Tables": _c("console-table", LIVING, also=("sideboard",)),
+    "Console Tables": _c("console-table", LIVING, also=("sideboard",)),
     "Ottomans & Stools": _c("ottoman", LIVING, also=("bench",)),
     "Ottomans": _c("ottoman", LIVING),
     "Ottomans, Stools & Poufs": _c("ottoman", LIVING),
@@ -56,7 +56,7 @@ CATEGORIES: dict[str, Category] = {
     # Dining
     "Dining Chairs": _c("dining-chair", DINING),
     "Upholstered Dining Chairs": _c("dining-chair", DINING),
-    "Dining Tables": _c("dining-table", DINING),
+    "Dining Tables": _c("dining-table", DINING, also=("bar-table",)),
     "Dining Benches & Banquettes": _c("bench", DINING),
     "Bar & Counter Stools": _c("bar-stool", DINING),
     "Bar & Kitchen Furniture": _c(None, DINING, also=(ANY,), title_decides=True),
@@ -66,7 +66,7 @@ CATEGORIES: dict[str, Category] = {
     "Kitchen Islands": _c("kitchen-island", DINING),
     # Bedroom
     "Beds": _c("bed", BED, also=("daybed", "bunk-bed")),
-    "Beds & Headboards": _c("bed", BED),
+    "Beds & Headboards": _c("bed", BED, also=("daybed", "bunk-bed")),
     "Headboards": _c("bed", BED),
     "Dressers": _c("dresser", BED),
     "Dressers & Armoires": _c("dresser", BED, also=("wardrobe",)),
@@ -95,10 +95,10 @@ CATEGORIES: dict[str, Category] = {
     "Kids Beds": _c("bed", KIDS, also=("bunk-bed", "daybed")),
     "Kids Headboards": _c("bed", KIDS),
     "Bunk Beds & Lofts": _c("bunk-bed", KIDS),
-    "Trundles": _c("bed", KIDS),
-    "Kids Bookcases": _c("bookcase", KIDS),
+    "Trundles": _c("bed", KIDS, also=("daybed",)),
+    "Kids Bookcases": _c("bookcase", KIDS, also=("cabinet",)),
     "Kids Desks & Desk Chairs": _c("desk", KIDS, also=("office-chair",)),
-    "Kids Dressers": _c("dresser", KIDS),
+    "Kids Dressers": _c("dresser", KIDS, also=("wardrobe",)),
     "Changing Tables": _c("dresser", KIDS),
     "Kids Nightstands": _c("nightstand", KIDS),
     "Nursery Chairs & Ottomans": _c("accent-chair", KIDS, also=("ottoman", "recliner")),
@@ -120,22 +120,26 @@ CATEGORIES: dict[str, Category] = {
     "Outdoor Chairs & Chaise Lounges": _c(
         "outdoor-lounge-chair",
         OUT,
-        also=("chaise-lounge", "adirondack-chair", "ottoman"),
+        also=("chaise-lounge", "adirondack-chair", "ottoman", "outdoor-sofa"),
     ),
     "Outdoor Chairs & Chaises": _c(
         "outdoor-lounge-chair",
         OUT,
-        also=("chaise-lounge", "adirondack-chair", "ottoman"),
+        also=("chaise-lounge", "adirondack-chair", "ottoman", "outdoor-sofa"),
     ),
-    "Outdoor Coffee Tables": _c("coffee-table", OUT),
-    "Outdoor Coffee & Console Tables": _c("coffee-table", OUT, also=("console-table",)),
+    "Outdoor Coffee Tables": _c("outdoor-side-table", OUT),
+    "Outdoor Coffee & Console Tables": _c("outdoor-side-table", OUT),
     "Outdoor Side Tables": _c("outdoor-side-table", OUT),
     "Outdoor Dining Chairs & Benches": _c(
         "outdoor-dining-chair", OUT, also=("outdoor-bench",)
     ),
     "Outdoor Dining Tables": _c("outdoor-dining-table", OUT),
-    "Outdoor Bar Stools & Tables": _c("bar-stool", OUT, also=("bar-table",)),
-    "Outdoor Bars & Bar Stools": _c("bar-stool", OUT, also=("bar-table", "cabinet")),
+    "Outdoor Bar Stools & Tables": _c(
+        "outdoor-dining-chair", OUT, also=("outdoor-dining-table",)
+    ),
+    "Outdoor Bars & Bar Stools": _c(
+        "outdoor-dining-chair", OUT, also=("outdoor-dining-table", "cabinet")
+    ),
     "Patio Dining Sets": _c("patio-dining-set", OUT),
     "Get The Look: Outdoor Dining Sets": _c("patio-dining-set", OUT),
     "Patio Lounge Sets": _c("patio-seating-set", OUT),
@@ -160,6 +164,7 @@ CATEGORIES: dict[str, Category] = {
 # Where the same leaf name means something else in another department
 PATHS: dict[tuple[str, str], Category] = {
     ("Kids Furniture", "Vanities"): _c("vanity-table", KIDS),
+    ("Outdoor", "Build Your Own Sectionals"): _c("outdoor-sofa", OUT),
 }
 
 # Departments that are never furniture (unless a mapped leaf says otherwise)
@@ -169,7 +174,18 @@ OUTSIDE = {
     "Toys & Playroom", "Bath", "Outdoor", "Offices",
 }  # fmt: skip
 
-ROOM_OF_TYPE = {"outdoor": OUT}
+# In the Outdoor department a title's indoor type is its outdoor kind, as the
+# vocabulary's aliases have it ("Outdoor Coffee Table" is an outdoor-side-table)
+OUTDOOR_KIND = {
+    "sofa": "outdoor-sofa", "sectional": "outdoor-sofa", "loveseat": "outdoor-sofa",
+    "daybed": "outdoor-sofa", "accent-chair": "outdoor-lounge-chair",
+    "recliner": "outdoor-lounge-chair", "dining-chair": "outdoor-dining-chair",
+    "bar-stool": "outdoor-dining-chair", "dining-table": "outdoor-dining-table",
+    "bar-table": "outdoor-dining-table", "coffee-table": "outdoor-side-table",
+    "side-table": "outdoor-side-table", "bench": "outdoor-bench",
+    "dining-set": "patio-dining-set", "living-room-set": "patio-seating-set",
+}  # fmt: skip
+SET_TYPES = {"patio-dining-set", "patio-seating-set", "bedroom-set", "dining-set"}
 
 
 def item_sku(record: VendorRecord) -> str:
@@ -195,6 +211,10 @@ def classify(record: VendorRecord) -> Decision:
         t for t in category.also if t != ANY
     ]
     named = types_in(record.title or "")
+    if path[0] == "Outdoor" or category.rooms == (OUT,):
+        named = list(dict.fromkeys(OUTDOOR_KIND.get(t, t) for t in named))
+    if category.type in SET_TYPES:
+        named = []  # "Table & Chairs Set": the set, whatever pieces it names
     if ANY not in category.also:
         named = [t for t in named if t in allowed]
     if category.title_decides and not named:

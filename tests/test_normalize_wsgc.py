@@ -59,6 +59,20 @@ def test_outdoor_types_are_outdoor_rooms():
     assert (d.furniture_type, d.rooms) == ("outdoor-dining-table", ["outdoor"])
 
 
+def test_outdoor_titles_name_the_outdoor_kind_and_sets_stay_sets():
+    def kind(path, title):
+        return wsgc.classify(record(path, title)).furniture_type
+
+    dining = ["Outdoor", "Outdoor Dining Chairs & Benches"]
+    assert kind(dining, 'Collings Outdoor Dining Bench (71")') == "outdoor-bench"
+    tables = ["Outdoor", "Outdoor Coffee Tables"]
+    assert kind(tables, "Emmerson Outdoor Coffee Table") == "outdoor-side-table"
+    sets = ["Outdoor", "Patio Dining Sets"]
+    assert kind(sets, "Portside Dining Table & Porto Chairs Set") == "patio-dining-set"
+    byo = ["Outdoor", "Build Your Own Sectionals"]
+    assert kind(byo, "Huntington Outdoor Sectional Components") == "outdoor-sofa"
+
+
 def test_measurements_from_the_overall_row():
     def dims(value):
         return wsgc.measurements(record([], specs=[Spec(name="Overall", value=value)]))[
