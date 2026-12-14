@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Edison Nightstand",
      "evidence": "Edison Nightstand",
      "evidence_found": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Edison Nightstand",
      "evidence": "Edison Nightstand",
      "evidence_found": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Imagio Home",
      "evidence": "Imagio Home",
      "evidence_found": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Imagio Home",
-     "evidence": "Brand field: Imagio Home",
+     "evidence": "Imagio Home",
      "evidence_found": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Edison",
      "evidence": "Edison Nightstand",
      "evidence_found": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Edison",
-     "evidence": "Edison Nightstand",
+     "evidence": "Edison",
      "evidence_found": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "nightstand",
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "nightstand",
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 449.99,
      "evidence": "449.99 USD",
      "evidence_found": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 449.99,
      "evidence": "449.99 USD",
      "evidence_found": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 26.0,
-     "evidence": "W x L x H: 26 in. x 17 in. x 28 in.",
+     "evidence": "26 in. x 17 in. x 28 in.",
      "evidence_found": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 26.0,
      "evidence": "26 in. x 17 in. x 28 in.",
      "evidence_found": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 17.0,
-     "evidence": "W x L x H: 26 in. x 17 in. x 28 in.",
+     "evidence": "26 in. x 17 in. x 28 in.",
      "evidence_found": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 17.0,
      "evidence": "26 in. x 17 in. x 28 in.",
      "evidence_found": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 28.0,
-     "evidence": "W x L x H: 26 in. x 17 in. x 28 in.",
+     "evidence": "26 in. x 17 in. x 28 in.",
      "evidence_found": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 28.0,
      "evidence": "26 in. x 17 in. x 28 in.",
      "evidence_found": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -219,11 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -234,16 +234,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 59.4,
-     "evidence": "Nightstand - Overall Weight: 59.4 lb.",
+     "evidence": "Overall Weight: 59.4 lb.",
      "evidence_found": true,
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 59.4,
      "evidence": "Nightstand - Overall Weight: 59.4 lb.",
      "evidence_found": true,
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ]
   },
@@ -264,7 +264,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "The spec rows give 26 x 17 x 28 in and 59.4 lb, but the description says 26\"W x 17\"D x 26 1/2\"H and 'Item Weight: 54'. I used the spec values. 'Edison' is treated as the collection name."
+     "reasoning": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -274,7 +274,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "The specifications give a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
+     "reasoning": "The specifications list a height of 28 inches and weight of 59.4 lb, while the description gives 26.5 inches and an item weight of 54. The structured specifications are used here."
     }
    ],
    "verified_by": "review",

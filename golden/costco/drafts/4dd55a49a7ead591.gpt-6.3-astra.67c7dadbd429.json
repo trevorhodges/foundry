@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2022,
+  "output_tokens": 246
+ },
+ "answer": {
+  "notes": "The shower bench is seating furniture despite being listed under bathroom accessories.",
+  "in_scope": true,
+  "name": "Jade Cast Stone Bench with Handles",
+  "brand": "Jade Bath",
+  "collection": "Designer Series",
+  "furniture_type": "bench",
+  "rooms": [
+   "bathroom"
+  ],
+  "price": 134.99,
+  "original_price": null,
+  "width_in": 15.75,
+  "depth_in": 11.81,
+  "height_in": 16.93,
+  "measured_piece": null,
+  "weight_lb": 8.16,
+  "colour_variants": [
+   {
+    "name": "Matte White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Jade Cast Stone Bench with Handles"
+   },
+   {
+    "field": "brand",
+    "quote": "Jade Bath"
+   },
+   {
+    "field": "collection",
+    "quote": "Designer Series"
+   },
+   {
+    "field": "price",
+    "quote": "134.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "15.75\"L"
+   },
+   {
+    "field": "depth_in",
+    "quote": "11.81\"W"
+   },
+   {
+    "field": "height_in",
+    "quote": "16.93\"H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "8.16 lbs"
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 828,
+  "output_tokens": 186,
+  "cache_read_input_tokens": 3558
+ },
+ "answer": {
+  "notes": "Clothing (women's loungewear), not furniture; out of scope.",
+  "in_scope": false,
+  "name": "Max and Mia Ladies' Lounge Set",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": null,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Max and Mia Ladies' Lounge Set"
+   }
+  ]
+ }
+}

@@ -137,7 +137,10 @@ Fields:
   selected variant decides: a bed sold together with other furniture
   (nightstands, dressers, storage or shelving units) is a bedroom-set; a page
   where the selected variant is one piece gets that piece's type. Null if out
-  of scope or nothing fits.
+  of scope or nothing fits. A media console (tv-stand) is one the record says
+  has cable cutouts, pass-through holes or cord management; a console without
+  them is a sideboard, even when it is called a TV console or a TV can sit on
+  it.
 - rooms: the vocabulary rooms it is meant for, usually one or two; at least
   one for anything in scope (outdoor furniture is "outdoor").
 - price: the current price shown for the selected variant, as a number.

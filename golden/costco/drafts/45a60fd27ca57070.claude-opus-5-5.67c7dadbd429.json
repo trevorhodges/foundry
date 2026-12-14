@@ -1,0 +1,33 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 655,
+  "output_tokens": 201,
+  "cache_read_input_tokens": 3558
+ },
+ "answer": {
+  "notes": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty.",
+  "in_scope": false,
+  "name": "Insta-Bed Queen Whispair Airbed",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": null,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Insta-Bed Queen Whispair Airbed"
+   }
+  ]
+ }
+}

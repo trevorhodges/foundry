@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -31,7 +31,7 @@
      "value": "Conner King Storage Bed",
      "evidence": "Conner King Storage Bed",
      "evidence_found": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -50,12 +50,12 @@
      "value": "Northridge Home",
      "evidence": "Northridge Home",
      "evidence_found": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Northridge Home",
-     "evidence": "Brand field: Northridge Home",
+     "evidence": "Northridge Home",
      "evidence_found": true
     }
    ]
@@ -69,7 +69,7 @@
      "value": "Conner",
      "evidence": "the Conner Collection",
      "evidence_found": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -86,7 +86,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -105,7 +105,7 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -124,12 +124,12 @@
      "value": 849.99,
      "evidence": "849.99 USD",
      "evidence_found": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 849.99,
-     "evidence": "Price: 849.99 USD",
+     "evidence": "849.99 USD",
      "evidence_found": true
     }
    ]
@@ -139,7 +139,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra"
@@ -155,7 +155,7 @@
      "value": 84.2,
      "evidence": "84.2\" W",
      "evidence_found": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -174,7 +174,7 @@
      "value": 90.4,
      "evidence": "90.4\" D",
      "evidence_found": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -193,7 +193,7 @@
      "value": 61.9,
      "evidence": "61.9\" H",
      "evidence_found": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
@@ -208,7 +208,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra"
@@ -224,12 +224,12 @@
      "value": 356.2,
      "evidence": "Weight: 356.2lbs.",
      "evidence_found": true,
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 356.2,
-     "evidence": "Weight: 356.2lbs.",
+     "evidence": "356.2lbs.",
      "evidence_found": true
     }
    ]
@@ -251,7 +251,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Single king storage bed. Colour is taken from the Color spec row 'Brown'; the description also mentions a 'rich walnut finish'."
+     "reasoning": "Single king bed; colour taken from the Color spec row (Brown), though the description calls it a rich walnut finish. Dimensions are labelled W and D, so they are kept as stated."
     },
     {
      "source": "gpt-6.3-astra",

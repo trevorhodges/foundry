@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 899,
+  "output_tokens": 828,
+  "cache_read_input_tokens": 3558
+ },
+ "answer": {
+  "notes": "The spec row gives 26 x 17 x 28 in and 59.4 lb, but the description gives 26\"W x 17\"D x 26 1/2\"H and an item weight of 54 (no unit). I used the spec row values. 'Edison' is taken as the collection name from the title.",
+  "in_scope": true,
+  "name": "Edison Nightstand",
+  "brand": "Imagio Home",
+  "collection": "Edison",
+  "furniture_type": "nightstand",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 449.99,
+  "original_price": null,
+  "width_in": 26.0,
+  "depth_in": 17.0,
+  "height_in": 28.0,
+  "measured_piece": null,
+  "weight_lb": 59.4,
+  "colour_variants": [
+   {
+    "name": "Washed Sand",
+    "family": "beige"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Edison Nightstand"
+   },
+   {
+    "field": "brand",
+    "quote": "Imagio Home"
+   },
+   {
+    "field": "collection",
+    "quote": "Edison Nightstand"
+   },
+   {
+    "field": "price",
+    "quote": "449.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "26 in. x 17 in. x 28 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "26 in. x 17 in. x 28 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "26 in. x 17 in. x 28 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Overall Weight: 59.4 lb."
+   }
+  ]
+ }
+}

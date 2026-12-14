@@ -1,0 +1,67 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2191,
+  "output_tokens": 329
+ },
+ "answer": {
+  "notes": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant.",
+  "in_scope": true,
+  "name": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
+  "brand": "Thomasville",
+  "collection": "Tisdale",
+  "furniture_type": "sectional",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 1849.99,
+  "original_price": null,
+  "width_in": 142.52,
+  "depth_in": 71.26,
+  "height_in": 36.73,
+  "measured_piece": "sectional",
+  "weight_lb": 375.89,
+  "colour_variants": [
+   {
+    "name": "Beige",
+    "family": "beige"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Thomasville"
+   },
+   {
+    "field": "collection",
+    "quote": "Tisdale"
+   },
+   {
+    "field": "price",
+    "quote": "1849.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "142.52 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "71.26 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "36.73 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Overall Sectional Weight: 375.89 lb"
+   }
+  ]
+ }
+}

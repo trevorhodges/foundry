@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Caramia Kids Emily Staircase Bunk Bed and Chest",
      "evidence": "Caramia Kids Emily Staircase Bunk Bed and Chest",
      "evidence_found": true,
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Caramia Kids Emily Staircase Bunk Bed and Chest",
      "evidence": "Caramia Kids Emily Staircase Bunk Bed and Chest",
      "evidence_found": true,
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -65,14 +65,14 @@
      "value": "Emily",
      "evidence": "Emily Staircase Bunk Bed",
      "evidence_found": true,
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Emily",
-     "evidence": "Emily Bunk Beds with Stairs",
+     "evidence": "The Emily Bunk Beds with Stairs",
      "evidence_found": true,
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -105,7 +105,7 @@
       "kids-room",
       "bedroom"
      ],
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
@@ -113,7 +113,7 @@
       "kids-room",
       "bedroom"
      ],
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -126,14 +126,14 @@
      "value": 1699.99,
      "evidence": "1699.99 USD",
      "evidence_found": true,
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1699.99,
      "evidence": "1699.99 USD",
      "evidence_found": true,
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -142,11 +142,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -159,14 +159,14 @@
      "value": 94.44,
      "evidence": "L 94.44”",
      "evidence_found": true,
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 94.44,
      "evidence": "L 94.44”",
      "evidence_found": true,
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -179,14 +179,14 @@
      "value": 56.4,
      "evidence": "W 56.4”",
      "evidence_found": true,
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 56.4,
      "evidence": "W 56.4”",
      "evidence_found": true,
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -199,14 +199,14 @@
      "value": 66.53,
      "evidence": "H 66.53”",
      "evidence_found": true,
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 66.53,
      "evidence": "H 66.53”",
      "evidence_found": true,
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -217,12 +217,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bunk bed",
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bunk bed",
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -235,14 +235,14 @@
      "value": 338.0,
      "evidence": "Weight: 338 lbs",
      "evidence_found": true,
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 338.0,
      "evidence": "Weight: 338 lbs",
      "evidence_found": true,
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   },
@@ -263,7 +263,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Bunk bed sold with a 4-drawer chest, so typed as bedroom-set and measured on the bunk bed. Its L x W dimensions were mapped to width and depth. The collection 'Emily' is read from the title."
+     "reasoning": "A bunk bed sold with a 4-drawer chest is classed as a bedroom-set. Dimensions and weight are for the assembled bunk bed with stairs and bookshelves. The longer horizontal measurement (L 94.44) is used as width."
     },
     {
      "source": "gpt-6.3-astra",
@@ -273,7 +273,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "The selected variant includes both the bunk bed and a four-drawer chest. Dimensions and weight refer to the assembled bunk bed with stairs, bookshelves and storage drawers."
+     "reasoning": "The brand field is blank. Dimensions and weight are for the assembled bunk bed with stairs, bookshelves and storage drawers, excluding the separate chest."
     }
    ]
   }

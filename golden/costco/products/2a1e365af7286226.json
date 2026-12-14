@@ -14,11 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": true
+     "value": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -31,13 +32,14 @@
      "value": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
      "evidence": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
      "evidence_found": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
      "evidence": "Tresanti Reddington TV Console with Classic Flame Electric Fireplace",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -50,13 +52,14 @@
      "value": "Tresanti",
      "evidence": "Brand field: Tresanti",
      "evidence_found": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tresanti",
      "evidence": "Brand field: Tresanti",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -69,13 +72,14 @@
      "value": "Reddington",
      "evidence": "Tresanti Reddington TV Console",
      "evidence_found": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Reddington",
      "evidence": "Reddington",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -86,11 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "tv-stand",
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": "tv-stand"
+     "value": "tv-stand",
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -105,13 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
-     ]
+     ],
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -124,13 +130,14 @@
      "value": 849.99,
      "evidence": "849.99 USD",
      "evidence_found": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 849.99,
      "evidence": "849.99 USD",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -139,10 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -155,13 +163,14 @@
      "value": 68.0,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 68.0,
      "evidence": "68\"W",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -174,13 +183,14 @@
      "value": 19.0,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 19.0,
      "evidence": "19\"D",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -193,13 +203,14 @@
      "value": 36.38,
      "evidence": "68 in. x 19 in. x 36.38 in.",
      "evidence_found": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 36.38,
      "evidence": "36.38\"H",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -208,10 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -224,13 +236,14 @@
      "value": 198.0,
      "evidence": "Weight: 198 lb",
      "evidence_found": true,
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 198.0,
      "evidence": "Weight: 198 lb",
-     "evidence_found": true
+     "evidence_found": true,
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   },
@@ -251,7 +264,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Collection 'Reddington' is inferred from the product title as the series name. The colour is read from the description's finish statement, 'Weathered Gray finish with Antique Black hardware'; the hardware colour is excluded."
+     "reasoning": "TV-stand type and the Weathered Gray colour rest on description text hidden in the page's markup (pass-through cutouts for cords; 'Weathered Gray finish'). The fireplace insert does not take it out of scope as furniture."
     },
     {
      "source": "gpt-6.3-astra",
@@ -260,7 +273,8 @@
        "name": "Weathered Gray",
        "family": "gray"
       }
-     ]
+     ],
+     "reasoning": "The console has pass-through cutouts for cord management, qualifying it as a tv-stand. Antique Black describes the hardware, not a separate colour option."
     }
    ]
   }

@@ -1,0 +1,69 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1364,
+  "output_tokens": 657,
+  "cache_read_input_tokens": 3558
+ },
+ "answer": {
+  "notes": "Centurion treated as the product line name. Dimensions are taken from the spec row (W 28.5, L 27.2, H 45.7). The description gives a depth of 27.25 in and a height range up to 49.4 in.",
+  "in_scope": true,
+  "name": "DPS Centurion Gaming Chair with Adjustable Headrest",
+  "brand": "DPS",
+  "collection": "Centurion",
+  "furniture_type": "gaming-chair",
+  "rooms": [
+   "game-room",
+   "home-office"
+  ],
+  "price": 149.99,
+  "original_price": null,
+  "width_in": 28.5,
+  "depth_in": 27.2,
+  "height_in": 45.7,
+  "measured_piece": null,
+  "weight_lb": 48.72,
+  "colour_variants": [
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "DPS Centurion Gaming Chair with Adjustable Headrest"
+   },
+   {
+    "field": "brand",
+    "quote": "DPS"
+   },
+   {
+    "field": "collection",
+    "quote": "DPS Centurion Gaming Chair"
+   },
+   {
+    "field": "price",
+    "quote": "149.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "28.5 in. x 27.2 in. x 45.7 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "28.5 in. x 27.2 in. x 45.7 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "28.5 in. x 27.2 in. x 45.7 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Chair - Weight: 48.72 lb"
+   }
+  ]
+ }
+}

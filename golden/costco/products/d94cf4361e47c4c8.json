@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Barcalounger Columbia Leather Power Glider Recliner with Power Headrest",
      "evidence": "Barcalounger Columbia Leather Power Glider Recliner with Power Headrest",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Barcalounger Columbia Leather Power Glider Recliner with Power Headrest",
      "evidence": "Barcalounger Columbia Leather Power Glider Recliner with Power Headrest",
      "evidence_found": true,
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "BarcaLounger",
-     "evidence": "Brand field: BarcaLounger",
+     "evidence": "BarcaLounger",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "BarcaLounger",
-     "evidence": "BarcaLounger",
+     "evidence": "Brand field: BarcaLounger",
      "evidence_found": true,
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Columbia",
      "evidence": "Barcalounger Columbia Leather",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Columbia",
      "evidence": "Columbia",
      "evidence_found": true,
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "recliner",
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "recliner",
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -128,16 +128,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 799.99,
-     "evidence": "Price: 799.99 USD",
+     "evidence": "799.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 799.99,
-     "evidence": "799.99 USD",
+     "evidence": "Price: 799.99 USD",
      "evidence_found": true,
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 40.9,
-     "evidence": "W x L x H: 40.9 in.",
+     "evidence": "40.9 in. x 35.9 in. x 40.4 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 40.9,
-     "evidence": "40.9 in.",
+     "evidence": "W x L x H: 40.9 in. x 35.9 in. x 40.4 in.",
      "evidence_found": true,
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 35.9,
-     "evidence": "40.9 in. x 35.9 in.",
+     "evidence": "40.9 in. x 35.9 in. x 40.4 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 35.9,
-     "evidence": "35.9 in.",
+     "evidence": "W x L x H: 40.9 in. x 35.9 in. x 40.4 in.",
      "evidence_found": true,
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 40.4,
-     "evidence": "35.9 in. x 40.4 in.",
+     "evidence": "40.9 in. x 35.9 in. x 40.4 in.",
      "evidence_found": true,
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 40.4,
-     "evidence": "40.4 in.",
+     "evidence": "W x L x H: 40.9 in. x 35.9 in. x 40.4 in.",
      "evidence_found": true,
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -219,11 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -232,11 +232,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   },
@@ -265,7 +265,7 @@
        "family": "cream"
       }
      ],
-     "reasoning": "Dimensions are given as W x L x H; L (35.9 in.) is taken as depth. Collection 'Columbia' is inferred from the title."
+     "reasoning": "Dimensions read from 'W x L x H' with W as width and L as depth. Only a 250 lb weight capacity is given, not the chair's weight, so weight_lb is null."
     },
     {
      "source": "gpt-6.3-astra",
@@ -279,7 +279,7 @@
        "family": "cream"
       }
      ],
-     "reasoning": "The stated 250 lb is the chair's weight capacity, not its own weight."
+     "reasoning": "The 250 lb specification is the chair's weight capacity, not its weight. No product weight is stated."
     }
    ]
   }

@@ -198,7 +198,10 @@ def _eval(args, folder) -> int:
         print(f"baseline saved: {path}")
         return 0
     if path.exists():
-        lost = score.regressions(json.loads(path.read_text()))
+        base = json.loads(path.read_text())
+        for line in score.unscored(base):
+            print("  no longer settled in the golden set:", line)
+        lost = score.regressions(base)
         print(f"regressions against the baseline: {len(lost)}")
         for line in lost:
             print("  lost", line)

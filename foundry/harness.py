@@ -64,6 +64,7 @@ class Score:
     misses: list[Miss] = field(default_factory=list)
     correct: dict[str, list[str]] = field(default_factory=dict)  # field -> url_keys
     problems: dict[str, list[str]] = field(default_factory=dict)  # url_key -> why
+    scored: dict[str, set[str]] = field(default_factory=dict)  # field -> url_keys
 
     def add(self, golden: GoldenProduct, answers: Optional[Answers]) -> None:
         self.products += 1
@@ -77,6 +78,7 @@ class Score:
             if name not in expected or name not in answers:
                 continue
             result = outcome(name, expected[name], answers[name])
+            self.scored.setdefault(name, set()).add(golden.url_key)
             self.by_field.setdefault(name, Counter())[result] += 1
             if result == "correct":
                 self.correct.setdefault(name, []).append(golden.url_key)
@@ -116,12 +118,23 @@ class Score:
         }
 
     def regressions(self, baseline: dict) -> list[str]:
-        """Answers the baseline had right that this run doesn't."""
+        """Answers the baseline had right that this run scores and gets wrong.
+        An answer the golden set no longer settles (disputed again) isn't one."""
         lost = []
         for name, keys in baseline.get("correct", {}).items():
             now = set(self.correct.get(name, []))
-            lost += [f"{name} {k}" for k in keys if k not in now]
+            scored = self.scored.get(name, set())
+            lost += [f"{name} {k}" for k in keys if k in scored and k not in now]
         return lost
+
+    def unscored(self, baseline: dict) -> list[str]:
+        """Baseline answers the golden set no longer settles: review them."""
+        return [
+            f"{name} {k}"
+            for name, keys in baseline.get("correct", {}).items()
+            for k in keys
+            if k not in self.scored.get(name, set())
+        ]
 
 
 # --- Steps' answers -------------------------------------------------------------

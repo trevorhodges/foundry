@@ -1,0 +1,68 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 2032,
+  "output_tokens": 770,
+  "cache_read_input_tokens": 3558
+ },
+ "answer": {
+  "notes": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection.",
+  "in_scope": true,
+  "name": "Woodston Fabric Power Reclining Sectional with Power Headrests",
+  "brand": "Abbyson Home",
+  "collection": "Woodston",
+  "furniture_type": "sectional",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 1999.99,
+  "original_price": null,
+  "width_in": 131.0,
+  "depth_in": 118.0,
+  "height_in": 31.0,
+  "measured_piece": null,
+  "weight_lb": 500.0,
+  "colour_variants": [
+   {
+    "name": "Gray",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Woodston Fabric Power Reclining Sectional with Power Headrests"
+   },
+   {
+    "field": "brand",
+    "quote": "Abbyson Home"
+   },
+   {
+    "field": "collection",
+    "quote": "Woodston"
+   },
+   {
+    "field": "price",
+    "quote": "1999.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "131 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "118 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "31 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Sofa Weight: 500 lb"
+   }
+  ]
+ }
+}

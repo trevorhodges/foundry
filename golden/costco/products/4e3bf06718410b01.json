@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Camden 5-Piece Cal King Bedroom Set",
      "evidence": "Camden 5-Piece Cal King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Camden 5-Piece Cal King Bedroom Set",
      "evidence": "Camden 5-Piece Cal King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Domus Vita Design",
-     "evidence": "Brand field: Domus Vita Design",
+     "evidence": "Domus Vita Design",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Domus Vita Design",
      "evidence": "Domus Vita Design",
      "evidence_found": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Camden",
      "evidence": "the Camden collection",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Camden",
      "evidence": "the Camden collection",
      "evidence_found": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 2199.99,
      "evidence": "2199.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2199.99,
      "evidence": "2199.99 USD",
      "evidence_found": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 91.54,
      "evidence": "91.54\" L",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 91.54,
      "evidence": "91.54\" L",
      "evidence_found": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 74.61,
      "evidence": "74.61\" W",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 74.61,
      "evidence": "74.61\" W",
      "evidence_found": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -203,14 +203,14 @@
      "value": 52.6,
      "evidence": "52.60\" H",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 52.6,
      "evidence": "52.60\" H",
      "evidence_found": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 152.12,
      "evidence": "Weight: 152.12 lbs",
      "evidence_found": true,
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 152.12,
      "evidence": "Weight: 152.12 lbs",
      "evidence_found": true,
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Dimensions are for the Cal King bed, given as L x W x H. Per the rule, the longer horizontal measurement (91.54\" L) is width_in and 74.61\" W is depth_in. No reduced price is shown. Colour is from the Color spec (Brown); the description calls the finish tobacco."
+     "reasoning": "Dimensions are for the Cal King bed: L 91.54 is the longer horizontal measurement, so it is width_in, and W 74.61 is depth_in. The colour comes from the Color spec row (Brown); the description calls the finish 'tobacco'."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The bed dimensions are stated as L x W x H, so the longer horizontal measurement is recorded as width. The brown finish is described as tobacco."
+     "reasoning": "The bed dimensions are listed as L x W x H, so the longer horizontal measurement is recorded as width. The specified colour is Brown, with a tobacco finish."
     }
    ]
   }

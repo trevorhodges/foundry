@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Norah Bedroom Collection in White",
      "evidence": "Norah Bedroom Collection in White",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Norah Bedroom Collection in White",
      "evidence": "Norah Bedroom Collection in White",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Springhill Designs",
      "evidence": "Springhill Designs",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Springhill Designs",
      "evidence": "Springhill Designs",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Norah",
-     "evidence": "The Norah Bedroom Collection",
+     "evidence": "Norah Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Norah",
      "evidence": "Norah Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 4399.99,
      "evidence": "4399.99 USD",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 4399.99,
      "evidence": "4399.99 USD",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 65.0,
      "evidence": "Queen Bed: 65\" W",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 65.0,
      "evidence": "Queen Bed: 65\" W",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 88.0,
      "evidence": "88\" D",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 88.0,
      "evidence": "88\" D",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 58.0,
-     "evidence": "58\" H; Weight: 274 lbs.",
+     "evidence": "58\" H",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 58.0,
      "evidence": "58\" H",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 274.0,
      "evidence": "Weight: 274 lbs.",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 274.0,
      "evidence": "Weight: 274 lbs.",
      "evidence_found": true,
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Selected variant is the 5-piece Queen set; dimensions and weight are taken from the Queen Bed line. The spec-row dresser dimensions conflict with the description's dresser dimensions but are not used."
+     "reasoning": "Selected variant is the 5-piece Queen set (bed, 2 nightstands, dresser, mirror), so dimensions are for the Queen bed. Collection 'Norah' is named in the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "The selected variant is the 5-piece Queen bedroom set. Dimensions and weight refer to the Queen bed."
+     "reasoning": "The selected variant is the 5-piece Queen set. Dimensions and weight are for the Queen bed only."
     }
    ]
   }

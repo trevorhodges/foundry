@@ -1,0 +1,63 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2362,
+  "output_tokens": 252
+ },
+ "answer": {
+  "notes": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top.",
+  "in_scope": true,
+  "name": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
+  "brand": "NewAge",
+  "collection": "Pro 3.0 Series",
+  "furniture_type": "cabinet",
+  "rooms": [
+   "garage"
+  ],
+  "price": 5999.99,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Black",
+    "family": "black"
+   },
+   {
+    "name": "White",
+    "family": "white"
+   },
+   {
+    "name": "Red",
+    "family": "red"
+   },
+   {
+    "name": "Gray",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: NewAge"
+   },
+   {
+    "field": "collection",
+    "quote": "Pro 3.0 Series"
+   },
+   {
+    "field": "price",
+    "quote": "5999.99 USD"
+   }
+  ]
+ }
+}

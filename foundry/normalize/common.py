@@ -85,6 +85,23 @@ def types_in(text: str) -> list[str]:
     return found
 
 
+# --- Media consoles ------------------------------------------------------------
+
+_CUTOUTS = re.compile(
+    r"\b(?:cord|cable|wire|wiring)s?\s+management\b"
+    r"|\bpass[- ]?through\s+(?:holes?|cutouts?)"
+    r"|\b(?:cord|cable|wire|wiring)s?\s+(?:holes?|cutouts?|ports?)\b"
+    r"|\bholes?\s+for\s+(?:wiring|wires|cords|cables)\b",
+    re.I,
+)
+
+
+def has_cable_cutouts(texts: Iterable[str]) -> bool:
+    """Whether the page says the piece has cable cutouts or cord management: what
+    makes a console a media console. Decorative cutouts don't count."""
+    return any(_CUTOUTS.search(t or "") for t in texts)
+
+
 # --- Colours ----------------------------------------------------------------------
 
 

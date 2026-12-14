@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -32,7 +32,7 @@
      "value": "Serenity Bedroom Collection",
      "evidence": "Serenity Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -50,9 +50,9 @@
     {
      "source": "claude-opus-5-5",
      "value": "Springhill Designs",
-     "evidence": "Springhill Designs",
+     "evidence": "Brand field: Springhill Designs",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -70,9 +70,9 @@
     {
      "source": "claude-opus-5-5",
      "value": "Serenity",
-     "evidence": "Serenity Bedroom Collection",
+     "evidence": "the Serenity collection",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -90,7 +90,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -110,7 +110,7 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -130,7 +130,7 @@
      "value": 949.99,
      "evidence": "949.99 USD",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -150,7 +150,7 @@
      "value": 1249.99,
      "evidence": "was 1249.99",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -170,7 +170,7 @@
      "value": 64.0,
      "evidence": "Queen Bed: 64\" W",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -188,9 +188,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 87.0,
-     "evidence": "87\" D x 60\" H; Weight: 172 lbs.",
+     "evidence": "87\" D",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -208,9 +208,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 60.0,
-     "evidence": "60\" H; Weight: 172 lbs.",
+     "evidence": "60\" H",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -227,8 +227,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "value": "bed",
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -247,7 +246,7 @@
      "value": 172.0,
      "evidence": "Weight: 172 lbs.",
      "evidence_found": true,
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",
@@ -275,7 +274,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Selected variant is the Queen bed only, so it is typed as a bed and measured from the Queen Bed row. The 949.99 price is assumed to apply to that selected variant. The finish is described as 'Patina', but the Color spec row says Brown."
+     "reasoning": "Selected variant is the Queen Bed Only, so it is typed as a bed with Queen bed dimensions. The $949.99 sale and $1249.99 was-price are assumed to apply to the selected variant. Colour comes from the Color spec row ('Brown'); the description calls the finish Patina."
     },
     {
      "source": "gpt-6.3-astra",

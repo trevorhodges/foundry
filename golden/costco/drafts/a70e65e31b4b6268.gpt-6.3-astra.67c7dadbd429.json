@@ -1,0 +1,27 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2133,
+  "output_tokens": 151
+ },
+ "answer": {
+  "notes": "This is a decorative miniature picnic table centerpiece, not functional furniture.",
+  "in_scope": false,
+  "name": "",
+  "brand": null,
+  "collection": null,
+  "furniture_type": null,
+  "rooms": [],
+  "price": null,
+  "original_price": null,
+  "width_in": null,
+  "depth_in": null,
+  "height_in": null,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": []
+ }
+}

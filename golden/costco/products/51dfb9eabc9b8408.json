@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Tresanti Riley TV Console",
      "evidence": "Tresanti Riley TV Console",
      "evidence_found": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tresanti Riley TV Console",
      "evidence": "Tresanti Riley TV Console",
      "evidence_found": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Tresanti",
      "evidence": "Tresanti",
      "evidence_found": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tresanti",
      "evidence": "Brand field: Tresanti",
      "evidence_found": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Riley",
      "evidence": "Riley TV Console",
      "evidence_found": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Riley",
      "evidence": "Riley",
      "evidence_found": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "tv-stand",
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "tv-stand",
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 399.99,
      "evidence": "399.99 USD",
      "evidence_found": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 399.99,
      "evidence": "399.99 USD",
      "evidence_found": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 72.0,
      "evidence": "72 in. x 17.38 in. x 35.8 in.",
      "evidence_found": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 72.0,
      "evidence": "72 in. x 17.38 in. x 35.8 in.",
      "evidence_found": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 17.38,
      "evidence": "72 in. x 17.38 in. x 35.8 in.",
      "evidence_found": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 17.38,
      "evidence": "72 in. x 17.38 in. x 35.8 in.",
      "evidence_found": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -203,14 +203,14 @@
      "value": 35.8,
      "evidence": "72 in. x 17.38 in. x 35.8 in.",
      "evidence_found": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 35.8,
      "evidence": "72 in. x 17.38 in. x 35.8 in.",
      "evidence_found": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -219,11 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -236,14 +236,14 @@
      "value": 182.6,
      "evidence": "Media Console - Weight: 182.6 lb.",
      "evidence_found": true,
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 182.6,
      "evidence": "Media Console - Weight: 182.6 lb.",
      "evidence_found": true,
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   },
@@ -264,7 +264,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Height conflicts: the spec row says 35.8 in., while the hidden description says 35.38. I used the spec row. 'Riley' is taken as the collection name from the title. The colour comes from the description's 'Auburn ash finish'."
+     "reasoning": "Height conflicts: the spec row says 35.8 in., but the hidden description says 35.38. I used the spec row. Classed as a tv-stand because the description mentions pass-through holes for cords. 'Riley' is taken as the collection name from the title."
     },
     {
      "source": "gpt-6.3-astra",
@@ -274,7 +274,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The specifications list the height as 35.8 inches, while the hidden description gives 35.38 inches. The specification value is used."
+     "reasoning": "The specifications list a height of 35.8 inches, while the hidden description says 35.38 inches. The specifications value is used."
     }
    ]
   }

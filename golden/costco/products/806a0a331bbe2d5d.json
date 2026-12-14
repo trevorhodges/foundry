@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
      "evidence": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
      "evidence_found": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
      "evidence": "Thomasville Tisdale Modular Sectional 6-piece Beige with Storage Ottoman",
      "evidence_found": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Thomasville",
-     "evidence": "Thomasville",
+     "evidence": "Brand field: Thomasville",
      "evidence_found": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Thomasville",
      "evidence": "Brand field: Thomasville",
      "evidence_found": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Tisdale",
      "evidence": "Thomasville Tisdale Modular Sectional",
      "evidence_found": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tisdale",
      "evidence": "Tisdale",
      "evidence_found": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "sectional",
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "sectional",
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -128,16 +128,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 1849.99,
-     "evidence": "1849.99 USD",
+     "evidence": "Price: 1849.99 USD",
      "evidence_found": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1849.99,
      "evidence": "1849.99 USD",
      "evidence_found": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 142.52,
-     "evidence": "142.52 in.",
+     "evidence": "71.26 in. x 142.52 in. x 36.73 in.",
      "evidence_found": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 142.52,
      "evidence": "142.52 in.",
      "evidence_found": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 71.26,
-     "evidence": "71.26 in.",
+     "evidence": "71.26 in. x 142.52 in. x 36.73 in.",
      "evidence_found": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 71.26,
      "evidence": "71.26 in.",
      "evidence_found": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 36.73,
-     "evidence": "36.73 in.",
+     "evidence": "71.26 in. x 142.52 in. x 36.73 in.",
      "evidence_found": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 36.73,
      "evidence": "36.73 in.",
      "evidence_found": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "sectional",
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "sectional",
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 375.89,
      "evidence": "Overall Sectional Weight: 375.89 lb",
      "evidence_found": true,
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 375.89,
      "evidence": "Overall Sectional Weight: 375.89 lb",
      "evidence_found": true,
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "The 6-piece set includes a storage ottoman, so it is typed as a sectional. The overall sectional dimensions are given as W x L (71.26 x 142.52), so the longer value is used as width_in. The weight is the overall sectional weight."
+     "reasoning": "Sectional sold with a storage ottoman; typed as sectional with the sectional measured. The record labels the sectional 'W x L x H: 71.26 x 142.52 x 36.73', so the longer 142.52 is width and 71.26 is depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "The overall sectional dimensions and weight are used rather than those of the ottoman. Beige is the only listed colour choice; the hidden attribute “Beige & Cream” does not establish a separate variant."
+     "reasoning": "The dimensions and weight are for the overall sectional, not the separately listed ottoman. Beige is the only colour offered in the selected variant."
     }
    ]
   }

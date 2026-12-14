@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Cowlitz 72\" Accent Console",
      "evidence": "Cowlitz 72\" Accent Console",
      "evidence_found": true,
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Cowlitz 72\" Accent Console",
      "evidence": "Cowlitz 72\" Accent Console",
      "evidence_found": true,
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Bayside Furnishings",
-     "evidence": "Bayside Furnishings",
+     "evidence": "Brand field: Bayside Furnishings",
      "evidence_found": true,
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Bayside Furnishings",
      "evidence": "Bayside Furnishings",
      "evidence_found": true,
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Cowlitz",
-     "evidence": "Cowlitz",
+     "evidence": "Cowlitz 72\" Accent Console",
      "evidence_found": true,
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Cowlitz",
      "evidence": "Cowlitz",
      "evidence_found": true,
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "tv-stand",
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "tv-stand",
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
      ],
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -128,16 +128,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 499.99,
-     "evidence": "499.99 USD",
+     "evidence": "Price: 499.99 USD",
      "evidence_found": true,
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 499.99,
      "evidence": "499.99 USD",
      "evidence_found": true,
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 72.0,
-     "evidence": "72\" W",
+     "evidence": "72\" W x 20.7” D x 36.2\" H",
      "evidence_found": true,
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 72.0,
      "evidence": "72\" W",
      "evidence_found": true,
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 20.7,
-     "evidence": "20.7” D",
+     "evidence": "72\" W x 20.7” D x 36.2\" H",
      "evidence_found": true,
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 20.7,
      "evidence": "20.7” D",
      "evidence_found": true,
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 36.2,
-     "evidence": "36.2\" H",
+     "evidence": "72\" W x 20.7” D x 36.2\" H",
      "evidence_found": true,
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 36.2,
      "evidence": "36.2\" H",
      "evidence_found": true,
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -219,11 +219,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -232,11 +232,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   },
@@ -247,12 +247,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Sold as an accent console that also serves as a media console for TVs up to 82\", so typed as tv-stand. 'Cowlitz' is taken as the series name. No colour or finish name is stated, so colour_variants is empty."
+     "reasoning": "Treated 'Cowlitz' as the collection name. Typed as tv-stand because the record states cable/cord management clips and cleats. No colour is named in the record, so colour_variants is empty."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [],
-     "reasoning": "Classified as a TV stand because the specifications identify it as a media console and the features explicitly support TVs up to 82 inches. No finish colour or weight is stated."
+     "reasoning": "Cord management clips and cleats establish this as a media console. The finish colour and product weight are not stated."
     }
    ]
   }

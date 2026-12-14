@@ -14,12 +14,11 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "value": true
     }
    ]
   },
@@ -32,14 +31,13 @@
      "value": "Woodston Fabric Power Reclining Sectional with Power Headrests",
      "evidence": "Woodston Fabric Power Reclining Sectional with Power Headrests",
      "evidence_found": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Woodston Fabric Power Reclining Sectional with Power Headrests",
      "evidence": "Woodston Fabric Power Reclining Sectional with Power Headrests",
-     "evidence_found": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "evidence_found": true
     }
    ]
   },
@@ -52,14 +50,13 @@
      "value": "Abbyson Home",
      "evidence": "Abbyson Home",
      "evidence_found": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Abbyson Home",
-     "evidence": "Brand field: Abbyson Home",
-     "evidence_found": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "evidence": "Abbyson Home",
+     "evidence_found": true
     }
    ]
   },
@@ -70,16 +67,15 @@
     {
      "source": "claude-opus-5-5",
      "value": "Woodston",
-     "evidence": "Woodston Fabric Power Reclining Sectional",
+     "evidence": "Woodston",
      "evidence_found": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Woodston",
-     "evidence": "The Woodston features",
-     "evidence_found": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "evidence": "Woodston",
+     "evidence_found": true
     }
    ]
   },
@@ -90,12 +86,11 @@
     {
      "source": "claude-opus-5-5",
      "value": "sectional",
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": "sectional",
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "value": "sectional"
     }
    ]
   },
@@ -110,14 +105,13 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "living-room"
-     ],
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     ]
     }
    ]
   },
@@ -130,14 +124,13 @@
      "value": 1999.99,
      "evidence": "1999.99 USD",
      "evidence_found": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1999.99,
-     "evidence": "Price: 1999.99 USD",
-     "evidence_found": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "evidence": "1999.99 USD",
+     "evidence_found": true
     }
    ]
   },
@@ -146,11 +139,10 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
-     "source": "gpt-6.3-astra",
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "source": "gpt-6.3-astra"
     }
    ]
   },
@@ -161,16 +153,15 @@
     {
      "source": "claude-opus-5-5",
      "value": 131.0,
-     "evidence": "131 in. x 118 in. x 31 in.",
+     "evidence": "131 in.",
      "evidence_found": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 131.0,
      "evidence": "131” W",
-     "evidence_found": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "evidence_found": true
     }
    ]
   },
@@ -181,16 +172,15 @@
     {
      "source": "claude-opus-5-5",
      "value": 118.0,
-     "evidence": "131 in. x 118 in. x 31 in.",
+     "evidence": "118 in.",
      "evidence_found": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 118.0,
      "evidence": "118” L",
-     "evidence_found": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "evidence_found": true
     }
    ]
   },
@@ -201,16 +191,15 @@
     {
      "source": "claude-opus-5-5",
      "value": 31.0,
-     "evidence": "131 in. x 118 in. x 31 in.",
+     "evidence": "31 in.",
      "evidence_found": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 31.0,
      "evidence": "31” H",
-     "evidence_found": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "evidence_found": true
     }
    ]
   },
@@ -219,11 +208,10 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
-     "source": "gpt-6.3-astra",
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "source": "gpt-6.3-astra"
     }
    ]
   },
@@ -236,14 +224,13 @@
      "value": 500.0,
      "evidence": "Sofa Weight: 500 lb",
      "evidence_found": true,
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 500.0,
-     "evidence": "Sofa Weight: 500 lb",
-     "evidence_found": true,
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     "evidence": "Weight: 500 lbs.",
+     "evidence_found": true
     }
    ]
   },
@@ -264,7 +251,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Sectional sold as one 6-piece unit, so measured_piece is null. The record gives 131 in x 118 in; the longer is taken as width. Collection 'Woodston' is inferred from the product name and the description's mention of 'the entire collection'."
+     "reasoning": "Sectional dimensions are given as W x L x H 131 x 118 x 31 in., so the longer 131 in. is width and 118 in. is depth. Collection 'Woodston' is inferred from the product name and the description's reference to the collection."
     },
     {
      "source": "gpt-6.3-astra",
@@ -273,8 +260,7 @@
        "name": "Gray",
        "family": "gray"
       }
-     ],
-     "reasoning": "The six pieces form a single sectional, so the dimensions and weight are for the assembled sectional."
+     ]
     }
    ]
   }

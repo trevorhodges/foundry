@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Bayside Furnishings Wood Foosball Table",
      "evidence": "Bayside Furnishings Wood Foosball Table",
      "evidence_found": true,
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Bayside Furnishings Wood Foosball Table",
      "evidence": "Bayside Furnishings Wood Foosball Table",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Whalen",
-     "evidence": "Brand: Whalen",
+     "evidence": "Brand field: Whalen",
      "evidence_found": true,
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Whalen",
      "evidence": "Brand field: Whalen",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -68,11 +68,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "game-table",
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "game-table",
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "game-room"
      ],
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "game-room"
      ],
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -121,16 +121,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 599.99,
-     "evidence": "599.99 USD",
+     "evidence": "Price: 599.99 USD",
      "evidence_found": true,
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 599.99,
      "evidence": "599.99 USD",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 58.0,
      "evidence": "58\"L",
      "evidence_found": true,
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 58.0,
      "evidence": "58\"L x 30.7\"W x 37\"H",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 30.7,
      "evidence": "30.7\"W",
      "evidence_found": true,
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 30.7,
      "evidence": "58\"L x 30.7\"W x 37\"H",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 37.0,
      "evidence": "37\"H",
      "evidence_found": true,
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 37.0,
      "evidence": "58\"L x 30.7\"W x 37\"H",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -212,11 +212,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -229,14 +229,14 @@
      "value": 147.4,
      "evidence": "Weight: 147.4 lb",
      "evidence_found": true,
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 147.4,
      "evidence": "Weight: 147.4 lb",
      "evidence_found": true,
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   },
@@ -257,7 +257,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "\"Bayside Furnishings\" in the title reads as a brand or trade name rather than a product series, so collection is left null. The weight comes from the spec row, and the dimensions come from the feature line (58\"L x 30.7\"W x 37\"H)."
+     "reasoning": "Brand taken from Brand field (Whalen) rather than 'Bayside Furnishings' in the title. Collection none named; dimensions from features line 58\"L x 30.7\"W x 37\"H."
     },
     {
      "source": "gpt-6.3-astra",
@@ -267,7 +267,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Bayside Furnishings appears in the title, but the retailer explicitly identifies Whalen as the brand. No distinct collection is stated."
+     "reasoning": "The title uses Bayside Furnishings, but the retailer's Brand field specifies Whalen. No collection is explicitly identified."
     }
    ]
   }

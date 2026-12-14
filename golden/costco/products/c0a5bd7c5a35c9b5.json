@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "NewAge",
      "evidence": "Brand field: NewAge",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "NewAge",
      "evidence": "Brand field: NewAge",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Pro 3.0 Series",
      "evidence": "Pro 3.0 Series",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Pro 3.0 Series",
      "evidence": "Pro 3.0 Series",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ],
    "verified_by": "review",
@@ -92,12 +92,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "cabinet",
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "cabinet",
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -112,14 +112,14 @@
      "value": [
       "garage"
      ],
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "garage"
      ],
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ],
    "verified_by": "review",
@@ -133,16 +133,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 5999.99,
-     "evidence": "Price: 5999.99 USD",
+     "evidence": "5999.99 USD",
      "evidence_found": true,
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 5999.99,
      "evidence": "5999.99 USD",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -151,11 +151,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -164,11 +164,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -177,11 +177,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -190,11 +190,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -203,11 +203,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -216,11 +216,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ]
   },
@@ -265,7 +265,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Garage storage cabinet set (14 pieces); no set type fits, so cabinet is used. No dimensions or weight are stated. Collection is taken as 'Pro 3.0 Series' from the title."
+     "reasoning": "Garage storage cabinet set (in scope as garage storage cabinets); no set type fits, so typed as cabinet. No dimensions or weight are stated. Worktop materials (stainless steel, bamboo) are treated as materials, not colours."
     },
     {
      "source": "gpt-6.3-astra",
@@ -287,7 +287,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "No dimensions or weight are stated for the set or its individual cabinets."
+     "reasoning": "The record provides no dimensions or weight. The four cabinet colours are each available with either a stainless steel or bamboo top."
     }
    ],
    "verified_by": "review",

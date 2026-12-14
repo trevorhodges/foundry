@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Well Universal 9ft Shuffleboard Table",
      "evidence": "Well Universal 9ft Shuffleboard Table",
      "evidence_found": true,
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Well Universal 9ft Shuffleboard Table",
      "evidence": "Well Universal 9ft Shuffleboard Table",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Well Universal",
-     "evidence": "Brand field: Well Universal",
+     "evidence": "Well Universal",
      "evidence_found": true,
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Well Universal",
      "evidence": "Brand field: Well Universal",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -68,11 +68,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "game-table",
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "game-table",
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "game-room"
      ],
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "game-room"
      ],
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 599.99,
      "evidence": "599.99 USD",
      "evidence_found": true,
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 599.99,
-     "evidence": "599.99 USD",
+     "evidence": "Price: 599.99 USD",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -153,17 +153,17 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "value": 24.5,
-     "evidence": "Dimensions - Width: 24.5 in.",
+     "value": 108.0,
+     "evidence": "9ft Shuffleboard Table",
      "evidence_found": true,
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 108.0,
      "evidence": "9ft Shuffleboard Table",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ],
    "verified_by": "review",
@@ -175,14 +175,17 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "value": 24.5,
+     "evidence": "Dimensions - Width: 24.5 in.",
+     "evidence_found": true,
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 24.5,
      "evidence": "Dimensions - Width: 24.5 in.",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ],
    "verified_by": "review",
@@ -197,14 +200,14 @@
      "value": 32.5,
      "evidence": "Dimensions - Height: 32.5 in.",
      "evidence_found": true,
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 32.5,
      "evidence": "Dimensions - Height: 32.5 in.",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -213,11 +216,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -230,14 +233,14 @@
      "value": 240.0,
      "evidence": "Weight: 240 lb.",
      "evidence_found": true,
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 240.0,
      "evidence": "Weight: 240 lb.",
      "evidence_found": true,
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   },
@@ -258,7 +261,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Shuffleboard table treated as a game table. The record labels 24.5 in as width; the nominal 9ft length is not given as an overall dimension, so depth is left null. The walnut colour comes from a feature bullet rather than a spec row."
+     "reasoning": "Shuffleboard is a game table, so it is in scope. The labelled 'Width' of 24.5 in is the short side, so it is used as depth_in. The 9 ft length from the title (108 in) is used as width_in, though it may be the nominal playfield size rather than the overall length."
     },
     {
      "source": "gpt-6.3-astra",
@@ -268,7 +271,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The title's 9ft is treated as the table's length (108 inches), making the stated 24.5-inch width the shorter horizontal dimension."
+     "reasoning": "The title gives the table length as 9ft (108 inches). Following the longer-side rule, this is width_in and the stated 24.5-inch width is depth_in."
     }
    ]
   }

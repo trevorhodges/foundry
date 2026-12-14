@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "North Haven Bedroom Collection",
      "evidence": "North Haven Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "North Haven Bedroom Collection",
      "evidence": "North Haven Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Springhill Designs",
      "evidence": "Springhill Designs",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Springhill Designs",
      "evidence": "Springhill Designs",
      "evidence_found": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -70,16 +70,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "North Haven",
-     "evidence": "North Haven 4-piece Queen Bedroom Set",
+     "evidence": "North Haven",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "North Haven",
      "evidence": "North Haven",
      "evidence_found": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 3499.99,
      "evidence": "3499.99 USD",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 3499.99,
      "evidence": "3499.99 USD",
      "evidence_found": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -163,14 +163,14 @@
      "value": 68.0,
      "evidence": "Queen Bed: 68\" W",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 68.0,
      "evidence": "Queen Bed: 68\" W",
      "evidence_found": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 89.0,
      "evidence": "89\" D",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 89.0,
      "evidence": "89\" D",
      "evidence_found": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -203,14 +203,14 @@
      "value": 60.0,
      "evidence": "60\" H; Weight 315 lbs.",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 60.0,
      "evidence": "60\" H",
      "evidence_found": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 315.0,
      "evidence": "Weight 315 lbs.",
      "evidence_found": true,
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 315.0,
      "evidence": "Weight 315 lbs.",
      "evidence_found": true,
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ]
   },
@@ -267,17 +267,17 @@
        "family": "beige"
       }
      ],
-     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so dimensions are for the Queen bed. The shown price is assumed to apply to the selected variant. The colour comes from the 'Color: Beige' spec row; the description also calls the finish 'Aged Ivory'."
+     "reasoning": "Selected variant is the 4-piece Queen set (bed, 2 nightstands, chest), so the dimensions are for the Queen bed. The colour comes from the Color spec row 'Beige'; the description calls the finish 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       {
-       "name": "Beige",
-       "family": "beige"
+       "name": "Aged Ivory",
+       "family": "cream"
       }
      ],
-     "reasoning": "The displayed colour specification is Beige; the description calls the finish Aged Ivory. Dimensions and weight refer to the selected Queen bed."
+     "reasoning": "The selected variant is the 4-piece Queen set. The specifications list Beige, while the description names the finish Aged Ivory."
     }
    ],
    "verified_by": "review",

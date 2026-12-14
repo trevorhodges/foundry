@@ -14,11 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": false,
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": false
+     "value": false,
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -29,10 +30,11 @@
      "source": "claude-opus-5-5",
      "evidence": "Insta-Bed Queen Whispair Airbed",
      "evidence_found": true,
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -41,10 +43,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -53,10 +56,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -65,10 +69,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -79,11 +84,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": []
+     "value": [],
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -92,10 +98,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -104,10 +111,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -116,10 +124,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -128,10 +137,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -140,10 +150,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -152,10 +163,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -164,10 +176,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   },
@@ -178,11 +191,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Air bed (air mattress) is explicitly out of scope; all other fields left null/empty."
+     "reasoning": "Air bed (airbed/air mattress) is explicitly out of scope, so all other fields are null or empty."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": []
+     "value": [],
+     "reasoning": "Air beds are explicitly out of scope."
     }
    ]
   }

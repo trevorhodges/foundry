@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Dandridge 6-piece Queen Storage Bedroom Set",
      "evidence": "Dandridge 6-piece Queen Storage Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Dandridge 6-piece Queen Storage Bedroom Set",
      "evidence": "Dandridge 6-piece Queen Storage Bedroom Set",
      "evidence_found": true,
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -63,16 +63,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Dandridge",
-     "evidence": "the Dandridge bedroom collection",
+     "evidence": "Dandridge bedroom collection",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Dandridge",
      "evidence": "Dandridge bedroom collection",
      "evidence_found": true,
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 4499.99,
      "evidence": "4499.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 4499.99,
      "evidence": "4499.99 USD",
      "evidence_found": true,
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 64.0,
      "evidence": "64\" W",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 64.0,
-     "evidence": "64\" W",
+     "evidence": "64\" W x 96\" D x 58\" H",
      "evidence_found": true,
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 96.0,
      "evidence": "96\" D",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 96.0,
-     "evidence": "96\" D",
+     "evidence": "64\" W x 96\" D x 58\" H",
      "evidence_found": true,
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 58.0,
      "evidence": "58\" H",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 58.0,
-     "evidence": "58\" H",
+     "evidence": "64\" W x 96\" D x 58\" H",
      "evidence_found": true,
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -214,12 +214,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -232,14 +232,14 @@
      "value": 243.0,
      "evidence": "Weight: 243 lbs.",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 243.0,
      "evidence": "Weight: 243 lbs.",
      "evidence_found": true,
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   },
@@ -260,7 +260,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Dimensions and weight are for the queen bed, as the record states them (64\" W x 96\" D). The colour family for the 'River Rock' finish is a judgement call between gray and brown."
+     "reasoning": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer."
     },
     {
      "source": "gpt-6.3-astra",
@@ -270,7 +270,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "The selected variant and bed description specify Queen despite the King Bedroom Sets breadcrumb. The River Rock finish is classified as gray, though the retailer does not explicitly state its colour family."
+     "reasoning": "The River Rock finish is classified as gray, though the record does not explicitly state its colour family. The selected variant is Queen despite the King Bedroom Sets breadcrumb."
     }
    ]
   }

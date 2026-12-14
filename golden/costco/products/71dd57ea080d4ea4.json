@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -31,7 +31,7 @@
      "value": "Harstine Leather Chair",
      "evidence": "Harstine Leather Chair",
      "evidence_found": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -48,9 +48,9 @@
     {
      "source": "claude-opus-5-5",
      "value": "Simon Li",
-     "evidence": "Brand field: Simon Li",
+     "evidence": "Simon Li",
      "evidence_found": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -69,12 +69,12 @@
      "value": "Harstine",
      "evidence": "Harstine Leather Chair",
      "evidence_found": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Harstine",
-     "evidence": "Harstine",
+     "evidence": "Harstine Leather Chair",
      "evidence_found": true
     }
    ]
@@ -86,7 +86,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "accent-chair",
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -105,7 +105,7 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -124,7 +124,7 @@
      "value": 599.99,
      "evidence": "599.99 USD",
      "evidence_found": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -139,7 +139,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra"
@@ -155,7 +155,7 @@
      "value": 35.0,
      "evidence": "35” W",
      "evidence_found": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -174,7 +174,7 @@
      "value": 33.4,
      "evidence": "33.4” L",
      "evidence_found": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -193,7 +193,7 @@
      "value": 32.0,
      "evidence": "32” H",
      "evidence_found": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -208,7 +208,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra"
@@ -224,7 +224,7 @@
      "value": 51.0,
      "evidence": "Weight: 51 lbs",
      "evidence_found": true,
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",
@@ -251,7 +251,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Collection 'Harstine' is taken from the title's model name; the record never explicitly calls it a collection. L x W given, so the longer 35 in is width and 33.4 in is depth."
+     "reasoning": "Collection 'Harstine' is taken as the product line named in the title; it may just be the product name. The dimensions give L 33.4 and W 35, so width is 35 and depth is 33.4."
     },
     {
      "source": "gpt-6.3-astra",

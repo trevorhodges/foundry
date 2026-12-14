@@ -1,0 +1,71 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2680,
+  "output_tokens": 370
+ },
+ "answer": {
+  "notes": "The bed dimensions are for the closed position; the open bed extends 88.2 inches from the wall. The Gray option is described as Bark Grey in the features.",
+  "in_scope": true,
+  "name": "Orion Full Wall Bed with 2 Shelving Units with Drawers",
+  "brand": "Bestar",
+  "collection": "Orion",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 2299.99,
+  "original_price": null,
+  "width_in": 58.7,
+  "depth_in": 20.3,
+  "height_in": 83.6,
+  "measured_piece": "bed",
+  "weight_lb": 354.0,
+  "colour_variants": [
+   {
+    "name": "Gray",
+    "family": "gray"
+   },
+   {
+    "name": "White",
+    "family": "white"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Orion Full Wall Bed with 2 Shelving Units with Drawers"
+   },
+   {
+    "field": "brand",
+    "quote": "Brand field: Bestar"
+   },
+   {
+    "field": "collection",
+    "quote": "Orion"
+   },
+   {
+    "field": "price",
+    "quote": "Price: 2299.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "Bed Dimensions (Closed): W x L x H: 58.7 in. x 20.3 in. x 83.6 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "Bed Dimensions (Closed): W x L x H: 58.7 in. x 20.3 in. x 83.6 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "Bed Dimensions (Closed): W x L x H: 58.7 in. x 20.3 in. x 83.6 in."
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 354 lbs."
+   }
+  ]
+ }
+}

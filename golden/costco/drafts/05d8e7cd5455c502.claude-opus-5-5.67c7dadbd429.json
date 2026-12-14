@@ -1,0 +1,64 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 1103,
+  "output_tokens": 918,
+  "cache_read_input_tokens": 3558
+ },
+ "answer": {
+  "notes": "Dimensions are taken from the spec row 'W x L x H: 21 in. x 72 in. x 24.2 in.', with the longer 72 in as width. Height 24.2 in is the console alone; it reaches 59.2 in with the TV post. It is classed as a tv-stand because the record mentions cord management cable wheels. The single colour is read from the two-tone finish statement.",
+  "in_scope": true,
+  "name": "Ashlyn 3-in 1 TV Console",
+  "brand": "Whalen",
+  "collection": "Ashlyn",
+  "furniture_type": "tv-stand",
+  "rooms": [
+   "living-room"
+  ],
+  "price": 649.99,
+  "original_price": null,
+  "width_in": 72.0,
+  "depth_in": 21.0,
+  "height_in": 24.2,
+  "measured_piece": null,
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Gray and White",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Ashlyn 3-in 1 TV Console"
+   },
+   {
+    "field": "brand",
+    "quote": "Whalen"
+   },
+   {
+    "field": "collection",
+    "quote": "The Ashlyn 3-in-1 TV Console"
+   },
+   {
+    "field": "price",
+    "quote": "649.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "W x L x H: 21 in. x 72 in. x 24.2 in."
+   },
+   {
+    "field": "depth_in",
+    "quote": "W x L x H: 21 in. x 72 in. x 24.2 in."
+   },
+   {
+    "field": "height_in",
+    "quote": "W x L x H: 21 in. x 72 in. x 24.2 in."
+   }
+  ]
+ }
+}

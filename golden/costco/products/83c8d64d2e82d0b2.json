@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "OVE Decors Carlow Medicine Cabinet",
      "evidence": "OVE Decors Carlow Medicine Cabinet",
      "evidence_found": true,
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "OVE Decors Carlow Medicine Cabinet",
      "evidence": "OVE Decors Carlow Medicine Cabinet",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "OVE Decors",
      "evidence": "OVE Decors",
      "evidence_found": true,
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "OVE Decors",
      "evidence": "Brand field: OVE Decors",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Carlow",
      "evidence": "Carlow Medicine Cabinet",
      "evidence_found": true,
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Carlow",
      "evidence": "Carlow",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bathroom-cabinet",
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bathroom-cabinet",
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bathroom"
      ],
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bathroom"
      ],
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 239.99,
      "evidence": "239.99 USD",
      "evidence_found": true,
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 239.99,
      "evidence": "239.99 USD",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -159,11 +159,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -172,11 +172,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -185,11 +185,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -198,11 +198,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -211,11 +211,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   },
@@ -236,7 +236,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "Medicine cabinet treated as an in-scope bathroom cabinet. 'Carlow' is taken as the collection name from the title. The colour comes from the feature line 'Chrome Finish'. No dimensions or weight are stated."
+     "reasoning": "Medicine cabinet treated as a bathroom-cabinet. No dimensions or weight are stated. The chrome colour comes from the feature line 'Aluminum Cabinet in Chrome Finish'. The One Door and Two Door options are configurations, not colours."
     },
     {
      "source": "gpt-6.3-astra",
@@ -246,7 +246,7 @@
        "family": "gray"
       }
      ],
-     "reasoning": "No dimensions or weight are stated for the selected One Door variant."
+     "reasoning": "The selected variant is the one-door cabinet. Chrome is the stated finish; no dimensions or weight are provided."
     }
    ]
   }

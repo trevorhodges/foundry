@@ -1,0 +1,54 @@
+{
+ "model": "gpt-6.3-astra",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "gpt-6.3-astra",
+  "input_tokens": 2015,
+  "output_tokens": 260
+ },
+ "answer": {
+  "notes": "The record labels 36.2 in. as the diameter, so 59.8 in. is treated as the height despite the unusual proportions. The brand field is blank.",
+  "in_scope": true,
+  "name": "St. Louis 7-piece Woven Dining Set",
+  "brand": null,
+  "collection": "St. Louis",
+  "furniture_type": "patio-dining-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 1199.97,
+  "original_price": null,
+  "width_in": 36.2,
+  "depth_in": 36.2,
+  "height_in": 59.8,
+  "measured_piece": "dining table",
+  "weight_lb": null,
+  "colour_variants": [],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "St. Louis 7-piece Woven Dining Set"
+   },
+   {
+    "field": "collection",
+    "quote": "St. Louis"
+   },
+   {
+    "field": "price",
+    "quote": "1199.97 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "36.2 in. Diameter"
+   },
+   {
+    "field": "depth_in",
+    "quote": "36.2 in. Diameter"
+   },
+   {
+    "field": "height_in",
+    "quote": "59.8 in. x 36.2 in. Diameter"
+   }
+  ]
+ }
+}

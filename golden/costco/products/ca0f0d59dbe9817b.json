@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
      "evidence": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
      "evidence": "Tresanti Alexandra Vanity Table with LED Lighted Mirror",
      "evidence_found": true,
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -65,14 +65,14 @@
      "value": "Alexandra",
      "evidence": "Tresanti Alexandra Vanity Table",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Alexandra",
      "evidence": "Alexandra",
      "evidence_found": true,
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "vanity-table",
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "vanity-table",
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -123,14 +123,14 @@
      "value": 749.99,
      "evidence": "749.99 USD",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 749.99,
      "evidence": "749.99 USD",
      "evidence_found": true,
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 51.0,
      "evidence": "51\" W",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 51.0,
      "evidence": "51\" W",
      "evidence_found": true,
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 21.5,
      "evidence": "21.5\" L",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 21.5,
      "evidence": "21.5\" L",
      "evidence_found": true,
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 63.5,
      "evidence": "63.5\" H",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 63.5,
      "evidence": "63.5\" H",
      "evidence_found": true,
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -212,11 +212,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -229,14 +229,14 @@
      "value": 200.6,
      "evidence": "Weight: 200.6 lbs",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 200.6,
      "evidence": "Weight: 200.6 lbs",
      "evidence_found": true,
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   },
@@ -257,7 +257,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Brand field is blank, so brand is null even though the title says Tresanti. 'Alexandra' is taken as the collection name. Dimensions are given as W x L x H; the 21.5\" L is treated as depth."
+     "reasoning": "Brand field is blank, so brand is null even though 'Tresanti' appears in the title. Dimensions are labelled W x L x H; the 21.5\" 'L' is taken as depth. The colour comes from the 'Bright White finish' feature line."
     },
     {
      "source": "gpt-6.3-astra",
@@ -267,7 +267,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "The Brand field is blank. Alexandra is the product line named in the title."
+     "reasoning": "The Brand field is blank, so brand is null. Alexandra is the collection name, and the stated 21.5-inch length is the front-to-back depth."
     }
    ]
   }

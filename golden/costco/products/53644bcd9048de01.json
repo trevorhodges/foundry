@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Mount Royal 5-piece King Bedroom Set",
      "evidence": "Mount Royal 5-piece King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Mount Royal 5-piece King Bedroom Set",
      "evidence": "Mount Royal 5-piece King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -65,14 +65,14 @@
      "value": "Mount Royal",
      "evidence": "The Mount Royal bedroom collection",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Mount Royal",
      "evidence": "The Mount Royal bedroom collection",
      "evidence_found": true,
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -121,16 +121,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 2199.99,
-     "evidence": "2199.99",
+     "evidence": "2199.99 USD",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2199.99,
      "evidence": "2199.99 USD",
      "evidence_found": true,
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 85.63,
      "evidence": "85.63\" L",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 85.63,
      "evidence": "85.63\" L",
      "evidence_found": true,
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 79.53,
      "evidence": "79.53\" W",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 79.53,
      "evidence": "79.53\" W",
      "evidence_found": true,
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 51.97,
      "evidence": "51.97\" H",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 51.97,
      "evidence": "51.97\" H",
      "evidence_found": true,
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -214,12 +214,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -232,14 +232,14 @@
      "value": 136.71,
      "evidence": "Weight: 136.71 lbs.",
      "evidence_found": true,
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 136.71,
      "evidence": "Weight: 136.71 lbs.",
      "evidence_found": true,
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ]
   },
@@ -260,7 +260,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Bed dimensions are given as L x W; per the rule the longer (85.63\") is width_in and 79.53\" is depth_in. Brand field is blank, so brand is null. The colour 'Tobacco' comes from the description's 'Rich tobacco finish'."
+     "reasoning": "Dimensions are for the king bed, given as L x W. Per the rule, the longer measurement (85.63 L) is width and 79.53 W is depth. The colour comes from the description's 'Rich tobacco finish'."
     },
     {
      "source": "gpt-6.3-astra",
@@ -270,7 +270,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The king bed is the measured piece. Its longer horizontal dimension (85.63 inches, labelled L) is recorded as width per the L x W rule."
+     "reasoning": "The king bed is the measured piece. Its longer horizontal measurement (85.63 inches) is recorded as width under the L × W rule."
     }
    ],
    "verified_by": "review",

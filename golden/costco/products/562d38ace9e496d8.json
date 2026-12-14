@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Jordenne 4-piece King Bedroom Set",
      "evidence": "Jordenne 4-piece King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Jordenne 4-piece King Bedroom Set",
      "evidence": "Jordenne 4-piece King Bedroom Set",
      "evidence_found": true,
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -48,11 +48,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -65,14 +65,14 @@
      "value": "Jordenne",
      "evidence": "Jordenne Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Jordenne",
      "evidence": "Jordenne Bedroom Collection",
      "evidence_found": true,
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -121,16 +121,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 1999.99,
-     "evidence": "1999.99",
+     "evidence": "1999.99 USD",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1999.99,
      "evidence": "1999.99 USD",
      "evidence_found": true,
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 100.0,
      "evidence": "82.3 in x 100 in x 57.8 in",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 100.0,
      "evidence": "82.3 in x 100 in x 57.8 in",
      "evidence_found": true,
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 82.3,
      "evidence": "82.3 in x 100 in x 57.8 in",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 82.3,
      "evidence": "82.3 in x 100 in x 57.8 in",
      "evidence_found": true,
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 57.8,
      "evidence": "82.3 in x 100 in x 57.8 in",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 57.8,
      "evidence": "82.3 in x 100 in x 57.8 in",
      "evidence_found": true,
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -214,12 +214,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -232,14 +232,14 @@
      "value": 414.4,
      "evidence": "Weight: 414.4 lbs",
      "evidence_found": true,
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 414.4,
      "evidence": "Weight: 414.4 lbs",
      "evidence_found": true,
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   },
@@ -260,7 +260,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Brand field is blank, so brand is null despite the 'Bayside Furniture' text. The bed dimensions (82.3 x 100 x 57.8 in) are unlabelled, so the longer horizontal value (100) is width and 57.8 is taken as height. The colour comes from the finish statement."
+     "reasoning": "Bed dimensions are unlabelled (82.3 x 100 x 57.8 in). Following the rule, the longer horizontal figure (100) is width and 82.3 is depth, though 82.3 may actually be the bed's side-to-side width. The brand field is blank; 'Bayside' appears only in the text, so brand is null."
     },
     {
      "source": "gpt-6.3-astra",
@@ -270,7 +270,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "The bed's horizontal dimensions are unlabelled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
+     "reasoning": "The bed's horizontal dimensions are unlabeled, so the longer measurement is recorded as width. The brand field is blank despite references to Bayside in the product text."
     }
    ]
   }

@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "North Haven Adjustable Height Desk",
      "evidence": "North Haven Adjustable Height Desk",
      "evidence_found": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "North Haven Adjustable Height Desk",
      "evidence": "North Haven Adjustable Height Desk",
      "evidence_found": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Springhill Designs",
-     "evidence": "Brand field: Springhill Designs",
+     "evidence": "Springhill Designs",
      "evidence_found": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Springhill Designs",
      "evidence": "Brand field: Springhill Designs",
      "evidence_found": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "North Haven",
      "evidence": "The North Haven Collection",
      "evidence_found": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "North Haven",
      "evidence": "The North Haven Collection",
      "evidence_found": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "standing-desk",
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "standing-desk",
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "home-office"
      ],
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "home-office"
      ],
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -128,16 +128,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 1599.99,
-     "evidence": "Price: 1599.99 USD",
+     "evidence": "1599.99 USD",
      "evidence_found": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1599.99,
-     "evidence": "1599.99 USD",
+     "evidence": "Price: 1599.99 USD",
      "evidence_found": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 60.0,
-     "evidence": "60\"W x 28\"D",
+     "evidence": "60\"W",
      "evidence_found": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 60.0,
      "evidence": "60\"W",
      "evidence_found": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -183,14 +183,14 @@
      "value": 28.0,
      "evidence": "28\"D",
      "evidence_found": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 28.0,
      "evidence": "28\"D",
      "evidence_found": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -200,17 +200,17 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "value": 48.8,
+     "value": 31.5,
      "evidence": "31.5\" - 48.8\"H",
      "evidence_found": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 31.5,
      "evidence": "31.5\" - 48.8\"H",
      "evidence_found": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ],
    "verified_by": "review",
@@ -221,11 +221,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -238,14 +238,14 @@
      "value": 186.0,
      "evidence": "186 lbs.",
      "evidence_found": true,
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 186.0,
      "evidence": "186 lbs.",
      "evidence_found": true,
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   },
@@ -266,7 +266,7 @@
        "family": "cream"
       }
      ],
-     "reasoning": "Height is given as an adjustable range (31.5\" - 48.8\"); I used the maximum 48.8 as the overall height, though the minimum 31.5 could also be argued. The 186 lb weight is stated directly under the desk dimensions."
+     "reasoning": "Height is stated as an adjustable range (31.5\" - 48.8\"H). height_in uses the lowest stated height, which is a judgement call. Colour is taken from the Color spec 'Ivory'; the finish is described as 'Aged Ivory'."
     },
     {
      "source": "gpt-6.3-astra",
@@ -276,7 +276,7 @@
        "family": "cream"
       }
      ],
-     "reasoning": "The desk adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The listed color is Ivory, described as an Aged Ivory finish."
+     "reasoning": "The desk height adjusts from 31.5 to 48.8 inches; height_in records the minimum height. The colour specification lists Ivory, described as an Aged Ivory finish."
     }
    ]
   }

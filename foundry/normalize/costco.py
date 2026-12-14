@@ -20,13 +20,14 @@ from typing import Optional
 from foundry.normalize.common import (
     colour_variants,
     dimensions_from,
+    has_cable_cutouts,
     pounds,
     spec,
     types_in,
 )
 from foundry.records import VendorRecord
 
-VERSION = "costco-normalize-3"
+VERSION = "costco-normalize-4"
 
 
 @dataclass(frozen=True)
@@ -89,12 +90,14 @@ CATEGORIES: dict[str, Category] = {
     "Accent Cabinets & Chests": _c(
         "cabinet", "living-room", also=("tv-stand", "sideboard", "bookcase")
     ),
-    "TV Stands & Entertainment Centers": _c("tv-stand", "living-room"),
+    "TV Stands & Entertainment Centers": _c(
+        "tv-stand", "living-room", also=("sideboard", "cabinet")
+    ),
     "Living Room Sets": _c("living-room-set", "living-room"),
     "Fireplaces and Stoves": _c(
         None,
         "living-room",
-        also=("tv-stand",),
+        also=("tv-stand", "sideboard"),
         title_decides=True,
         words={"console": "tv-stand", "media": "tv-stand", "tv": "tv-stand"},
     ),
@@ -317,7 +320,20 @@ def classify(record: VendorRecord) -> Decision:
     if ftype in ("bed", "bunk-bed") and "bedroom-set" in allowed:
         if _bed_with_pieces(record.title):
             ftype = "bedroom-set"
+    if ftype in ("tv-stand", "sideboard"):
+        ftype = _console_type(record, ftype, named)
     return Decision(True, ftype, list(category.rooms), why=" > ".join(path))
+
+
+def _console_type(record: VendorRecord, ftype: str, named: list[str]) -> str:
+    """A media console (tv-stand) has cable cutouts or cord management, whatever
+    it is called; a console a TV merely sits on is a sideboard (owner,
+    2026-12-13). The title can still say it is a cabinet."""
+    texts = [record.description_text, record.hidden_description_text, *record.features]
+    if has_cable_cutouts(texts):
+        return "tv-stand"
+    other = [t for t in named if t not in ("tv-stand", "sideboard")]
+    return other[0] if other else "sideboard"
 
 
 def _named(title: str, category: Category, allowed: list[str]) -> list[str]:

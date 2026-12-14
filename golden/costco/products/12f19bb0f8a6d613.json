@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -32,7 +32,7 @@
      "value": "Thomasville Dillard Fabric Convertible Sleeper Sectional",
      "evidence": "Thomasville Dillard Fabric Convertible Sleeper Sectional",
      "evidence_found": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -50,9 +50,9 @@
     {
      "source": "claude-opus-5-5",
      "value": "Thomasville",
-     "evidence": "Brand field: Thomasville",
+     "evidence": "Thomasville",
      "evidence_found": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -72,12 +72,12 @@
      "value": "Dillard",
      "evidence": "Thomasville Dillard Sleeper Sectional",
      "evidence_found": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Dillard",
-     "evidence": "Dillard",
+     "evidence": "Thomasville Dillard Sleeper Sectional",
      "evidence_found": true,
      "reasoning": "The three pieces form a single sectional, so the dimensions and weight are for the assembled sectional. The longer horizontal measurement is recorded as width."
     }
@@ -90,7 +90,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "sectional",
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -110,7 +110,7 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -130,12 +130,12 @@
      "value": 1499.97,
      "evidence": "1499.97 USD",
      "evidence_found": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 1499.97,
-     "evidence": "1499.97 USD",
+     "evidence": "Price: 1499.97 USD",
      "evidence_found": true,
      "reasoning": "The three pieces form a single sectional, so the dimensions and weight are for the assembled sectional. The longer horizontal measurement is recorded as width."
     }
@@ -146,7 +146,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -161,9 +161,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 121.0,
-     "evidence": "121\" L x 94.3\" W x 36.2\"H",
+     "evidence": "121\" L",
      "evidence_found": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -181,9 +181,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 94.3,
-     "evidence": "121\" L x 94.3\" W x 36.2\"H",
+     "evidence": "94.3\" W",
      "evidence_found": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -201,9 +201,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 36.2,
-     "evidence": "121\" L x 94.3\" W x 36.2\"H",
+     "evidence": "36.2\"H",
      "evidence_found": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -219,7 +219,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -234,9 +234,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 334.42,
-     "evidence": "Sofa Weight: 334.42 lb",
+     "evidence": "Weight: 334.42Ibs.",
      "evidence_found": true,
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -264,7 +264,7 @@
        "family": "beige"
       }
      ],
-     "reasoning": "Sectional with pop-up sleeper; typed as sectional rather than sleeper-sofa. Overall dimensions are given as 121\" L x 94.3\" W, so the longer 121 is width and 94.3 is depth."
+     "reasoning": "Sleeper sectional typed as sectional rather than sleeper-sofa. Dimensions are the overall sectional measurements; the longer horizontal figure (121 in., labelled L) is taken as width and 94.3 in. (labelled W) as depth."
     },
     {
      "source": "gpt-6.3-astra",

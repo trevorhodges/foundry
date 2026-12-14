@@ -1,0 +1,64 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 2132,
+  "output_tokens": 864,
+  "cache_read_input_tokens": 3558
+ },
+ "answer": {
+  "notes": "Dimensions and weight are for the queen bed, the primary piece. The bed is stated as 64\" W x 96\" D and is taken as labelled. The 'River Rock' finish family is uncertain (gray vs brown). Brand field is blank, so brand is null despite the Spring Hill Designs manufacturer.",
+  "in_scope": true,
+  "name": "Dandridge 6-piece Queen Storage Bedroom Set",
+  "brand": null,
+  "collection": "Dandridge",
+  "furniture_type": "bedroom-set",
+  "rooms": [
+   "bedroom"
+  ],
+  "price": 4499.99,
+  "original_price": null,
+  "width_in": 64.0,
+  "depth_in": 96.0,
+  "height_in": 58.0,
+  "measured_piece": "bed",
+  "weight_lb": 243.0,
+  "colour_variants": [
+   {
+    "name": "River Rock",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Dandridge 6-piece Queen Storage Bedroom Set"
+   },
+   {
+    "field": "collection",
+    "quote": "Dandridge bedroom collection"
+   },
+   {
+    "field": "price",
+    "quote": "4499.99 USD"
+   },
+   {
+    "field": "width_in",
+    "quote": "64\" W"
+   },
+   {
+    "field": "depth_in",
+    "quote": "96\" D"
+   },
+   {
+    "field": "height_in",
+    "quote": "58\" H"
+   },
+   {
+    "field": "weight_lb",
+    "quote": "Weight: 243 lbs."
+   }
+  ]
+ }
+}

@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "OFM Mid-Back Mesh Task Chair",
      "evidence": "OFM Mid-Back Mesh Task Chair",
      "evidence_found": true,
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "OFM Mid-Back Mesh Task Chair",
      "evidence": "OFM Mid-Back Mesh Task Chair",
      "evidence_found": true,
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "OFM",
      "evidence": "Brand field: OFM",
      "evidence_found": true,
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "OFM",
      "evidence": "Brand field: OFM",
      "evidence_found": true,
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -68,11 +68,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -83,12 +83,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "office-chair",
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "office-chair",
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -103,14 +103,14 @@
      "value": [
       "home-office"
      ],
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "home-office"
      ],
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -121,16 +121,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 179.99,
-     "evidence": "179.99 USD",
+     "evidence": "Price: 179.99 USD",
      "evidence_found": true,
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 179.99,
      "evidence": "179.99 USD",
      "evidence_found": true,
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -139,11 +139,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -156,14 +156,14 @@
      "value": 24.8,
      "evidence": "24.8\" W",
      "evidence_found": true,
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 24.8,
      "evidence": "24.8\" W",
      "evidence_found": true,
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -176,14 +176,14 @@
      "value": 27.6,
      "evidence": "27.6\" D",
      "evidence_found": true,
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 27.6,
      "evidence": "27.6\" D",
      "evidence_found": true,
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -196,14 +196,14 @@
      "value": 44.1,
      "evidence": "40.2\"-44.1\" H",
      "evidence_found": true,
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 44.1,
      "evidence": "40.2\"-44.1\" H",
      "evidence_found": true,
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -212,11 +212,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -229,14 +229,14 @@
      "value": 40.0,
      "evidence": "40 Lbs.",
      "evidence_found": true,
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 40.0,
      "evidence": "40 Lbs.",
      "evidence_found": true,
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   },
@@ -265,7 +265,7 @@
        "family": "blue"
       }
      ],
-     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, is used. \"Model 530\" in the description looks like a model number rather than a series name, so collection is null. The 40 lb weight is assumed to be the chair's own weight."
+     "reasoning": "Height is given as a range (40.2\"-44.1\"); the maximum, 44.1, was used. 'Model 530' is a model number rather than a named series, so collection is null. The 40 lb weight is listed under the assembled dimensions and is taken as the chair's weight."
     },
     {
      "source": "gpt-6.3-astra",
@@ -279,7 +279,7 @@
        "family": "blue"
       }
      ],
-     "reasoning": "Height is adjustable from 40.2 to 44.1 inches; the maximum height is recorded. Model 530 is a model designation, not a named collection."
+     "reasoning": "The assembled height is adjustable from 40.2 to 44.1 inches; height_in uses the maximum. Model 530 is identified as a model, not a collection."
     }
    ]
   }

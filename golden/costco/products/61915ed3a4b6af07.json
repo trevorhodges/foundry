@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -32,7 +32,7 @@
      "value": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
      "evidence": "POLYWOOD Chesapeake 5-piece Outdoor Patio Deep Seating Set",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -52,7 +52,7 @@
      "value": "Polywood",
      "evidence": "Brand field: Polywood",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -72,7 +72,7 @@
      "value": "Chesapeake",
      "evidence": "POLYWOOD Chesapeake 5-piece",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -90,7 +90,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "patio-seating-set",
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -110,7 +110,7 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -128,14 +128,14 @@
     {
      "source": "claude-opus-5-5",
      "value": 2349.99,
-     "evidence": "Price: 2349.99 USD",
+     "evidence": "2349.99 USD",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2349.99,
-     "evidence": "2349.99 USD",
+     "evidence": "Price: 2349.99 USD",
      "evidence_found": true,
      "reasoning": "The sofa is the primary seating piece, but no dimensions or weight are stated."
     }
@@ -146,7 +146,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -159,7 +159,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -172,7 +172,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -185,7 +185,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -198,7 +198,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -211,7 +211,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",
@@ -244,7 +244,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "No dimensions or weight stated, so the sofa (primary piece) is unmeasured; colours come from the Color options. 'Chesapeake' is taken as the collection name."
+     "reasoning": "No dimensions or weight stated in the record. Colour family for Black/Brown straightforward; cushion colours not given."
     },
     {
      "source": "gpt-6.3-astra",

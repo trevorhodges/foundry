@@ -1,0 +1,64 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_version": "67c7dadbd429",
+ "usage": {
+  "model": "claude-opus-5-5",
+  "input_tokens": 636,
+  "output_tokens": 590,
+  "cache_read_input_tokens": 3558
+ },
+ "answer": {
+  "notes": "Only the table's square side (66.3\") is stated, so it is used for both width and depth. No height or weight is given.",
+  "in_scope": true,
+  "name": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
+  "brand": "Sirio",
+  "collection": "Richmond",
+  "furniture_type": "patio-dining-set",
+  "rooms": [
+   "outdoor"
+  ],
+  "price": 2699.99,
+  "original_price": 3799.99,
+  "width_in": 66.3,
+  "depth_in": 66.3,
+  "height_in": null,
+  "measured_piece": "dining table",
+  "weight_lb": null,
+  "colour_variants": [
+   {
+    "name": "Gray",
+    "family": "gray"
+   }
+  ],
+  "evidence": [
+   {
+    "field": "name",
+    "quote": "Sirio Richmond 9-piece Outdoor Patio Dining Set"
+   },
+   {
+    "field": "brand",
+    "quote": "Sirio"
+   },
+   {
+    "field": "collection",
+    "quote": "Sirio Richmond 9-piece"
+   },
+   {
+    "field": "price",
+    "quote": "2699.99 USD"
+   },
+   {
+    "field": "original_price",
+    "quote": "was 3799.99"
+   },
+   {
+    "field": "width_in",
+    "quote": "66.3\" Square Dining Table"
+   },
+   {
+    "field": "depth_in",
+    "quote": "66.3\" Square Dining Table"
+   }
+  ]
+ }
+}

@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
      "evidence": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
      "evidence": "Sirio Richmond 10-piece Outdoor Patio Seating Set",
      "evidence_found": true,
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -52,14 +52,14 @@
      "value": "Sirio",
      "evidence": "Brand field: Sirio",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Sirio",
      "evidence": "Brand field: Sirio",
      "evidence_found": true,
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Richmond",
      "evidence": "Sirio Richmond 10-piece",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Richmond",
      "evidence": "Richmond",
      "evidence_found": true,
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "patio-seating-set",
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "patio-seating-set",
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "outdoor"
      ],
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "outdoor"
      ],
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -130,14 +130,14 @@
      "value": 2899.99,
      "evidence": "2899.99 USD",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 2899.99,
      "evidence": "2899.99 USD",
      "evidence_found": true,
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -150,14 +150,14 @@
      "value": 3999.99,
      "evidence": "was 3999.99",
      "evidence_found": true,
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 3999.99,
      "evidence": "was 3999.99",
      "evidence_found": true,
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -166,11 +166,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -179,11 +179,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -192,11 +192,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -205,11 +205,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -218,11 +218,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   },
@@ -243,7 +243,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "No dimensions or weight given in the record. Collection taken as 'Richmond' from the title; colour from the Color spec row (White)."
+     "reasoning": "No dimensions or weight given for any piece. Collection taken as 'Richmond' from the title; the brand is Sirio from the Brand field. The set's tables are a coffee table and a side table rather than a dining table, so the type is patio-seating-set."
     },
     {
      "source": "gpt-6.3-astra",
@@ -253,7 +253,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "The record does not state dimensions or weight for any of the seating pieces."
+     "reasoning": "No dimensions or weights are stated for any of the seating pieces."
     }
    ]
   }

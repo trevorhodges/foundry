@@ -59,8 +59,9 @@ def test_unscored_statuses_are_skipped():
 def test_regressions_name_lost_answers():
     score = harness.Score("s")
     score.add(_golden(in_scope=True, name="A", price=5.0), {"name": "A", "price": 6.0})
-    lost = score.regressions({"correct": {"name": ["k1"], "price": ["k1"]}})
-    assert lost == ["price k1"]
+    base = {"correct": {"name": ["k1"], "price": ["k1"], "brand": ["k1"]}}
+    assert score.regressions(base) == ["price k1"]
+    assert score.unscored(base) == ["brand k1"]  # no golden brand: not a regression
 
 
 def test_product_answers_read_a_schema_3_product():

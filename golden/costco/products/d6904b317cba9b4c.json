@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -32,14 +32,14 @@
      "value": "Liberty Sleigh 6-piece Queen Bedroom Set",
      "evidence": "Liberty Sleigh 6-piece Queen Bedroom Set",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Liberty Sleigh 6-piece Queen Bedroom Set",
      "evidence": "Liberty Sleigh 6-piece Queen Bedroom Set",
      "evidence_found": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -50,16 +50,16 @@
     {
      "source": "claude-opus-5-5",
      "value": "Liberty",
-     "evidence": "Brand field: Liberty",
+     "evidence": "Brand: Liberty",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Liberty",
      "evidence": "Brand field: Liberty",
      "evidence_found": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -72,14 +72,14 @@
      "value": "Liberty",
      "evidence": "Collection Name: Liberty",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Liberty",
      "evidence": "Collection Name: Liberty",
      "evidence_found": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -90,12 +90,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bedroom-set",
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bedroom-set",
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -110,14 +110,14 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [
       "bedroom"
      ],
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -128,16 +128,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 4749.99,
-     "evidence": "Price: 4749.99 USD",
+     "evidence": "4749.99 USD",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 4749.99,
      "evidence": "4749.99 USD",
      "evidence_found": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -146,11 +146,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -161,16 +161,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 69.0,
-     "evidence": "Queen Sleigh Bed Dimensions: 69” W",
+     "evidence": "69” W x 99” D x 61”H",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 69.0,
      "evidence": "69” W",
      "evidence_found": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -181,16 +181,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 99.0,
-     "evidence": "99” D",
+     "evidence": "69” W x 99” D x 61”H",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 99.0,
      "evidence": "99” D",
      "evidence_found": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -201,16 +201,16 @@
     {
      "source": "claude-opus-5-5",
      "value": 61.0,
-     "evidence": "61”H",
+     "evidence": "69” W x 99” D x 61”H",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 61.0,
      "evidence": "61”H",
      "evidence_found": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -221,12 +221,12 @@
     {
      "source": "claude-opus-5-5",
      "value": "bed",
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "bed",
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -239,14 +239,14 @@
      "value": 203.0,
      "evidence": "Weight: 203 lbs",
      "evidence_found": true,
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 203.0,
      "evidence": "Weight: 203 lbs",
      "evidence_found": true,
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   },
@@ -267,7 +267,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "Dimensions and weight are for the queen sleigh bed, the primary piece. The bed is labelled W 69 by D 99, so the labels were followed rather than the longer-is-width rule. Collection is taken from the Collection Name spec row ('Liberty'); the description also calls it the 'Liberty Sleigh Bedroom Collection'."
+     "reasoning": "Six-piece bedroom set (sleigh bed, dresser, mirror, chest and two nightstands); dimensions and weight are for the queen sleigh bed as labelled W x D x H. The collection is taken from the 'Collection Name' spec row."
     },
     {
      "source": "gpt-6.3-astra",
@@ -277,7 +277,7 @@
        "family": "black"
       }
      ],
-     "reasoning": "The specifications list Black, described as a Cobblestone Black painted finish with cherry undertones."
+     "reasoning": "The specifications list the colour as Black; the description identifies the finish as Cobblestone Black with cherry undertones. Dimensions and weight are for the queen sleigh bed only."
     }
    ]
   }

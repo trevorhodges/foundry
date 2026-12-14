@@ -14,11 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": false,
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": false
+     "value": false,
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -29,10 +30,11 @@
      "source": "claude-opus-5-5",
      "evidence": "Picnic Table Centerpiece",
      "evidence_found": true,
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -41,10 +43,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -53,10 +56,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -65,10 +69,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -79,11 +84,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": []
+     "value": [],
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -92,10 +98,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -104,10 +111,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -116,10 +124,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -128,10 +137,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -140,10 +150,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -152,10 +163,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -164,10 +176,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
-     "source": "gpt-6.3-astra"
+     "source": "gpt-6.3-astra",
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   },
@@ -178,11 +191,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Decorative miniature picnic table centerpiece/planter with greenery; decor, not furniture, so out of scope."
+     "reasoning": "Decorative miniature picnic table centerpiece with greenery/planter; decor, not furniture, so out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "value": []
+     "value": [],
+     "reasoning": "This is a decorative miniature picnic table centerpiece, not functional furniture."
     }
    ]
   }

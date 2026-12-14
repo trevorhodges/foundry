@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -32,7 +32,7 @@
      "value": "McKinley 8 Drawer Chest",
      "evidence": "McKinley 8 Drawer Chest",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -52,7 +52,7 @@
      "value": "Universal Broadmoore",
      "evidence": "Brand: Universal Broadmoore",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -72,7 +72,7 @@
      "value": "McKinley",
      "evidence": "McKinley 8 Drawer Chest",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -90,7 +90,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "dresser",
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -110,7 +110,7 @@
      "value": [
       "bedroom"
      ],
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -128,9 +128,9 @@
     {
      "source": "claude-opus-5-5",
      "value": 1149.99,
-     "evidence": "Price: 1149.99 USD",
+     "evidence": "1149.99 USD",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -146,7 +146,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -163,7 +163,7 @@
      "value": 55.9,
      "evidence": "55.9” W",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -183,7 +183,7 @@
      "value": 17.9,
      "evidence": "17.9” D",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -203,7 +203,7 @@
      "value": 49.2,
      "evidence": "49.2” H",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -219,7 +219,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -236,7 +236,7 @@
      "value": 195.7,
      "evidence": "Chest - Overall Weight: 195.7 lb.",
      "evidence_found": true,
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",
@@ -264,7 +264,7 @@
        "family": "white"
       }
      ],
-     "reasoning": "Colour appears as 'White' in the Color spec row and 'Antique White Finish' in features; listed once as Antique White. Collection taken from the 'McKinley' name in the title."
+     "reasoning": "Colour spec row says 'White' while the features and description say 'Antique White Finish'; the more specific finish name is used. A chest of drawers is mapped to dresser."
     },
     {
      "source": "gpt-6.3-astra",

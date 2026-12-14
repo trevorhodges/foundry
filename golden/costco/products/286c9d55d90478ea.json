@@ -14,7 +14,7 @@
     {
      "source": "claude-opus-5-5",
      "value": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -31,7 +31,7 @@
      "value": "Sandia Leather Power Recliner with Power Headrest",
      "evidence": "Sandia Leather Power Recliner with Power Headrest",
      "evidence_found": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -50,12 +50,12 @@
      "value": "Cheers",
      "evidence": "Brand field: Cheers",
      "evidence_found": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": "Cheers",
-     "evidence": "Brand field: Cheers",
+     "evidence": "Brand: Cheers",
      "evidence_found": true
     }
    ]
@@ -69,7 +69,7 @@
      "value": "Sandia",
      "evidence": "Sandia Leather Power Recliner",
      "evidence_found": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -86,7 +86,7 @@
     {
      "source": "claude-opus-5-5",
      "value": "recliner",
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -105,7 +105,7 @@
      "value": [
       "living-room"
      ],
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -122,14 +122,14 @@
     {
      "source": "claude-opus-5-5",
      "value": 699.99,
-     "evidence": "Price: 699.99 USD",
+     "evidence": "699.99 USD",
      "evidence_found": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
      "value": 699.99,
-     "evidence": "Price: 699.99 USD",
+     "evidence": "699.99 USD",
      "evidence_found": true
     }
    ]
@@ -139,7 +139,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra"
@@ -155,7 +155,7 @@
      "value": 42.5,
      "evidence": "W x L x H: 42.5 in. x 42 in. x 42.5 in.",
      "evidence_found": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -174,7 +174,7 @@
      "value": 42.0,
      "evidence": "W x L x H: 42.5 in. x 42 in. x 42.5 in.",
      "evidence_found": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -193,7 +193,7 @@
      "value": 42.5,
      "evidence": "W x L x H: 42.5 in. x 42 in. x 42.5 in.",
      "evidence_found": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -208,7 +208,7 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra"
@@ -224,7 +224,7 @@
      "value": 157.6,
      "evidence": "Chair Weight: 157.6 lb.",
      "evidence_found": true,
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",
@@ -251,7 +251,7 @@
        "family": "brown"
       }
      ],
-     "reasoning": "Collection 'Sandia' is inferred from the product's model name in the title. The dimension row is labelled W x L x H, so L (42 in.) is taken as depth."
+     "reasoning": "'Sandia' is treated as the collection or series name taken from the title. The dimensions are given as W x L x H (42.5 x 42 x 42.5), so the L value is used as depth."
     },
     {
      "source": "gpt-6.3-astra",

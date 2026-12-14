@@ -14,12 +14,12 @@
     {
      "source": "claude-opus-5-5",
      "value": false,
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
      "value": false,
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -30,11 +30,11 @@
      "source": "claude-opus-5-5",
      "evidence": "Max and Mia Ladies' Lounge Set",
      "evidence_found": true,
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -43,11 +43,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -56,11 +56,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -69,11 +69,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -84,12 +84,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [],
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -98,11 +98,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -111,11 +111,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -124,11 +124,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -137,11 +137,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -150,11 +150,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -163,11 +163,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -176,11 +176,11 @@
    "proposals": [
     {
      "source": "claude-opus-5-5",
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   },
@@ -191,12 +191,12 @@
     {
      "source": "claude-opus-5-5",
      "value": [],
-     "reasoning": "Clothing (women's loungewear set), not furniture; out of scope, so all other fields are null or empty."
+     "reasoning": "Clothing (women's loungewear), not furniture; out of scope."
     },
     {
      "source": "gpt-6.3-astra",
      "value": [],
-     "reasoning": "This is women's loungewear, not furniture."
+     "reasoning": "The product is women's loungewear, not furniture."
     }
    ]
   }
