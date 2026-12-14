@@ -111,15 +111,32 @@ def current_records(
     step_version: str,
     enricher,
 ) -> list[tuple[str, str, Optional[EnrichedRecord]]]:
-    """(product id, url_key, its current Enrich record or None) per current product."""
+    """(product id, url_key, its current Enrich record or None) per current product.
+
+    The record's product is rebuilt from today's Normalize result and the stored
+    answer (no model call): price, stock and other facts outside Enrich's key can
+    change on a re-fetch without a new answer, and must not go out stale."""
     out = []
     for w in build_inputs(silver, bronze, vendor, parser_version, step_version):
         key = enricher.key(w.input)
         url_key = w.normalized.source.url_key
-        out.append(
-            (w.normalized.product["id"], url_key, gold.get(vendor, url_key, key))
-        )
+        rec = gold.get(vendor, url_key, key)
+        if rec is not None and rec.answer is not None and rec.error is None:
+            rec = rec.model_copy(update={"product": remerge(rec, w)})
+        out.append((w.normalized.product["id"], url_key, rec))
     return out
+
+
+def remerge(rec: EnrichedRecord, w) -> dict:
+    """The stored answer, checked and merged into the current product."""
+    from foundry import enrich
+
+    answer = enrich.Answer.model_validate(rec.answer)
+    fields, _ = enrich.resolve(
+        answer, w.input.product, len(w.input.images), w.input.text()
+    )
+    product, _ = enrich.merge(w.input.product, fields, w.input.images, rec.model)
+    return product
 
 
 def publish_vendor(

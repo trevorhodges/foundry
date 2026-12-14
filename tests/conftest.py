@@ -4,6 +4,8 @@ from pathlib import Path
 
 import pytest
 
+from tests.test_enrich import stores  # noqa: F401  (shared with test_publish)
+
 FIXTURES = Path(__file__).parent / "fixtures"
 
 

@@ -6,7 +6,7 @@ from foundry.images import BronzeImages
 from foundry.normalize import step_version
 from foundry.publish import current_records, object_id, publish_vendor
 
-from tests.test_enrich import FakeEnricher, _run, stores  # noqa: F401
+from tests.test_enrich import FakeEnricher, _run
 
 
 def _publish(silver, bronze, gold, out, enricher):
@@ -23,7 +23,7 @@ def _publish(silver, bronze, gold, out, enricher):
     return publish_vendor(records, images, out)
 
 
-def test_publish_writes_testdata_layout_and_refuses_bad_bytes(stores, tmp_path):  # noqa: F811
+def test_publish_writes_testdata_layout_and_refuses_bad_bytes(stores, tmp_path):
     silver, bronze, gold, product = stores
     out = tmp_path / "published" / "costco"
     fake = FakeEnricher()
@@ -78,3 +78,21 @@ def test_photo_groups_follow_shared_photos_transitively():
         ["a", "b", "c"],
         ["d"],
     ]
+
+
+def test_published_facts_come_from_todays_normalize_not_the_gold_record(
+    stores,
+    tmp_path,
+):
+    silver, bronze, gold, product = stores
+    fake = FakeEnricher()
+    _run(silver, bronze, gold, fake)
+    store = GoldStore(gold)
+    rec = next(store.iter("costco"))
+    stale = dict(rec.product, price={"amount": 1.0, "currency": "USD"})
+    store.put(rec.model_copy(update={"product": stale}))  # as if enriched long ago
+
+    out = tmp_path / "published" / "costco"
+    assert _publish(silver, bronze, gold, out, fake).published == 1
+    doc = json.loads((out / "products" / f"{product['id']}.json").read_text())
+    assert doc["price"] == product["price"]
