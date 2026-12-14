@@ -12,6 +12,9 @@ Open work: the `ingestion` initiative in [docs/backlog.toml](../docs/backlog.tom
 
 Status: Extract and Normalize work for Costco (local mode): bronze pages to
 silver vendor records to silver products, both scored against the golden set.
+West Elm and Pottery Barn share one parser and one set of Normalize rules
+(`wsgc`); they have no golden set yet, and their category map is a draft
+awaiting review (ING-047).
 Enrich works (one Claude call per product: image roles, styles, colour and
 material parts, pictured variant), scored against the hand-labelled test
 products; full runs go through the Message Batches API at half price. Publish's
@@ -59,6 +62,7 @@ version, so re-runs cost nothing until the prompt or schema changes.
 | `foundry/extract/structured.py` | JSON-LD and Next.js flight data (`Flight`: rows, `$ref` resolution) |
 | `foundry/extract/text.py` | Text from HTML fragments |
 | `foundry/extract/costco.py` | Costco's parser (its docstring says where each field comes from) |
+| `foundry/extract/wsgc.py` | West Elm and Pottery Barn (the Williams-Sonoma platform): JSON-LD, the first dimensions table, the Details section |
 | `foundry/extract/__init__.py` | `PARSERS`: vendor -> parser and its version |
 | `foundry/silver.py` | Local silver store: extracts keyed by content hash and parser version; Normalize results by content hash, parser version and Normalize's version (rules plus vocabulary) |
 | `foundry/run.py`, `foundry/report.py`, `foundry/__main__.py` | The Extract and Normalize steps (`current_products`: the latest fetch per page, ids claimed by two pages), the coverage report, the CLI |
@@ -68,9 +72,10 @@ version, so re-runs cost nothing until the prompt or schema changes.
 | `foundry/golden_review.py`, `foundry/golden_product.py` | The review page; golden answers as a validated schema 3 `Product` |
 | `foundry/normalize/__init__.py` | `normalize()`: scope decision, the fields read with certainty, a validated Product; `build_product` (also used for golden products) |
 | `foundry/normalize/costco.py` | Costco's reviewed category map (scope, type, rooms; the title picks among a category's allowed types) and its spec-row measurements and colours |
+| `foundry/normalize/wsgc.py` | West Elm and Pottery Barn: breadcrumb map (draft), outdoor kinds, the Overall row's dimensions, colour slugs, ids hashed from the page's productID |
 | `foundry/normalize/common.py` | Measurements in inches and pounds, types named in titles, colour variants |
 | `foundry/enrich.py` | Enrich's prompt (built from the vocabulary), answer schema, `resolve` (checks every answer: vocabulary ids, coverages, wood-only details, finish names found in the vendor's text) and `merge` (lead image, file names) |
-| `foundry/enrich_run.py`, `foundry/images.py` | The Enrich step over current products (`gold/enriched/<vendor>/<url_key>.<input_key>.json`); a read-only reader of Furnace's image index |
+| `foundry/enrich_run.py`, `foundry/images.py` | The Enrich step over current products (`gold/enriched/<vendor>/<url_key>.<input_key>.json`); a read-only reader of Furnace's image index, which picks the larger rendition where a host has one |
 | `foundry/enrich_batch.py` | Enrich through the Message Batches API; submitted batches are recorded in `gold/batches/<vendor>/` so a stopped run collects them instead of paying again |
 | `foundry/publish.py` | Publish's local half: the current Enrich record per product, the publish gate with ids checked across the set, image bytes checked against their sha256, products sharing an image refused (ING-006); writes `published/<vendor>/` for `scripts/testdata.py load --root` |
 | `foundry/enrich_eval.py` | Enrich scored against testdata's hand labels (read only) |
@@ -137,3 +142,20 @@ version, so re-runs cost nothing until the prompt or schema changes.
 - Brand is blank on 26% of pages; `manufacturer` is usually set.
 - Non-furniture gets through Furnace's URL scope (gaming chairs, soap, first-aid
   kits): Extract keeps it; Normalize rejects it from the breadcrumbs.
+
+## What West Elm and Pottery Barn pages hold (2026-12-14, ~7,500 pages)
+
+- JSON-LD `Product` (offers list or `AggregateOffer`) or `ProductGroup` whose
+  `hasVariant` **stops at 10 SKUs**: a page at the cap may sell more colours,
+  so Normalize records colour variants only below it.
+- Size, fabric and configuration pickers differ by template (simple,
+  multi-buy cards, guided configurator) and aren't parsed yet: options come
+  from the variants' colour slugs (`white/alabaster`).
+- `productID` is the URL slug; ids hash it (`<vendor>-<12 hex>`), since slugs
+  are hyphenated and often longer than ids allow.
+- Dimensions: the first `product-dimensions-data` block (later ones belong to
+  recommended products). Details: West Elm's first "Details" accordion,
+  Pottery Barn's `productDetails-component-dream`.
+- Images: JSON-LD lists 710 px renditions; about three in four have a 1000 px
+  one too, and about one in eleven listed images is gone (404).
+- No brand on the page (marketplace items are other makers'); no ratings.
