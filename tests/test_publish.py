@@ -53,3 +53,28 @@ def test_publish_writes_testdata_layout_and_refuses_bad_bytes(stores, tmp_path):
     assert bad.published == 0
     assert "image 0 bytes don't match its sha256" in bad.refused[0].reasons
     assert not list((out / "products").glob("*.json"))
+
+
+def test_photos_the_model_never_saw_are_trimmed():
+    from foundry.enrich import MAX_IMAGES
+    from foundry.publish import trim_unseen
+
+    images = [{"role": "product"}] * MAX_IMAGES + [{"role": None}] * 3
+    assert len(trim_unseen({"images": images})["images"]) == MAX_IMAGES
+    short = {"images": [{"role": "product"}]}
+    assert trim_unseen(short) is short
+
+
+def test_photo_groups_follow_shared_photos_transitively():
+    from foundry.publish import photo_groups
+
+    def p(pid, *shas):
+        return {"id": pid, "images": [{"sha256": s} for s in shas]}
+
+    groups = photo_groups(
+        [p("a", "1", "2"), p("b", "2"), p("c", "3", "1"), p("d", "4")]
+    )
+    assert sorted(sorted(x["id"] for x in g) for g in groups) == [
+        ["a", "b", "c"],
+        ["d"],
+    ]

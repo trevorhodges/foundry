@@ -70,6 +70,38 @@ def _reason_kind(reason: str) -> str:
     return " ".join(words)
 
 
+def trim_unseen(product: dict) -> dict:
+    """Drop the photos past what Enrich shows the model (enrich.MAX_IMAGES): they
+    have no role, and a gallery's first dozen are plenty."""
+    from foundry.enrich import MAX_IMAGES
+
+    images = product.get("images") or []
+    if len(images) <= MAX_IMAGES or any(im.get("role") for im in images[MAX_IMAGES:]):
+        return product
+    return {**product, "images": images[:MAX_IMAGES]}
+
+
+def photo_groups(products: list[dict]) -> list[list[dict]]:
+    """Products linked by any identical photo (directly or through another)."""
+    parent = {p["id"]: p["id"] for p in products}
+
+    def root(x: str) -> str:
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    first_owner: dict[str, str] = {}
+    for p in products:
+        for im in p["images"]:
+            other = first_owner.setdefault(im["sha256"], p["id"])
+            parent[root(p["id"])] = root(other)
+    groups: dict[str, list[dict]] = {}
+    for p in products:
+        groups.setdefault(root(p["id"]), []).append(p)
+    return list(groups.values())
+
+
 def current_records(
     silver: SilverStore,
     gold: GoldStore,
@@ -114,6 +146,7 @@ def publish_vendor(
     known = set(counts)
     files: dict[str, list[tuple[str, Path]]] = {}
     passed: list[dict] = []
+    candidates = [(pid, key, trim_unseen(p)) for pid, key, p in candidates]
     for pid, url_key, product in candidates:
         reasons = [f"id {pid} is claimed by two pages"] if counts[pid] > 1 else []
         errors, _ = product_problems(product, "publish", known_ids=known)
@@ -136,28 +169,23 @@ def publish_vendor(
             files[pid] = wanted
             passed.append(product)
 
-    # Testdata's rule R4: two products may not share an identical image (they are
-    # variants of one design, ING-006). Refuse every product in such a group.
-    owners: dict[str, set[str]] = {}
-    for p in passed:
-        for im in p["images"]:
-            owners.setdefault(im["sha256"], set()).add(p["id"])
-    shared = {
-        pid: sorted(group - {pid})
-        for group in owners.values()
-        if len(group) > 1
-        for pid in group
-    }
+    # Testdata's rule R4: no two products share an identical image. Products that
+    # do are mostly sizes of one design (ING-006), sometimes a piece and its set.
+    # Until ING-006 groups them, publish one card per group of products linked
+    # by shared photos: the one with the most photos.
     keys = {pid: url_key for pid, url_key, _ in candidates}
     kept = []
-    for p in passed:
-        if p["id"] in shared:
-            others = ", ".join(shared[p["id"]][:3])
-            run.refused.append(
-                Refused(p["id"], keys[p["id"]], [f"shares an image with {others}"])
-            )
-        else:
-            kept.append(p)
+    for group in photo_groups(passed):
+        if len(group) == 1:
+            kept.append(group[0])
+            continue
+        lead = max(group, key=lambda p: (len(p["images"]), p["id"]))
+        kept.append(lead)
+        for p in group:
+            if p is not lead:
+                reason = f"same photos as {lead['id']}: one card per design (ING-006)"
+                run.refused.append(Refused(p["id"], keys[p["id"]], [reason]))
+    kept.sort(key=lambda p: p["id"])
 
     _write_set(out, kept, files)
     run.published = len(kept)
