@@ -3,7 +3,7 @@
 The breadcrumb's last name decides type and rooms (``CATEGORIES``); a
 department outside furniture rejects the page (``OUTSIDE``); listings that mix
 types (Sale, Contract, Office) take the type the title names. Drafted
-2026-12-14 from every breadcrumb in bronze; not yet reviewed (ING-047).
+2026-12-14 from every breadcrumb in bronze; not yet reviewed (ING-048).
 """
 
 from __future__ import annotations

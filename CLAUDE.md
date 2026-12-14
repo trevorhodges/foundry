@@ -14,7 +14,7 @@ Status: Extract and Normalize work for Costco (local mode): bronze pages to
 silver vendor records to silver products, both scored against the golden set.
 West Elm and Pottery Barn share one parser and one set of Normalize rules
 (`wsgc`); they have no golden set yet, and their category map is a draft
-awaiting review (ING-047).
+awaiting review (ING-048).
 Enrich works (one Claude call per product: image roles, styles, colour and
 material parts, pictured variant), scored against the hand-labelled test
 products; full runs go through the Message Batches API at half price. Publish's
