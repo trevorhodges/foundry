@@ -39,6 +39,12 @@ def gold_root() -> Path:
     return Path(os.environ.get("FOUNDRY_GOLD", FOUNDRY_ROOT / "gold"))
 
 
+def published_root() -> Path:
+    """Publish-ready sets in testdata's layout (local, gitignored). FOUNDRY_PUBLISHED
+    overrides."""
+    return Path(os.environ.get("FOUNDRY_PUBLISHED", FOUNDRY_ROOT / "published"))
+
+
 def testdata_root() -> Path:
     """The curated test products (read only): Enrich's hand-labelled answer key."""
     return Path(os.environ.get("FOUNDRY_TESTDATA", FOUNDRY_ROOT.parent / "testdata"))

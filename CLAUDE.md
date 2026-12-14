@@ -14,7 +14,9 @@ Status: Extract and Normalize work for Costco (local mode): bronze pages to
 silver vendor records to silver products, both scored against the golden set.
 Enrich works (one Claude call per product: image roles, styles, colour and
 material parts, pictured variant), scored against the hand-labelled test
-products. Publish is not built yet.
+products; full runs go through the Message Batches API at half price. Publish's
+local half writes a publish-ready set in testdata's layout; loading it into
+Concierge is a separate, explicit step.
 
 ## Commands
 
@@ -27,6 +29,9 @@ make normalize VENDOR=costco     # silver records -> silver/normalized/costco/ (
 make eval VENDOR=costco STEP=extract   # score a step against the golden set (or STEP=normalize)
 .venv/bin/python -m foundry image-urls --vendor costco > urls.txt   # for Furnace's image fetch
 .venv/bin/python -m foundry enrich --vendor costco [--limit N] [--only ID]   # silver + bronze images -> gold/enriched/
+.venv/bin/python -m foundry enrich --vendor costco --batch   # same, Message Batches API: half price, within 24 h; resumable
+.venv/bin/python -m foundry publish --vendor costco   # gold -> published/costco/ (testdata layout; refused.json says why)
+../scripts/.venv/bin/python ../scripts/testdata.py check --root published/costco   # the loader's own rules
 .venv/bin/python -m foundry enrich-eval [--show]   # score Enrich on testdata's hand labels (answers cached in gold/)
 .venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
 .venv/bin/python -m foundry golden-select --vendor costco [--seed N]   # draw from silver
@@ -66,6 +71,8 @@ version, so re-runs cost nothing until the prompt or schema changes.
 | `foundry/normalize/common.py` | Measurements in inches and pounds, types named in titles, colour variants |
 | `foundry/enrich.py` | Enrich's prompt (built from the vocabulary), answer schema, `resolve` (checks every answer: vocabulary ids, coverages, wood-only details, finish names found in the vendor's text) and `merge` (lead image, file names) |
 | `foundry/enrich_run.py`, `foundry/images.py` | The Enrich step over current products (`gold/enriched/<vendor>/<url_key>.<input_key>.json`); a read-only reader of Furnace's image index |
+| `foundry/enrich_batch.py` | Enrich through the Message Batches API; submitted batches are recorded in `gold/batches/<vendor>/` so a stopped run collects them instead of paying again |
+| `foundry/publish.py` | Publish's local half: the current Enrich record per product, the publish gate with ids checked across the set, image bytes checked against their sha256, products sharing an image refused (ING-006); writes `published/<vendor>/` for `scripts/testdata.py load --root` |
 | `foundry/enrich_eval.py` | Enrich scored against testdata's hand labels (read only) |
 | `foundry/harness.py`, `golden/<vendor>/scores/` | The evaluation harness: a step's answers (golden field names) scored as correct, wrong, missed or invented; per-step baselines of right answers, which `make test` holds |
 | `tests/fixtures/<vendor>/` | Real bronze pages (gzipped) with their fetch records, headers removed |
@@ -110,6 +117,10 @@ version, so re-runs cost nothing until the prompt or schema changes.
 - **Scores only go up.** `make test` fails if a step loses an answer its
   baseline had right. Save a new baseline (`eval --save-baseline`) only when a
   run is at least as good, and commit it with the change.
+- **Publish never writes to a service.** It writes `published/<vendor>/`;
+  loading that into Concierge (`scripts/testdata.py load --root`) replaces
+  Concierge's products and images, testdata's included, so it needs the user's
+  go-ahead and a chosen target.
 - Don't fetch from vendor sites. If bronze lacks something, file an `ING-` item
   for Furnace.
 

@@ -138,6 +138,32 @@ class EnrichRun:
     passed: int = 0
 
 
+def new_record(vendor: str, w: Work, key: str, enricher) -> EnrichedRecord:
+    return EnrichedRecord(
+        vendor=vendor,
+        url_key=w.normalized.source.url_key,
+        product_id=w.normalized.product["id"],
+        input_key=key,
+        prompt_version=enricher.prompt,
+        model=enricher.model,
+        missing_images=w.missing,
+    )
+
+
+def finish(out: EnrichedRecord, w: Work, answer, usage: dict, model: str) -> None:
+    """Check the model's answer, merge it into the product and run the gate."""
+    from furnish_common.validation import product_problems
+
+    out.answer, out.usage = answer.model_dump(mode="json"), usage
+    fields, out.dropped = enrich.resolve(
+        answer, w.input.product, len(w.input.images), w.input.text()
+    )
+    out.product, out.notes = enrich.merge(
+        w.input.product, fields, w.input.images, model
+    )
+    out.gate, _ = product_problems(out.product, "publish")
+
+
 def enrich_vendor(
     silver: SilverStore,
     gold: GoldStore,
@@ -150,11 +176,14 @@ def enrich_vendor(
     only: Optional[set[str]] = None,
     workers: int = 4,
     progress: Callable[[str], None] = print,
+    batch: bool = False,
 ) -> EnrichRun:
-    from furnish_common.validation import product_problems
-
     run = EnrichRun()
     work = build_inputs(silver, bronze, vendor, parser_version, step_version)
+    if batch:  # first collect batches an earlier run left, then submit the rest
+        from foundry.enrich_batch import collect_pending
+
+        collect_pending(gold, bronze, vendor, work, enricher, progress)
     if only:
         work = [
             w
@@ -177,26 +206,11 @@ def enrich_vendor(
 
     def one(item: tuple[Work, str]) -> EnrichedRecord:
         w, key = item
-        out = EnrichedRecord(
-            vendor=vendor,
-            url_key=w.normalized.source.url_key,
-            product_id=w.normalized.product["id"],
-            input_key=key,
-            prompt_version=enricher.prompt,
-            model=enricher.model,
-            missing_images=w.missing,
-        )
+        out = new_record(vendor, w, key, enricher)
         try:
             load_images(w, bronze)
             answer, usage = enricher.ask(w.input)
-            out.answer, out.usage = answer.model_dump(mode="json"), usage
-            fields, out.dropped = enrich.resolve(
-                answer, w.input.product, len(w.input.images), w.input.text()
-            )
-            out.product, out.notes = enrich.merge(
-                w.input.product, fields, w.input.images, enricher.model
-            )
-            out.gate, _ = product_problems(out.product, "publish")
+            finish(out, w, answer, usage, enricher.model)
         except Exception as exc:  # one product's failure doesn't stop the run
             out.error = f"{type(exc).__name__}: {str(exc).splitlines()[0][:300]}"
         finally:
@@ -204,6 +218,18 @@ def enrich_vendor(
                 im.data = b""  # don't hold every product's images in memory
         gold.put(out)
         return out
+
+    if batch:
+        from foundry.enrich_batch import run_batches
+
+        for rec in run_batches(gold, bronze, vendor, todo, enricher, progress):
+            records.append(rec)
+            if rec.error:
+                run.failed += 1
+                progress(f"{rec.product_id}: {rec.error}")
+            else:
+                run.enriched += 1
+        todo = []
 
     done = 0
     with ThreadPoolExecutor(max_workers=workers) as pool:
@@ -218,7 +244,13 @@ def enrich_vendor(
             if done % 25 == 0:
                 progress(f"{done} of {len(todo)} enriched")
     for rec in records:
-        run.usage.update({k: v for k, v in rec.usage.items() if isinstance(v, int)})
+        run.usage.update(
+            {
+                k: v
+                for k, v in rec.usage.items()
+                if isinstance(v, int) and not isinstance(v, bool)
+            }
+        )
         if rec.product is not None:
             run.gate.update(set(rec.gate))
             run.passed += not rec.gate

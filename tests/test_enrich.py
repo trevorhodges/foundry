@@ -281,3 +281,106 @@ def test_cost_from_usage():
         == 40.0
     )
     assert enrich.cost({"model": "mystery"}) is None
+
+
+class FakeBatches:
+    """messages.batches as the Batch API behaves: results only once ended."""
+
+    def __init__(self, answer_for):
+        self.answer_for, self.created, self.polls = answer_for, [], 0
+        self.interrupt_first_poll = False
+
+    def create(self, requests):
+        from types import SimpleNamespace as NS
+
+        self.created.append(requests)
+        return NS(id=f"msgbatch_{len(self.created)}")
+
+    def retrieve(self, batch_id):
+        from types import SimpleNamespace as NS
+
+        self.polls += 1
+        if self.interrupt_first_poll and self.polls == 1:
+            raise KeyboardInterrupt  # the run is stopped while the batch runs
+        return NS(processing_status="ended")
+
+    def results(self, batch_id):
+        from types import SimpleNamespace as NS
+
+        for req in self.created[int(batch_id.split("_")[1]) - 1]:
+            text = self.answer_for(req["params"]).model_dump_json()
+            message = NS(
+                stop_reason="end_turn",
+                model="fake-model",
+                content=[NS(type="text", text=text)],
+                usage=NS(
+                    input_tokens=100,
+                    output_tokens=10,
+                    cache_read_input_tokens=0,
+                    cache_creation_input_tokens=0,
+                ),
+            )
+            yield NS(
+                custom_id=req["custom_id"], result=NS(type="succeeded", message=message)
+            )
+
+
+class FakeBatchEnricher(FakeEnricher):
+    def __init__(self):
+        from types import SimpleNamespace as NS
+
+        super().__init__()
+        self.batches = FakeBatches(self._answer)
+        self.client = NS(messages=NS(batches=self.batches))
+
+    def _answer(self, params):
+        images = [b for b in params["messages"][0]["content"] if b["type"] == "image"]
+        return Answer(
+            notes="",
+            image_roles=[
+                ImageRole(index=i, role="product") for i in range(len(images))
+            ],
+            styles=[StyleRating(id="modern", confidence=0.7)],
+            colour_parts=[ColourPart(part="whole", hex="#7A7A7A", coverage=1)],
+            material_parts=[MaterialPart(part="whole", material="wood")],
+        )
+
+    _content = staticmethod(enrich.ClaudeEnricher._content)
+    batch_params = enrich.ClaudeEnricher.batch_params
+    read_batch_message = staticmethod(enrich.ClaudeEnricher.read_batch_message)
+
+
+def test_batches_resume_without_paying_twice(stores):
+    from foundry.enrich_run import GoldStore, enrich_vendor
+    from foundry.extract import costco as costco_extract
+    from foundry.images import BronzeImages
+    from foundry.normalize import step_version
+
+    silver, bronze, gold, _ = stores
+    fake = FakeBatchEnricher()
+    fake.batches.interrupt_first_poll = True
+
+    def run():
+        return enrich_vendor(
+            silver,
+            GoldStore(gold),
+            BronzeImages(bronze, "costco"),
+            "costco",
+            costco_extract.PARSER_VERSION,
+            step_version("costco"),
+            fake,
+            progress=lambda m: None,
+            batch=True,
+        )
+
+    with pytest.raises(KeyboardInterrupt):
+        run()
+    assert len(fake.batches.created) == 1
+    again = run()  # collects the batch it submitted; submits nothing new
+    assert len(fake.batches.created) == 1
+    assert (again.cached, again.passed, fake.calls) == (1, 1, 0)
+    rec = next(GoldStore(gold).iter("costco"))
+    assert rec.usage["batch"] is True
+    assert list((gold / "batches" / "costco").glob("*.done.json"))
+    usage = {"model": "claude-opus-5-5", "input_tokens": 1_000_000, "batch": True}
+    assert enrich.cost(usage) == pytest.approx(2.0)  # half of $4

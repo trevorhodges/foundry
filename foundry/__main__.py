@@ -37,6 +37,17 @@ def main(argv: list[str] | None = None) -> int:
     en.add_argument("--model", default=None, help="provider:model; default Opus 5.5")
     en.add_argument("--prompt", default=None, help="a prompt in enrich.PROMPTS")
     en.add_argument("--effort", default="high")
+    en.add_argument(
+        "--batch", action="store_true", help="Message Batches API: half price, slower"
+    )
+
+    pb = sub.add_parser(
+        "publish", help="gold -> a publish-ready set in testdata's layout (no services)"
+    )
+    pb.add_argument("--vendor", required=True)
+    pb.add_argument("--model", default=None, help="whose Enrich answers; default Opus")
+    pb.add_argument("--prompt", default=None)
+    pb.add_argument("--effort", default="high")
 
     ee = sub.add_parser(
         "enrich-eval", help="score Enrich against the hand-labelled test products"
@@ -128,6 +139,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "enrich":
         return _enrich(args, store, parser.version)
 
+    if args.command == "publish":
+        return _publish(args, store, parser.version)
+
     if args.command == "image-urls":
         from foundry.normalize import step_version
         from foundry.run import image_urls
@@ -168,6 +182,7 @@ def _enrich(args, store: SilverStore, parser_version: str) -> int:
         limit=args.limit,
         only=set(args.only) if args.only else None,
         workers=args.workers,
+        batch=args.batch,
         progress=lambda m: print(m, file=sys.stderr),
     )
     total = run.enriched + run.cached
@@ -180,6 +195,38 @@ def _enrich(args, store: SilverStore, parser_version: str) -> int:
         print(f"  {count:5}  {message}")
     print(f"tokens (all gold records): {dict(run.usage)}")
     return 1 if run.failed else 0
+
+
+def _publish(args, store: SilverStore, parser_version: str) -> int:
+    from foundry import enrich
+    from foundry.enrich_run import GoldStore
+    from foundry.images import BronzeImages
+    from foundry.normalize import step_version
+    from foundry.publish import current_records, publish_vendor
+
+    enricher = enrich.enricher_for(
+        args.model or enrich.DEFAULT_MODEL,
+        args.prompt or enrich.PROMPT_VERSION,
+        args.effort,
+    )
+    bronze = BronzeImages(config.bronze_root(), args.vendor)
+    records = current_records(
+        store,
+        GoldStore(config.gold_root()),
+        bronze,
+        args.vendor,
+        parser_version,
+        step_version(args.vendor),
+        enricher,
+    )
+    out = config.published_root() / args.vendor
+    run = publish_vendor(records, bronze, out)
+    print(f"{enricher.label}: published {run.published} products, {run.images} images")
+    print(f"refused {len(run.refused)} (each listed in {out / 'refused.json'}):")
+    for reason, count in run.reasons().most_common(15):
+        print(f"  {count:5}  {reason}")
+    print(f"load into Concierge: scripts/testdata.py load --root {out}")
+    return 0
 
 
 def _enrich_eval(args) -> int:

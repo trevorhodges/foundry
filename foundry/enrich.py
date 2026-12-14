@@ -294,12 +294,13 @@ def cost(usage: dict) -> Optional[float]:
     fresh, cached, out = price
     read = usage.get("cached_input_tokens", usage.get("cache_read_input_tokens", 0))
     written = usage.get("cache_write_input_tokens", 0)
-    return (
+    full = (
         usage.get("input_tokens", 0) * fresh
         + (read or 0) * cached
         + (written or 0) * fresh * 1.25
         + usage.get("output_tokens", 0) * out
     ) / 1e6
+    return full / 2 if usage.get("batch") else full  # Message Batches: half price
 
 
 # -- the models
@@ -342,10 +343,9 @@ class ClaudeEnricher(Enricher):
         super().__init__(model, prompt, effort)
         self.client = anthropic.Anthropic()
 
-    def ask(self, inp: EnrichInput) -> tuple[Answer, dict]:
-        import time
-
-        content = [
+    @staticmethod
+    def _content(inp: EnrichInput) -> list[dict]:
+        return [
             {"type": "text", "text": v}
             if kind == "text"
             else {
@@ -358,6 +358,51 @@ class ClaudeEnricher(Enricher):
             }
             for kind, v in message_parts(inp)
         ]
+
+    def batch_params(self, inp: EnrichInput) -> dict:
+        """The same request as ``ask`` for the Message Batches API (half price).
+        Batches don't take ``fallbacks``: a refusal comes back as an error, and
+        a direct re-run (with fallbacks) retries it."""
+        from anthropic.lib._parse._transform import to_json_output_format
+
+        return {
+            "model": self.model,
+            "max_tokens": 16000,
+            "output_config": {
+                "effort": self.effort,
+                "format": to_json_output_format(Answer),
+            },
+            "system": [
+                {
+                    "type": "text",
+                    "text": self._system,
+                    "cache_control": {"type": "ephemeral"},
+                }
+            ],
+            "messages": [{"role": "user", "content": self._content(inp)}],
+        }
+
+    @staticmethod
+    def read_batch_message(message) -> tuple[Answer, dict]:
+        if message.stop_reason == "refusal":
+            raise RuntimeError(f"{message.model} declined: {message.stop_details}")
+        text = "".join(b.text for b in message.content if b.type == "text")
+        if message.stop_reason != "end_turn" or not text:
+            raise RuntimeError(f"no parsable answer ({message.stop_reason})")
+        u = message.usage
+        return Answer.model_validate_json(text), {
+            "model": message.model,
+            "batch": True,
+            "input_tokens": u.input_tokens,
+            "cached_input_tokens": u.cache_read_input_tokens or 0,
+            "cache_write_input_tokens": u.cache_creation_input_tokens or 0,
+            "output_tokens": u.output_tokens,
+        }
+
+    def ask(self, inp: EnrichInput) -> tuple[Answer, dict]:
+        import time
+
+        content = self._content(inp)
         start = time.monotonic()
         response = self.client.beta.messages.parse(
             model=self.model,
