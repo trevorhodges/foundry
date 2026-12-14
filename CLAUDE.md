@@ -12,7 +12,9 @@ Open work: the `ingestion` initiative in [docs/backlog.toml](../docs/backlog.tom
 
 Status: Extract and Normalize work for Costco (local mode): bronze pages to
 silver vendor records to silver products, both scored against the golden set.
-Enrich and Publish are not built yet.
+Enrich works (one Claude call per product: image roles, styles, colour and
+material parts, pictured variant), scored against the hand-labelled test
+products. Publish is not built yet.
 
 ## Commands
 
@@ -24,6 +26,8 @@ make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
 make normalize VENDOR=costco     # silver records -> silver/normalized/costco/ (ARGS=--unsure lists undecided pages)
 make eval VENDOR=costco STEP=extract   # score a step against the golden set (or STEP=normalize)
 .venv/bin/python -m foundry image-urls --vendor costco > urls.txt   # for Furnace's image fetch
+.venv/bin/python -m foundry enrich --vendor costco [--limit N] [--only ID]   # silver + bronze images -> gold/enriched/
+.venv/bin/python -m foundry enrich-eval [--show]   # score Enrich on testdata's hand labels (answers cached in gold/)
 .venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
 .venv/bin/python -m foundry golden-select --vendor costco [--seed N]   # draw from silver
 .venv/bin/python -m foundry golden-pin --vendor costco                 # copy pages out of bronze
@@ -60,13 +64,17 @@ version, so re-runs cost nothing until the prompt or schema changes.
 | `foundry/normalize/__init__.py` | `normalize()`: scope decision, the fields read with certainty, a validated Product; `build_product` (also used for golden products) |
 | `foundry/normalize/costco.py` | Costco's reviewed category map (scope, type, rooms; the title picks among a category's allowed types) and its spec-row measurements and colours |
 | `foundry/normalize/common.py` | Measurements in inches and pounds, types named in titles, colour variants |
+| `foundry/enrich.py` | Enrich's prompt (built from the vocabulary), answer schema, `resolve` (checks every answer: vocabulary ids, coverages, wood-only details, finish names found in the vendor's text) and `merge` (lead image, file names) |
+| `foundry/enrich_run.py`, `foundry/images.py` | The Enrich step over current products (`gold/enriched/<vendor>/<url_key>.<input_key>.json`); a read-only reader of Furnace's image index |
+| `foundry/enrich_eval.py` | Enrich scored against testdata's hand labels (read only) |
 | `foundry/harness.py`, `golden/<vendor>/scores/` | The evaluation harness: a step's answers (golden field names) scored as correct, wrong, missed or invented; per-step baselines of right answers, which `make test` holds |
 | `tests/fixtures/<vendor>/` | Real bronze pages (gzipped) with their fetch records, headers removed |
 
 ## Rules
 
 - **Bronze is read only.** Never write, move or delete anything under
-  `furnace/bronze/`, and never open Furnace's catalog: a writer takes a
+  `furnace/bronze/`, and never open Furnace's catalog for writing (reading
+  `images.jsonl` as a plain file is fine): a writer takes a
   per-vendor lock and would stop a running fetch. A page whose `.json` record
   is missing or doesn't parse is still being written; skip it.
 - **Parsers are pure:** `parse(page_bytes, url) -> VendorRecord`, no network,
@@ -91,6 +99,11 @@ version, so re-runs cost nothing until the prompt or schema changes.
   per product, and `make normalize` summarises what the "publish" stage still
   wants. Publish must refuse anything that fails "publish" and check its image
   files exist (the gate reads only the document).
+- **Enrich's answers are checked, not trusted.** Unknown ids are dropped, never
+  fuzzy-matched; a finish name must appear in the vendor's text; a pictured
+  variant must match the measured colour. Bump `PROMPT_VERSION` whenever the
+  prompt, schema or checks change: gold is keyed by it, and re-score with
+  `enrich-eval` before a full run.
 - **Normalize leaves a field empty rather than guess.** An empty field is
   "missed" and Enrich can fill it; a guess can be "invented", and the tests fail
   on any invented answer. Free-text dimensions are Enrich's.

@@ -32,3 +32,13 @@ def golden_root() -> Path:
 
 def silver_root() -> Path:
     return Path(os.environ.get("FOUNDRY_SILVER", FOUNDRY_ROOT / "silver"))
+
+
+def gold_root() -> Path:
+    """Enrich's results and model answers (local, gitignored). FOUNDRY_GOLD overrides."""
+    return Path(os.environ.get("FOUNDRY_GOLD", FOUNDRY_ROOT / "gold"))
+
+
+def testdata_root() -> Path:
+    """The curated test products (read only): Enrich's hand-labelled answer key."""
+    return Path(os.environ.get("FOUNDRY_TESTDATA", FOUNDRY_ROOT.parent / "testdata"))

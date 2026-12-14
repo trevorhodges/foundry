@@ -29,6 +29,23 @@ def main(argv: list[str] | None = None) -> int:
     nm.add_argument("--force", action="store_true", help="redo pages already done")
     nm.add_argument("--unsure", action="store_true", help="list pages it can't decide")
 
+    en = sub.add_parser("enrich", help="silver products + bronze images -> gold")
+    en.add_argument("--vendor", required=True)
+    en.add_argument("--limit", type=int, help="at most this many model calls")
+    en.add_argument("--only", action="append", help="product id or url_key")
+    en.add_argument("--workers", type=int, default=4)
+    en.add_argument("--model", default=None, help="default: enrich.DEFAULT_MODEL")
+    en.add_argument("--effort", default="high")
+
+    ee = sub.add_parser(
+        "enrich-eval", help="score Enrich against the hand-labelled test products"
+    )
+    ee.add_argument("--limit", type=int)
+    ee.add_argument("--workers", type=int, default=4)
+    ee.add_argument("--model", default=None, help="default: enrich.DEFAULT_MODEL")
+    ee.add_argument("--effort", default="high")
+    ee.add_argument("--show", action="store_true", help="per product: answer vs label")
+
     iu = sub.add_parser(
         "image-urls",
         help="image URLs of current in-scope products, for Furnace's image fetch",
@@ -78,6 +95,8 @@ def main(argv: list[str] | None = None) -> int:
 
     args = ap.parse_args(argv)
     config.load_env_file()
+    if args.command == "enrich-eval":
+        return _enrich_eval(args)
     parser = parser_for(args.vendor)
     store = SilverStore(config.silver_root())
 
@@ -104,6 +123,9 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "normalize":
         return _normalize(args, store, parser.version)
 
+    if args.command == "enrich":
+        return _enrich(args, store, parser.version)
+
     if args.command == "image-urls":
         from foundry.normalize import step_version
         from foundry.run import image_urls
@@ -119,6 +141,84 @@ def main(argv: list[str] | None = None) -> int:
     extracts = list(store.iter_extracted(parser.vendor, parser.version))
     print(f"{parser.version} over {store.root / 'extracted' / parser.vendor}\n")
     print(coverage(extracts))
+    return 0
+
+
+def _enrich(args, store: SilverStore, parser_version: str) -> int:
+    from foundry import enrich
+    from foundry.enrich_run import GoldStore, enrich_vendor
+    from foundry.images import BronzeImages
+    from foundry.normalize import step_version
+
+    enricher = enrich.ClaudeEnricher(args.model or enrich.DEFAULT_MODEL, args.effort)
+    run = enrich_vendor(
+        store,
+        GoldStore(config.gold_root()),
+        BronzeImages(config.bronze_root(), args.vendor),
+        args.vendor,
+        parser_version,
+        step_version(args.vendor),
+        enricher,
+        limit=args.limit,
+        only=set(args.only) if args.only else None,
+        workers=args.workers,
+        progress=lambda m: print(m, file=sys.stderr),
+    )
+    total = run.enriched + run.cached
+    print(
+        f"{enricher.model} ({enrich.PROMPT_VERSION}): enriched {run.enriched}, "
+        f"cached {run.cached}, failed {run.failed}, without images {run.no_images}"
+    )
+    print(f"publish gate: {run.passed} of {total} pass")
+    for message, count in run.gate.most_common(12):
+        print(f"  {count:5}  {message}")
+    print(f"tokens (all gold records): {dict(run.usage)}")
+    return 1 if run.failed else 0
+
+
+def _enrich_eval(args) -> int:
+    from foundry import enrich, enrich_eval
+
+    enricher = enrich.ClaudeEnricher(args.model or enrich.DEFAULT_MODEL, args.effort)
+    scores, details, usage = enrich_eval.run(
+        config.testdata_root(),
+        config.gold_root() / "enrich-eval",
+        enricher,
+        limit=args.limit,
+        workers=args.workers,
+        progress=lambda m: print(m, file=sys.stderr),
+    )
+    if args.show:
+        for d, s in zip(details, scores, strict=True):
+            got = d["answer"]
+            print(f"\n{d['id']}")
+            print(
+                "  styles  label",
+                [(x["id"], x["confidence"]) for x in d["label"]["styles"]],
+            )
+            print(
+                "          got  ", [(x["id"], x["confidence"]) for x in got["styles"]]
+            )
+            print(
+                "  colour  label",
+                [(p["part"], p["hex"]) for p in d["label"]["color"]["parts"]],
+            )
+            print(
+                "          got  ", [(p["part"], p["hex"]) for p in got["colour_parts"]]
+            )
+            print(
+                "  materials label",
+                [m["material"] for m in d["label"]["materials"]],
+                "got",
+                [m["material"] for m in got["material_parts"]],
+            )
+            wrong = [(a, b) for a, b in s["roles"] if a != b]
+            if wrong:
+                print("  roles wrong (label, got):", wrong)
+    print(enrich_eval.summarise(scores))
+    print(
+        f"{enricher.model} ({enrich.PROMPT_VERSION}, effort {args.effort}); tokens: {usage}"
+    )
     return 0
 
 

@@ -9,8 +9,8 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
-# Golden-set drafting with models (golden-draft)
-golden = ["anthropic>=2.20", "openai>=3.68"]
+# Model steps: golden-set drafting and Enrich (images are read and downscaled)
+golden = ["anthropic>=2.20", "openai>=3.68", "pillow>=11"]
 
 [build-system]
 requires = ["setuptools>=68"]
