@@ -39,13 +39,28 @@ def html_to_text(fragment: str | None) -> str | None:
     return text or None
 
 
+# Labels a web team puts before copy it has commented out: "old contentThe ...".
+_COPY_LABEL = re.compile(r"^(?:old content|old text|standard content)\s*:?\s*", re.I)
+# Shorter than this and with no sentence in it, a comment is a marker for the
+# page's own tooling ("DO NOT REMOVE THIS", "START prop65", "End Product Label").
+_MARKER_LENGTH = 80
+
+
+def _is_marker(text: str) -> bool:
+    return len(text) < _MARKER_LENGTH and not re.search(r"\w[.!?](?:\s|$)", text)
+
+
 def comments_text(fragment: str | None) -> str | None:
-    """Text inside the fragment's HTML comments, which the page doesn't show."""
+    """Copy inside the fragment's HTML comments, which the page doesn't show:
+    often an older description. Markers and the labels before copy are left out."""
     if not fragment:
         return None
-    hidden = [html_to_text(c) for c in re.findall(r"<!--(.*?)-->", fragment, re.S)]
-    text = "\n".join(t for t in hidden if t)
-    return text or None
+    kept = []
+    for comment in re.findall(r"<!--(.*?)-->", fragment, re.S):
+        text = _COPY_LABEL.sub("", html_to_text(comment) or "").strip()
+        if text and not _is_marker(text):
+            kept.append(text)
+    return "\n".join(kept) or None
 
 
 def clean(value: object) -> str | None:

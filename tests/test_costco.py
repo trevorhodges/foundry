@@ -137,3 +137,53 @@ def test_colour_never_comes_from_page_text(costco_page):
 )
 def test_item_number_from_url(url, item):
     assert item_number_from_url(url) == item
+
+
+@pytest.mark.parametrize(
+    "name", ["outdoor_sale_instock", "outdoor_colours", "no_price", "gaming_chair"]
+)
+def test_marker_comments_are_not_description_text(costco_page, name):
+    """Costco's description HTML carries notes for its own tooling in comments
+    ("DO NOT REMOVE THIS", "START prop65"); they were showing as descriptions."""
+    r = costco_page(name)
+    hidden = r.hidden_description_text or ""
+    for marker in ("DO NOT REMOVE", "prop65", "Product Label"):
+        assert marker not in hidden
+
+
+def test_commented_out_copy_is_kept_without_its_label():
+    from foundry.extract.text import comments_text
+
+    html = (
+        '<!-- DO NOT REMOVE THIS -->\n<div id="SP_ProductImage"></div>\n'
+        "<!--Stretching, standing, and staying active is one of the most important"
+        " things you can do. The Geller desk adjusts from 29 to 48 inches.-->\n"
+        "<!-- START prop65 --><p>Shown</p><!-- END prop65 -->\n"
+        "<!--old contentThe Oceanside 9-piece Seating Set is a great way to turn"
+        " the patio into a room.-->"
+        "<!-- CHEMICAL DISCLAIMERS LINK - add to top of product details -->"
+    )
+    assert comments_text(html) == (
+        "Stretching, standing, and staying active is one of the most important"
+        " things you can do. The Geller desk adjusts from 29 to 48 inches.\n"
+        "The Oceanside 9-piece Seating Set is a great way to turn the patio into a"
+        " room."
+    )
+    assert comments_text("<!-- DO NOT REMOVE THIS --><div></div>") is None
+
+
+@pytest.mark.parametrize(
+    "name, stock",
+    [
+        ("bedroom_piece_sets", "InStock"),
+        ("outdoor_colours", "InStock"),
+        ("gallery_with_video", "OutOfStock"),
+    ],
+)
+def test_variant_pages_take_stock_from_their_variants(costco_page, name, stock):
+    """A page with variants has no offer on the product in its JSON-LD, only one
+    per variant: read as unknown, every such product showed In Stock."""
+    r = costco_page(name)
+    assert r.offer.availability == stock
+    assert all(v.offer and v.offer.availability for v in r.variants)
+    assert "no stock status" not in r.warnings

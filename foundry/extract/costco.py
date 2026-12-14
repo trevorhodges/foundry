@@ -34,7 +34,7 @@ from foundry.records import (
 )
 
 VENDOR = "costco"
-PARSER_VERSION = "costco-2"
+PARSER_VERSION = "costco-3"
 
 _URL_ITEM = (
     re.compile(r"/p/-/[^/]+/(\d+)"),
@@ -85,6 +85,12 @@ def _first_object(localized: Any) -> Any:
         if localized and isinstance(localized[0], dict):
             return localized[0].get("object")
     return None
+
+
+def _availability(offer: Any) -> str | None:
+    """A schema.org availability's last part: "InStock", "OutOfStock", ..."""
+    value = clean(offer.get("availability")) if isinstance(offer, dict) else None
+    return value.rsplit("/", 1)[-1] if value else None
 
 
 def _money(value: Any) -> str | None:
@@ -210,6 +216,7 @@ class _Page:
 
     def _variants(self) -> list[Variant]:
         variants = []
+        stock = self.variant_availability()
         for child in self.product.get("childCatalogData") or []:
             sku = clean(child.get("id"))
             if not sku:
@@ -232,6 +239,7 @@ class _Page:
                     options=options,
                     title=self.s(desc.get("shortDescription")),
                     selected=sku == self.selected,
+                    offer=Offer(availability=stock[sku]) if sku in stock else None,
                     images=[Image(url=hero, position=0, variant_sku=sku)]
                     if hero
                     else [],
@@ -258,17 +266,41 @@ class _Page:
             )
         return variants
 
+    def variant_availability(self) -> dict[str, str]:
+        """Stock per variant sku, from the JSON-LD hasVariant offers."""
+        out = {}
+        for v in self.ld_product.get("hasVariant") or []:
+            if not isinstance(v, dict):
+                continue
+            offers = v.get("offers") or {}
+            if isinstance(offers, list):
+                offers = offers[0] if offers else {}
+            sku, status = clean(v.get("sku")), _availability(offers)
+            if sku and status:
+                out[sku] = status
+        return out
+
+    def _variants_availability(self) -> str | None:
+        """A page with colour variants puts stock on each variant's offer and
+        none on the product's: in stock if any variant is, else out of stock."""
+        statuses = set(self.variant_availability().values())
+        if not statuses:
+            return None
+        if statuses <= {"OutOfStock", "SoldOut", "Discontinued"}:
+            return "OutOfStock"
+        return "InStock" if "InStock" in statuses else sorted(statuses)[0]
+
     def _offer(self) -> Offer | None:
         info = self.obj(self.details.get("priceInfo"))
         shown = self.obj(info.get("displayPrice"))
         ld_offer = self.ld_product.get("offers") or {}
         if isinstance(ld_offer, list):
             ld_offer = ld_offer[0] if ld_offer else {}
-        availability = clean(ld_offer.get("availability"))
+        availability = _availability(ld_offer) or self._variants_availability()
         offer = Offer(
             price=_money(shown.get("deliveredPrice") or shown.get("onlinePrice")),
             currency=clean(shown.get("currency")),
-            availability=availability.rsplit("/", 1)[-1] if availability else None,
+            availability=availability,
         )
         reductions = (
             self.obj(info.get("discounts")).get("temporaryPriceReductions") or []
