@@ -1,0 +1,26 @@
+{
+ "fetch_id": "63d6e628dc5b4d319404c203ad73b132",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/bayside-furnishings-wood-foosball-table/100507782",
+ "url_key": "acac65f1112ebe16",
+ "final_url": "https://www.costco.com/p/-/bayside-furnishings-wood-foosball-table/100507782",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "1ab23e013ff596daa7d9a68053f6f6641d0d04691e984030f89f66652e6b1e19",
+ "bytes": 3431615,
+ "object_key": "pages/costco/acac65f1112ebe16/20261213T130710323Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T13:07:10.323319Z",
+ "elapsed_ms": 3125,
+ "billed": false
+}

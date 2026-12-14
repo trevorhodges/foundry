@@ -1,0 +1,26 @@
+{
+ "fetch_id": "5fed2e928f49406c9b972e5c0714d362",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/bridgeport-lingerie-chest/100399365",
+ "url_key": "b82a85fb4226bf79",
+ "final_url": "https://www.costco.com/p/-/bridgeport-lingerie-chest/100399365",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "1ef6b0d88e09b26f283e92e4bb5ec036580e90fcfa6694af88599a07ed89fc7d",
+ "bytes": 3315452,
+ "object_key": "pages/costco/b82a85fb4226bf79/20261213T100816417Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T10:08:16.417431Z",
+ "elapsed_ms": 3024,
+ "billed": false
+}

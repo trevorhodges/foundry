@@ -1,0 +1,26 @@
+{
+ "fetch_id": "8a31ac1e6d3548feb03e36b01d441be9",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/thomasville-darius-executive-office-chair/100751630",
+ "url_key": "efdca279700b091c",
+ "final_url": "https://www.costco.com/p/-/thomasville-darius-executive-office-chair/100751630",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "8d0bfc808c03116556783cdb42a552a7251ff6f008593d3bf686f033aaf061d1",
+ "bytes": 3325851,
+ "object_key": "pages/costco/efdca279700b091c/20261213T211639827Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T21:16:39.827131Z",
+ "elapsed_ms": 3123,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "27e1b8561db74d159eaf023055a956b5",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/torsten-california-king-bedroom-collection-in-brown/100217435",
+ "url_key": "3e4c2b158f91fcd5",
+ "final_url": "https://www.costco.com/p/-/torsten-california-king-bedroom-collection-in-brown/100217435",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "0cd768724b0deac8208e5e84ee4fbadacad85d2adb16e46911541d3da80f8a02",
+ "bytes": 3410416,
+ "object_key": "pages/costco/3e4c2b158f91fcd5/20261213T040009135Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T04:00:09.135607Z",
+ "elapsed_ms": 2840,
+ "billed": false
+}

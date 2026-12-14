@@ -1,0 +1,26 @@
+{
+ "fetch_id": "9dcaeac2759f41858e467d8f180ac76b",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/woodston-fabric-power-reclining-sectional-with-power-headrests/100754816",
+ "url_key": "020364781153512f",
+ "final_url": "https://www.costco.com/p/-/woodston-fabric-power-reclining-sectional-with-power-headrests/100754816",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "6111d4be1bf71c0801bde332e4090a6b4e12c677cb271b2a4189e87e555a4ac3",
+ "bytes": 3403938,
+ "object_key": "pages/costco/020364781153512f/20261213T212514414Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T21:25:14.414416Z",
+ "elapsed_ms": 3172,
+ "billed": false
+}

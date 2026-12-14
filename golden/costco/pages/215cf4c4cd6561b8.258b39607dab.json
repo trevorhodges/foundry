@@ -1,0 +1,26 @@
+{
+ "fetch_id": "0877b31a9c6f4e32b9365b64a6cebe96",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/midtown-7-piece-dining-table-set/100689031",
+ "url_key": "215cf4c4cd6561b8",
+ "final_url": "https://www.costco.com/p/-/midtown-7-piece-dining-table-set/100689031",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "258b39607dab08f403b9c43196854bafe340f92c351e328a738fc84a49b06d10",
+ "bytes": 3416839,
+ "object_key": "pages/costco/215cf4c4cd6561b8/20261213T180102155Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T18:01:02.155630Z",
+ "elapsed_ms": 3146,
+ "billed": false
+}

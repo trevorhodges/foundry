@@ -1,0 +1,26 @@
+{
+ "fetch_id": "f6251d3fc24f47ce81cd12d7a3bee965",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/mount-royal-5-piece-king-bedroom-set/100233970",
+ "url_key": "53644bcd9048de01",
+ "final_url": "https://www.costco.com/p/-/mount-royal-5-piece-king-bedroom-set/100233970",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "ff9ba256a741755da43c3cd96fe0cba2c4c0caa4f577b38a736589b5b922e8d9",
+ "bytes": 3574651,
+ "object_key": "pages/costco/53644bcd9048de01/20261213T041324141Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T04:13:24.141789Z",
+ "elapsed_ms": 3013,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "292adf49813243df9abc2d62b0b89876",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/cosco-3-wide-step-folding-step-stool/100573504",
+ "url_key": "c48df64672eea162",
+ "final_url": "https://www.costco.com/p/-/cosco-3-wide-step-folding-step-stool/100573504",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "98d5e310398f3ac2df721343b34c24062da5a2fb6ae785597f6933fe4a9a5ab1",
+ "bytes": 3285865,
+ "object_key": "pages/costco/c48df64672eea162/20261213T151256688Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T15:12:56.688328Z",
+ "elapsed_ms": 3003,
+ "billed": false
+}

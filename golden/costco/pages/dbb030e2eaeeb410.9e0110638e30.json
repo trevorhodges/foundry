@@ -1,0 +1,26 @@
+{
+ "fetch_id": "7dd45e75f0c4463182f36dc8710e945c",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/vega-66-accent-console/100665662",
+ "url_key": "dbb030e2eaeeb410",
+ "final_url": "https://www.costco.com/p/-/vega-66-accent-console/100665662",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "9e0110638e30df2c2efe1380e4778caaac873bf3f17c8fd89c33acf4fd602d22",
+ "bytes": 3352721,
+ "object_key": "pages/costco/dbb030e2eaeeb410/20261213T164722362Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T16:47:22.362696Z",
+ "elapsed_ms": 3064,
+ "billed": false
+}

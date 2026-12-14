@@ -1,0 +1,26 @@
+{
+ "fetch_id": "10a0e3ce9d8d45f5afd361a72932cb8c",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/norah-bedroom-collection-in-white/100324764",
+ "url_key": "e012bc408384f98c",
+ "final_url": "https://www.costco.com/p/-/norah-bedroom-collection-in-white/100324764",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "3d5469a498cf7edd3658aeb758c801d659192364c94022fdc39a89f14ed58204",
+ "bytes": 3481951,
+ "object_key": "pages/costco/e012bc408384f98c/20261213T064628218Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T06:46:28.218108Z",
+ "elapsed_ms": 2957,
+ "billed": false
+}

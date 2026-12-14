@@ -1,0 +1,26 @@
+{
+ "fetch_id": "f4889aaf4f3341d0bc199438fca3e00a",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/satin-nickel-cabinet-knob-10-pack/100154318",
+ "url_key": "686c90de992c2e8b",
+ "final_url": "https://www.costco.com/p/-/satin-nickel-cabinet-knob-10-pack/100154318",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "ebd9abca49bfbb0dbda0c060582dd53417386ea2b2ccb88cc6addf900b97f884",
+ "bytes": 3250314,
+ "object_key": "pages/costco/686c90de992c2e8b/20261213T032328488Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T03:23:28.488573Z",
+ "elapsed_ms": 3391,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "6b364f7b4f404d448c086df0ea657868",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/licensed-5-piece-twin-bed-set-minnie-mouse/100714684",
+ "url_key": "3dc691b238bd073e",
+ "final_url": "https://www.costco.com/p/-/licensed-5-piece-twin-bed-set-minnie-mouse/100714684",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "6a074e1889414539c82b79fc845224e715fe490ada4fd070f83b3cd56474996d",
+ "bytes": 3271946,
+ "object_key": "pages/costco/3dc691b238bd073e/20261213T193103832Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T19:31:03.832115Z",
+ "elapsed_ms": 3163,
+ "billed": false
+}

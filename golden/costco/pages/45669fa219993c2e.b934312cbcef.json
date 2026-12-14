@@ -1,0 +1,26 @@
+{
+ "fetch_id": "35bfdcb4c33340d985c63ae853f6978f",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/messina-leather-power-reclining-sofa-with-power-headrests/100653426",
+ "url_key": "45669fa219993c2e",
+ "final_url": "https://www.costco.com/p/-/messina-leather-power-reclining-sofa-with-power-headrests/100653426",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "b934312cbceffa91dd9de8f64a4ca3197e7319212fa6c83d0c9256cf232a3fee",
+ "bytes": 3645677,
+ "object_key": "pages/costco/45669fa219993c2e/20261213T155223730Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T15:52:23.730148Z",
+ "elapsed_ms": 3210,
+ "billed": false
+}

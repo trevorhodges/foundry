@@ -1,0 +1,26 @@
+{
+ "fetch_id": "47029ab9045645ce96e304994bc389aa",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/barcalounger-bradford-6-piece-leather-reclining-sectional/100757408",
+ "url_key": "9ab895969f959f23",
+ "final_url": "https://www.costco.com/p/-/barcalounger-bradford-6-piece-leather-reclining-sectional/100757408",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "7e1772b6498cb1c8fec8b821a2134778208d8c625c3b45ca05420ea44111874a",
+ "bytes": 3388712,
+ "object_key": "pages/costco/9ab895969f959f23/20261213T215153070Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T21:51:53.070886Z",
+ "elapsed_ms": 3058,
+ "billed": false
+}

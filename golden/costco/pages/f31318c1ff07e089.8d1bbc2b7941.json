@@ -1,0 +1,26 @@
+{
+ "fetch_id": "7e4d4a7ad7e249a784411f73598ae4ea",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/serenity-bedroom-collection/100687357",
+ "url_key": "f31318c1ff07e089",
+ "final_url": "https://www.costco.com/p/-/serenity-bedroom-collection/100687357",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "8d1bbc2b7941680e5d03a9c290176f3a89abd1a5c6a85b4ebcb80ac1370c47df",
+ "bytes": 3482965,
+ "object_key": "pages/costco/f31318c1ff07e089/20261213T174946914Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T17:49:46.914348Z",
+ "elapsed_ms": 3043,
+ "billed": false
+}

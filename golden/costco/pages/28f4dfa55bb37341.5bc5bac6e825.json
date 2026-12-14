@@ -1,0 +1,26 @@
+{
+ "fetch_id": "664198d339bd4fddb65c2b247c183a10",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/urban-islands-fire-table-by-bull-outdoor-products/100047660",
+ "url_key": "28f4dfa55bb37341",
+ "final_url": "https://www.costco.com/p/-/urban-islands-fire-table-by-bull-outdoor-products/100047660",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "5bc5bac6e8254cff1106e3d8ad23816daed762d3e7686d9c0fb46530304ee310",
+ "bytes": 3347017,
+ "object_key": "pages/costco/28f4dfa55bb37341/20261213T021548317Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T02:15:48.317610Z",
+ "elapsed_ms": 3074,
+ "billed": false
+}

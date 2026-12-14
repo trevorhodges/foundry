@@ -1,0 +1,26 @@
+{
+ "fetch_id": "a92941f3c988423bb35b26fc9794ffdf",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/burlington-9-piece-outdoor-patio-dining-set/100661869",
+ "url_key": "7432c5bfea4bcb5d",
+ "final_url": "https://www.costco.com/p/-/burlington-9-piece-outdoor-patio-dining-set/100661869",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "8901a397563d44a77220cb58eea8dbf875a076130bf14e5cd3f04cbaa6809f8b",
+ "bytes": 3358678,
+ "object_key": "pages/costco/7432c5bfea4bcb5d/20261213T163416219Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T16:34:16.219466Z",
+ "elapsed_ms": 3023,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "00de5d1fb2ee4336a5d57bdf0c48689e",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/north-haven-bedroom-collection/100699431",
+ "url_key": "df0025968d0cd6cb",
+ "final_url": "https://www.costco.com/p/-/north-haven-bedroom-collection/100699431",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "4b6b99a83ae59cfbff7b58d17bced87a26ba5fda88e472523d52cfe7ca2d4069",
+ "bytes": 3474166,
+ "object_key": "pages/costco/df0025968d0cd6cb/20261213T182917677Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T18:29:17.677170Z",
+ "elapsed_ms": 2658,
+ "billed": false
+}

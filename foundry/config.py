@@ -15,5 +15,10 @@ def bronze_root() -> Path:
     )
 
 
+def golden_root() -> Path:
+    """The golden set: selections, pinned pages and verified values (committed)."""
+    return Path(os.environ.get("FOUNDRY_GOLDEN", FOUNDRY_ROOT / "golden"))
+
+
 def silver_root() -> Path:
     return Path(os.environ.get("FOUNDRY_SILVER", FOUNDRY_ROOT / "silver"))

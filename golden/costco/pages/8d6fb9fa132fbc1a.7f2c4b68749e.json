@@ -1,0 +1,26 @@
+{
+ "fetch_id": "37e7f700c75a4fa684a70d5a2463ec5f",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/simmons-kids-ariel-7-piece-nursery-furniture-set-with-glider-chair/100537429",
+ "url_key": "8d6fb9fa132fbc1a",
+ "final_url": "https://www.costco.com/p/-/simmons-kids-ariel-7-piece-nursery-furniture-set-with-glider-chair/100537429",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "7f2c4b68749ef3ee2abf11a4fcf4b8e447d7a28bbf1a0e7fb02322535bae25a7",
+ "bytes": 3306929,
+ "object_key": "pages/costco/8d6fb9fa132fbc1a/20261213T143515910Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T14:35:15.910157Z",
+ "elapsed_ms": 3138,
+ "billed": false
+}

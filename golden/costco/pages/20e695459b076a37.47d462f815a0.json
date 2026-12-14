@@ -1,0 +1,26 @@
+{
+ "fetch_id": "ad6075a776c54159b2d5e973d5acedd3",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/sirio-richmond-9-piece-outdoor-patio-dining-set/100473354",
+ "url_key": "20e695459b076a37",
+ "final_url": "https://www.costco.com/p/-/sirio-richmond-9-piece-outdoor-patio-dining-set/100473354",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "47d462f815a0939e8a779904dd078ea0ba92088985c62ac8fcce9e05843379bc",
+ "bytes": 3551425,
+ "object_key": "pages/costco/20e695459b076a37/20261213T120931054Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T12:09:31.054238Z",
+ "elapsed_ms": 2968,
+ "billed": false
+}

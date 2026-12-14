@@ -1,0 +1,26 @@
+{
+ "fetch_id": "f8f58a519d8144e8a19abadf3a47146d",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/sirio-aberdeen-5-piece-modular-outdoor-patio-seating-set/100651954",
+ "url_key": "7adb888f5de94362",
+ "final_url": "https://www.costco.com/p/-/sirio-aberdeen-5-piece-modular-outdoor-patio-seating-set/100651954",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "3efbf187d97ce1e6dfd346fcb182f0e5442c64552b8051e08e56a7d91aaf1120",
+ "bytes": 3471274,
+ "object_key": "pages/costco/7adb888f5de94362/20261213T153032210Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T15:30:32.210508Z",
+ "elapsed_ms": 3010,
+ "billed": false
+}

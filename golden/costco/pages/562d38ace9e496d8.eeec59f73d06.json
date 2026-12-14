@@ -1,0 +1,26 @@
+{
+ "fetch_id": "ff347254aaf74443b43b0882c3588f31",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/jordenne-4-piece-king-bedroom-set/100350425",
+ "url_key": "562d38ace9e496d8",
+ "final_url": "https://www.costco.com/p/-/jordenne-4-piece-king-bedroom-set/100350425",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "eeec59f73d067346af13e30e6b97e97c1a412849a269b80e88f7bb572c7c4cfe",
+ "bytes": 3365697,
+ "object_key": "pages/costco/562d38ace9e496d8/20261213T071945277Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T07:19:45.277796Z",
+ "elapsed_ms": 3126,
+ "billed": false
+}

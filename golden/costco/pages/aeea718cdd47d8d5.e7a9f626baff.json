@@ -1,0 +1,26 @@
+{
+ "fetch_id": "fdff310769b84868a074539af986a854",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/tresanti-bennson-tv-console-with-classicflame-coolglow-2-in-1-electric-fireplace-and-fan/100774173",
+ "url_key": "aeea718cdd47d8d5",
+ "final_url": "https://www.costco.com/p/-/tresanti-bennson-tv-console-with-classicflame-coolglow-2-in-1-electric-fireplace-and-fan/100774173",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "e7a9f626baff8df1892c36df9f79d585502d9d59f00e7b65426d4a4da3faa87b",
+ "bytes": 3367808,
+ "object_key": "pages/costco/aeea718cdd47d8d5/20261213T225913155Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T22:59:13.155533Z",
+ "elapsed_ms": 3196,
+ "billed": false
+}

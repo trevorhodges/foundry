@@ -1,0 +1,26 @@
+{
+ "fetch_id": "61e0647ff29d493e894cdfe795095c93",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/crossings-7-piece-96-dining-set/100760116",
+ "url_key": "15367d122308a7f8",
+ "final_url": "https://www.costco.com/p/-/crossings-7-piece-96-dining-set/100760116",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "405a9bec2b307407656ebeb45a6a131f050954bb1f8c9e6d5c0ab78b566dee8f",
+ "bytes": 3398181,
+ "object_key": "pages/costco/15367d122308a7f8/20261213T220844288Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T22:08:44.288593Z",
+ "elapsed_ms": 3071,
+ "billed": false
+}

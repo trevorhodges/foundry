@@ -1,0 +1,26 @@
+{
+ "fetch_id": "05dc1f8f7f4b4f49b3b59f65f2364a25",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/beautyrest-memory-aire-18-pillowtop-memory-foam-queen-air-bed/100704033",
+ "url_key": "8d331433c55b0480",
+ "final_url": "https://www.costco.com/p/-/beautyrest-memory-aire-18-pillowtop-memory-foam-queen-air-bed/100704033",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "3996a9b7322fa35ace6e528d7b0f7b5581e4e720a513d05aae7b861d6f96eca0",
+ "bytes": 3315215,
+ "object_key": "pages/costco/8d331433c55b0480/20261213T184835084Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T18:48:35.084554Z",
+ "elapsed_ms": 2958,
+ "billed": false
+}

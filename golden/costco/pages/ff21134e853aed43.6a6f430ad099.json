@@ -1,0 +1,26 @@
+{
+ "fetch_id": "1ccfae1b56be410392282b99d1660066",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/ekornes-stressless-magic-classic-recliner-ottoman/100672985",
+ "url_key": "ff21134e853aed43",
+ "final_url": "https://www.costco.com/p/-/ekornes-stressless-magic-classic-recliner-ottoman/100672985",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "6a6f430ad09926ee02e8c6a4e674adade60bc9cc676972bc932c367c864245d0",
+ "bytes": 3481501,
+ "object_key": "pages/costco/ff21134e853aed43/20261213T170822968Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T17:08:22.968436Z",
+ "elapsed_ms": 2899,
+ "billed": false
+}

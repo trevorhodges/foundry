@@ -1,0 +1,24 @@
+{
+ "fetch_id": "8648c92a44364018998e0e23aa5ad671",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/dps-centurion-gaming-chair-with-adjustable-headrest.product.4000192257.html",
+ "url_key": "533cdc6d55e8a2c2",
+ "final_url": "https://www.costco.com/p/-/dps-centurion-gaming-chair-with-adjustable-headrest/4000192257",
+ "fetcher": "zyte",
+ "options": {
+  "mode": "browser",
+  "retries": 1
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "7f39ffdfb4fc9217b8a790d0f80f63712ec8f5fa9e99866b0e10bccff7d8feb5",
+ "bytes": 3440780,
+ "object_key": "pages/costco/533cdc6d55e8a2c2/20261212T232721869Z.zyte.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-12T23:27:21.869952Z",
+ "elapsed_ms": 105921,
+ "billed": true
+}

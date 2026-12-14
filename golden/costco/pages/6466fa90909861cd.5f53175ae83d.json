@@ -1,0 +1,26 @@
+{
+ "fetch_id": "d0fc84647749454f90c4fd7ef04ed44c",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/max-and-mia-ladies-lounge-set/100763506",
+ "url_key": "6466fa90909861cd",
+ "final_url": "https://www.costco.com/p/-/max-and-mia-ladies-lounge-set/100763506",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "5f53175ae83dba33a40f6383854fca5ac581aa1274225d5dce72ff4fba5b3dee",
+ "bytes": 3538209,
+ "object_key": "pages/costco/6466fa90909861cd/20261213T224000987Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T22:40:00.987074Z",
+ "elapsed_ms": 3111,
+ "billed": false
+}

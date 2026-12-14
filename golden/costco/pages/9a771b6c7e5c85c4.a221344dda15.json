@@ -1,0 +1,26 @@
+{
+ "fetch_id": "8d7520930d844a00b2ccb4cb4a1a55a4",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/katerina-3-piece-occasional-table-collection/100730126",
+ "url_key": "9a771b6c7e5c85c4",
+ "final_url": "https://www.costco.com/p/-/katerina-3-piece-occasional-table-collection/100730126",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "a221344dda1564024b51711afbb0e18b695ced9c70815ccd9326b56aa528bdb4",
+ "bytes": 3292911,
+ "object_key": "pages/costco/9a771b6c7e5c85c4/20261213T203113148Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T20:31:13.148523Z",
+ "elapsed_ms": 3046,
+ "billed": false
+}

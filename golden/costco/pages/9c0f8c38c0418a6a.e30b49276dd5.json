@@ -1,0 +1,26 @@
+{
+ "fetch_id": "ac2e0a3ded6c446c9cfd038823a0c6f8",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/allspace-5-piece-modular-outdoor-patio-set/100695519",
+ "url_key": "9c0f8c38c0418a6a",
+ "final_url": "https://www.costco.com/p/-/allspace-5-piece-modular-outdoor-patio-set/100695519",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "e30b49276dd532d30297599a1bbae3e6b5b5a79ad9bd5091468499c04cd89404",
+ "bytes": 3540300,
+ "object_key": "pages/costco/9c0f8c38c0418a6a/20261213T182207204Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T18:22:07.204811Z",
+ "elapsed_ms": 3048,
+ "billed": false
+}

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "159616f1aa2a420dbabb3d9c5ad635c0",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/picnic-table-centerpiece/100768582",
+ "url_key": "a70e65e31b4b6268",
+ "final_url": "https://www.costco.com/p/-/picnic-table-centerpiece/100768582",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "95437a7d2a813e1dc3a53b94078f79df0c8ff3a5adec67949a9cf7ec53cc9464",
+ "bytes": 3288809,
+ "object_key": "pages/costco/a70e65e31b4b6268/20261213T224612573Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T22:46:12.573866Z",
+ "elapsed_ms": 3061,
+ "billed": false
+}

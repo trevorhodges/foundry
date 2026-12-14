@@ -1,0 +1,26 @@
+{
+ "fetch_id": "72c4f8f946bf4f1e89831dc94e791bae",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/barcalounger-ridgefield-leather-pushback-recliner/100761255",
+ "url_key": "a49f287a83f2aad5",
+ "final_url": "https://www.costco.com/p/-/barcalounger-ridgefield-leather-pushback-recliner/100761255",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "6806e9f8eaf7bc4636cc2409240edf4a4fc717d8824deb8e2faa60892ebba8c2",
+ "bytes": 3326127,
+ "object_key": "pages/costco/a49f287a83f2aad5/20261213T222604784Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T22:26:04.784832Z",
+ "elapsed_ms": 3153,
+ "billed": false
+}

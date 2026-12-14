@@ -1,0 +1,1171 @@
+{
+ "vendor": "costco",
+ "seed": 20261213,
+ "products": [
+  {
+   "group": "edge",
+   "reason": "colour variants",
+   "url_key": "636fcbb13085597d",
+   "content_sha256": "37df4e4ed8840d42a951fe5e0c460efa8a83091969042093614353f1c5a095b0",
+   "fetch_id": "eb03710657a647d3a3d2651dc1f4fa62",
+   "url": "https://www.costco.com/p/-/orion-full-wall-bed-with-shelving-and-fold-out-desk/100757456",
+   "title": "Orion Full Wall Bed with Shelving and Fold-Out Desk",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Murphy Beds & Wall Beds"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "colour variants",
+   "url_key": "7adb888f5de94362",
+   "content_sha256": "3efbf187d97ce1e6dfd346fcb182f0e5442c64552b8051e08e56a7d91aaf1120",
+   "fetch_id": "f8f58a519d8144e8a19abadf3a47146d",
+   "url": "https://www.costco.com/p/-/sirio-aberdeen-5-piece-modular-outdoor-patio-seating-set/100651954",
+   "title": "Sirio Aberdeen 5-piece Modular Outdoor Patio Seating Set",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Patio & Outdoor Furniture",
+    "Outdoor Patio Conversation Sets"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "piece-count variants",
+   "url_key": "3e4c2b158f91fcd5",
+   "content_sha256": "0cd768724b0deac8208e5e84ee4fbadacad85d2adb16e46911541d3da80f8a02",
+   "fetch_id": "27e1b8561db74d159eaf023055a956b5",
+   "url": "https://www.costco.com/p/-/torsten-california-king-bedroom-collection-in-brown/100217435",
+   "title": "Torsten California King Bedroom Collection in Brown",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "California King Bedroom Sets"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "piece-count variants",
+   "url_key": "df0025968d0cd6cb",
+   "content_sha256": "4b6b99a83ae59cfbff7b58d17bced87a26ba5fda88e472523d52cfe7ca2d4069",
+   "fetch_id": "00de5d1fb2ee4336a5d57bdf0c48689e",
+   "url": "https://www.costco.com/p/-/north-haven-bedroom-collection/100699431",
+   "title": "North Haven Bedroom Collection",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "King Bedroom Sets"
+   ],
+   "variants": 9,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 8 other variant(s) have one image each",
+    "description text is hidden in an HTML comment"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "bed-size variants",
+   "url_key": "e012bc408384f98c",
+   "content_sha256": "3d5469a498cf7edd3658aeb758c801d659192364c94022fdc39a89f14ed58204",
+   "fetch_id": "10a0e3ce9d8d45f5afd361a72932cb8c",
+   "url": "https://www.costco.com/p/-/norah-bedroom-collection-in-white/100324764",
+   "title": "Norah Bedroom Collection in White",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "King Bedroom Sets"
+   ],
+   "variants": 6,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 5 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "bed-size variants",
+   "url_key": "d02c9d4d4ba0c00e",
+   "content_sha256": "8efb865ed547fdf4a5343cf2380a2541d3f62dc740cd1a9c3ea50a63316807b6",
+   "fetch_id": "1a0c0fc6aae5415db4dfb93fd9ffe9a2",
+   "url": "https://www.costco.com/parkside-bedroom-collection.product.100333246.html",
+   "title": "Parkside Bedroom Collection",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "King Bedroom Sets"
+   ],
+   "variants": 12,
+   "warnings": [
+    "gallery covers only the selected variant; 11 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "eight or more variants",
+   "url_key": "f31318c1ff07e089",
+   "content_sha256": "8d1bbc2b7941680e5d03a9c290176f3a89abd1a5c6a85b4ebcb80ac1370c47df",
+   "fetch_id": "7e4d4a7ad7e249a784411f73598ae4ea",
+   "url": "https://www.costco.com/p/-/serenity-bedroom-collection/100687357",
+   "title": "Serenity Bedroom Collection",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "King Bedroom Sets"
+   ],
+   "variants": 12,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 11 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "sale price",
+   "url_key": "215cf4c4cd6561b8",
+   "content_sha256": "258b39607dab08f403b9c43196854bafe340f92c351e328a738fc84a49b06d10",
+   "fetch_id": "0877b31a9c6f4e32b9365b64a6cebe96",
+   "url": "https://www.costco.com/p/-/midtown-7-piece-dining-table-set/100689031",
+   "title": "Midtown 7-piece Dining Table Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Kitchen & Dining Room Furniture",
+    "Kitchen & Dining Room Sets",
+    "Dining Collections",
+    "Midtown"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "edge",
+   "reason": "sale price",
+   "url_key": "20e695459b076a37",
+   "content_sha256": "47d462f815a0939e8a779904dd078ea0ba92088985c62ac8fcce9e05843379bc",
+   "fetch_id": "ad6075a776c54159b2d5e973d5acedd3",
+   "url": "https://www.costco.com/p/-/sirio-richmond-9-piece-outdoor-patio-dining-set/100473354",
+   "title": "Sirio Richmond 9-piece Outdoor Patio Dining Set",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Patio & Outdoor Furniture",
+    "Outdoor Patio Dining Sets"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "edge",
+   "reason": "description shows no text",
+   "url_key": "8526408423e37a85",
+   "content_sha256": "76c710bfb12e62f3463b4b9c4c20f14dd7de9b043bddba171d4140061447858f",
+   "fetch_id": "b0487bfad9ee4ca88e39b3a3ff273b31",
+   "url": "https://www.costco.com/p/-/lifetime-kids-picnic-table/100808127",
+   "title": "Lifetime Kids Picnic Table",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Patio & Outdoor Furniture",
+    "Outdoor Patio Dining Sets"
+   ],
+   "variants": 1,
+   "warnings": [
+    "description shows no text"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "description shows no text",
+   "url_key": "51dfb9eabc9b8408",
+   "content_sha256": "41b67949c184304b87929469b9ea29bcd766edb271db1303b347322732a4d774",
+   "fetch_id": "cc61c4b1db1c45ff9a159a302bb91aca",
+   "url": "https://www.costco.com/p/-/tresanti-riley-tv-console/100796506",
+   "title": "Tresanti Riley TV Console",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Accent Cabinets & Chests"
+   ],
+   "variants": 1,
+   "warnings": [
+    "description text is hidden in an HTML comment",
+    "description shows no text"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "description hidden in a comment",
+   "url_key": "562d38ace9e496d8",
+   "content_sha256": "eeec59f73d067346af13e30e6b97e97c1a412849a269b80e88f7bb572c7c4cfe",
+   "fetch_id": "ff347254aaf74443b43b0882c3588f31",
+   "url": "https://www.costco.com/p/-/jordenne-4-piece-king-bedroom-set/100350425",
+   "title": "Jordenne 4-piece King Bedroom Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "King Bedroom Sets"
+   ],
+   "variants": 1,
+   "warnings": [
+    "description text is hidden in an HTML comment",
+    "description shows no text"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "variants named only in titles",
+   "url_key": "c82dd751eb6b6b09",
+   "content_sha256": "763c62f3e651700d95d0ecd94a0ca31371654c7758f77c5dd9752e60dc269683",
+   "fetch_id": "46ddac64be2d41ea9ad6043fc0ab0ba4",
+   "url": "https://www.costco.com/p/-/jordie-leather-pedestal-recliner/100806491",
+   "title": "Jordie Leather Pedestal Recliner",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Recliners"
+   ],
+   "variants": 2,
+   "warnings": [
+    "variants have no option attributes: only their titles differ",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "variants named only in titles",
+   "url_key": "28f4dfa55bb37341",
+   "content_sha256": "5bc5bac6e8254cff1106e3d8ad23816daed762d3e7686d9c0fb46530304ee310",
+   "fetch_id": "664198d339bd4fddb65c2b247c183a10",
+   "url": "https://www.costco.com/p/-/urban-islands-fire-table-by-bull-outdoor-products/100047660",
+   "title": "Urban Islands Fire Table by Bull Outdoor Products",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Patio & Outdoor Furniture",
+    "Outdoor Patio Fire Pit Sets"
+   ],
+   "variants": 2,
+   "warnings": [
+    "variants have no option attributes: only their titles differ",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each",
+    "description shows no text"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "gallery repeats a file name",
+   "url_key": "063bfa0789ac3b64",
+   "content_sha256": "c6007e71b4e3f15fa19f730ecc55ced179b3d179923ce7082e55337fa4f4450d",
+   "fetch_id": "5c9e704a5c53433bb3d8bbd5f7a90e78",
+   "url": "https://www.costco.com/p/-/polywood-portside-3-piece-outdoor-patio-shellback-adirondack-set/100381923",
+   "title": "POLYWOOD Portside 3-piece Outdoor Patio Shellback Adirondack Set",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Patio & Outdoor Furniture",
+    "Outdoor Patio Conversation Sets"
+   ],
+   "variants": 4,
+   "warnings": [
+    "no stock status",
+    "gallery repeats an image file name",
+    "gallery covers only the selected variant; 3 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "sectional",
+   "url_key": "020364781153512f",
+   "content_sha256": "6111d4be1bf71c0801bde332e4090a6b4e12c677cb271b2a4189e87e555a4ac3",
+   "fetch_id": "9dcaeac2759f41858e467d8f180ac76b",
+   "url": "https://www.costco.com/p/-/woodston-fabric-power-reclining-sectional-with-power-headrests/100754816",
+   "title": "Woodston Fabric Power Reclining Sectional with Power Headrests",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Sectional Sofas"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "edge",
+   "reason": "sectional",
+   "url_key": "27da36d58ec4fb0c",
+   "content_sha256": "11e99b471b296393d664f511ba87503441f486266fa12d07b74d1e6384392fbf",
+   "fetch_id": "e9ad0d27ea414b74a3d72edb5a186405",
+   "url": "https://www.costco.com/p/-/markham-leather-sectional-with-ottoman/100481791",
+   "title": "Markham Leather Sectional with Ottoman",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Sectional Sofas"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "edge",
+   "reason": "outdoor dining set",
+   "url_key": "7432c5bfea4bcb5d",
+   "content_sha256": "8901a397563d44a77220cb58eea8dbf875a076130bf14e5cd3f04cbaa6809f8b",
+   "fetch_id": "a92941f3c988423bb35b26fc9794ffdf",
+   "url": "https://www.costco.com/p/-/burlington-9-piece-outdoor-patio-dining-set/100661869",
+   "title": "Burlington 9-piece Outdoor Patio Dining Set",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Patio & Outdoor Furniture",
+    "Outdoor Patio Dining Sets"
+   ],
+   "variants": 1,
+   "warnings": [
+    "gallery repeats an image file name"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "no brand",
+   "url_key": "ceab0d0d3bf060ca",
+   "content_sha256": "b0fb05d09ba59fb73cbeb2028757172b3b3299ed55df57bdbf60fd86275f40e5",
+   "fetch_id": "5fdd32e0fefc428fbfdb8fb3594a95da",
+   "url": "https://www.costco.com/p/-/torsten-3-piece-occasional-table-set/100350964",
+   "title": "Torsten 3-piece Occasional Table Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Accent & Coffee Tables"
+   ],
+   "variants": 1,
+   "warnings": [
+    "gallery repeats an image file name"
+   ]
+  },
+  {
+   "group": "edge",
+   "reason": "one gallery image",
+   "url_key": "53644bcd9048de01",
+   "content_sha256": "ff9ba256a741755da43c3cd96fe0cba2c4c0caa4f577b38a736589b5b922e8d9",
+   "fetch_id": "f6251d3fc24f47ce81cd12d7a3bee965",
+   "url": "https://www.costco.com/p/-/mount-royal-5-piece-king-bedroom-set/100233970",
+   "title": "Mount Royal 5-piece King Bedroom Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "King Bedroom Sets"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "include",
+   "reason": "gaming chair (Computers)",
+   "url_key": "533cdc6d55e8a2c2",
+   "content_sha256": "7f39ffdfb4fc9217b8a790d0f80f63712ec8f5fa9e99866b0e10bccff7d8feb5",
+   "fetch_id": "8648c92a44364018998e0e23aa5ad671",
+   "url": "https://www.costco.com/dps-centurion-gaming-chair-with-adjustable-headrest.product.4000192257.html",
+   "title": "DPS Centurion Gaming Chair with Adjustable Headrest",
+   "breadcrumbs": [
+    "Computers",
+    "PC Gaming",
+    "Gaming Chairs"
+   ],
+   "variants": 1,
+   "warnings": [
+    "no stock status",
+    "description text is hidden in an HTML comment"
+   ]
+  },
+  {
+   "group": "include",
+   "reason": "garage storage cabinet",
+   "url_key": "c0a5bd7c5a35c9b5",
+   "content_sha256": "2676779c288367bd5c38eb6cc4a33e66e8ac330576f43511c3abd05d7034c34a",
+   "fetch_id": "ab2ed00de654494ca85d838854690212",
+   "url": "https://www.costco.com/p/-/newage-products-pro-30-series-storage-cabinet-14-piece-set/100247311",
+   "title": "NewAge Products Pro 3.0 Series Storage Cabinet 14-piece Set",
+   "breadcrumbs": [
+    "Home Improvement",
+    "Garage",
+    "Garage Storage & Organization",
+    "Storage & Garage Cabinets"
+   ],
+   "variants": 8,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 7 other variant(s) have one image each",
+    "description shows no text"
+   ]
+  },
+  {
+   "group": "include",
+   "reason": "bath cabinet",
+   "url_key": "83c8d64d2e82d0b2",
+   "content_sha256": "d0088507a44c4adfc5b7be45e02e00805c8633a58a506be2e3c74568faf6b337",
+   "fetch_id": "afd5288eef5d448d9151f787e6630e08",
+   "url": "https://www.costco.com/p/-/ove-decors-carlow-medicine-cabinet/100410415",
+   "title": "OVE Decors Carlow Medicine Cabinet",
+   "breadcrumbs": [
+    "Home Improvement",
+    "Bathroom Remodel & Renovations",
+    "Bathroom Hardware"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each",
+    "description shows no text"
+   ]
+  },
+  {
+   "group": "include",
+   "reason": "game table",
+   "url_key": "acac65f1112ebe16",
+   "content_sha256": "1ab23e013ff596daa7d9a68053f6f6641d0d04691e984030f89f66652e6b1e19",
+   "fetch_id": "63d6e628dc5b4d319404c203ad73b132",
+   "url": "https://www.costco.com/p/-/bayside-furnishings-wood-foosball-table/100507782",
+   "title": "Bayside Furnishings Wood Foosball Table",
+   "breadcrumbs": [
+    "Sports & Fitness",
+    "Game Room",
+    "Air Hockey & Foosball Tables"
+   ],
+   "variants": 1,
+   "warnings": [
+    "description shows no text"
+   ]
+  },
+  {
+   "group": "include",
+   "reason": "camping or tailgate table",
+   "url_key": "e6e906efd7322fb9",
+   "content_sha256": "97b3593432fecf3205e3e70e9416d5e97a0d899e605ca50d48d61f53e6e6f046",
+   "fetch_id": "df31fda38ed14bb891e55cfda8c46e1d",
+   "url": "https://www.costco.com/p/-/ncaa-deluxe-stadium-mesh-table/100351410",
+   "title": "NCAA Deluxe Stadium Mesh Table",
+   "breadcrumbs": [
+    "Sports & Fitness",
+    "Camping Gear",
+    "Camping Accessories"
+   ],
+   "variants": 3,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 2 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "include",
+   "reason": "outdoor fire table",
+   "url_key": "2487b53409102b6e",
+   "content_sha256": "d58a9a6594bb68e6bd032717d0aa3336e5f4167f3f500cabee0c2e1d352029cf",
+   "fetch_id": "1756fa3d53ac41499be944a69fd64a8c",
+   "url": "https://www.costco.com/p/-/sunbeam-contemporary-aluminum-fire-table/100670800",
+   "title": "Sunbeam Contemporary Aluminum Fire Table",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Outdoor Heating & Cooling",
+    "Fire Pits & Fire Pit Tables"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "include",
+   "reason": "nursery furniture (Baby)",
+   "url_key": "8d6fb9fa132fbc1a",
+   "content_sha256": "7f2c4b68749ef3ee2abf11a4fcf4b8e447d7a28bbf1a0e7fb02322535bae25a7",
+   "fetch_id": "37e7f700c75a4fa684a70d5a2463ec5f",
+   "url": "https://www.costco.com/p/-/simmons-kids-ariel-7-piece-nursery-furniture-set-with-glider-chair/100537429",
+   "title": "Simmons Kids Ariel 7-piece Nursery Furniture Set with Glider Chair",
+   "breadcrumbs": [
+    "Baby",
+    "Nursery & Baby Furniture"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "include",
+   "reason": "bench in Bath",
+   "url_key": "4dd55a49a7ead591",
+   "content_sha256": "b479a06273c8b7dcb9ced9682533dfbaa8d4955a68e41eac36db608acff76824",
+   "fetch_id": "310870c2f09047cda30e3efa37a56669",
+   "url": "https://www.costco.com/p/-/jade-cast-stone-bench-with-handles/100773469",
+   "title": "Jade Cast Stone Bench with Handles",
+   "breadcrumbs": [
+    "Home & Kitchen",
+    "Bath",
+    "Bathroom Accessories & Scales"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "include",
+   "reason": "patio table in Lawn Care",
+   "url_key": "a70e65e31b4b6268",
+   "content_sha256": "95437a7d2a813e1dc3a53b94078f79df0c8ff3a5adec67949a9cf7ec53cc9464",
+   "fetch_id": "159616f1aa2a420dbabb3d9c5ad635c0",
+   "url": "https://www.costco.com/p/-/picnic-table-centerpiece/100768582",
+   "title": "Picnic Table Centerpiece",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Lawn Care & Gardening Supplies"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "reject",
+   "reason": "camping chair",
+   "url_key": "12d8d38abfe139a9",
+   "content_sha256": "ddd463c357aa17bc118daa380cce8e14cd711e4dea51294fbfa9c4f635acfa28",
+   "fetch_id": "4e70dc1d2309469e96579ceb179be9e3",
+   "url": "https://www.costco.com/p/-/tall-swivel-outdoor-chair/100478603",
+   "title": "Tall Swivel Outdoor Chair",
+   "breadcrumbs": [
+    "Sports & Fitness",
+    "Camping Gear",
+    "Beach & Camping Chairs"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "reject",
+   "reason": "air mattress",
+   "url_key": "8d331433c55b0480",
+   "content_sha256": "3996a9b7322fa35ace6e528d7b0f7b5581e4e720a513d05aae7b861d6f96eca0",
+   "fetch_id": "05dc1f8f7f4b4f49b3b59f65f2364a25",
+   "url": "https://www.costco.com/p/-/beautyrest-memory-aire-18-pillowtop-memory-foam-queen-air-bed/100704033",
+   "title": "Beautyrest Memory Aire 18\" Pillowtop Memory Foam Queen Air Bed",
+   "breadcrumbs": [
+    "Sports & Fitness",
+    "Camping Gear",
+    "Air Mattresses & Sleeping Pads"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "reject",
+   "reason": "bedding 'bed set'",
+   "url_key": "3dc691b238bd073e",
+   "content_sha256": "6a074e1889414539c82b79fc845224e715fe490ada4fd070f83b3cd56474996d",
+   "fetch_id": "6b364f7b4f404d448c086df0ea657868",
+   "url": "https://www.costco.com/p/-/licensed-5-piece-twin-bed-set-minnie-mouse/100714684",
+   "title": "Licensed 5-piece Twin Bed Set, Minnie Mouse",
+   "breadcrumbs": [
+    "Home & Kitchen",
+    "Bedding",
+    "Comforters",
+    "Comforter Sets"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "reject",
+   "reason": "cabinet knob",
+   "url_key": "686c90de992c2e8b",
+   "content_sha256": "ebd9abca49bfbb0dbda0c060582dd53417386ea2b2ccb88cc6addf900b97f884",
+   "fetch_id": "f4889aaf4f3341d0bc199438fca3e00a",
+   "url": "https://www.costco.com/p/-/satin-nickel-cabinet-knob-10-pack/100154318",
+   "title": "Satin Nickel Cabinet Knob 10-pack",
+   "breadcrumbs": [
+    "Home Improvement",
+    "Building Supplies",
+    "Interior Doors"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "reject",
+   "reason": "step stool",
+   "url_key": "c48df64672eea162",
+   "content_sha256": "98d5e310398f3ac2df721343b34c24062da5a2fb6ae785597f6933fe4a9a5ab1",
+   "fetch_id": "292adf49813243df9abc2d62b0b89876",
+   "url": "https://www.costco.com/p/-/cosco-3-wide-step-folding-step-stool/100573504",
+   "title": "COSCO 3 Wide Step Folding Step Stool",
+   "breadcrumbs": [
+    "Home Improvement",
+    "Tools & Hardware",
+    "Ladders"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "reject",
+   "reason": "unrelated department",
+   "url_key": "0142864180bc72fd",
+   "content_sha256": "9407f925675102c88a0ece805ade45d38f95ac91229d53fa3df18c3a7569278c",
+   "fetch_id": "76156576877948dfb103a27acd0d9b28",
+   "url": "https://www.costco.com/p/-/tea-forte-cherry-blossom-peach-blossom-loose-tea-bundle-with-fiore-sakura-teapot-steeping-cups/4000260157",
+   "title": "Tea Forte Cherry Blossom & Peach Blossom Loose Tea Bundle with Fiore Sakura Teapot & Steeping Cups",
+   "breadcrumbs": [
+    "Floral & Gift Baskets",
+    "Gift Baskets",
+    "Gift Baskets & Treats"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "reject",
+   "reason": "unrelated department",
+   "url_key": "efa5d4f4a95bfe22",
+   "content_sha256": "abf966ee12850699c043b7d2882070e6bf4dfdd584e270b8ab91647664b68942",
+   "fetch_id": "bc1c39ed537b4f969ced2b212cf85091",
+   "url": "https://www.costco.com/p/-/doordash-two-50-egift-cards/4000279552",
+   "title": "DoorDash - Two $50 eGift Cards",
+   "breadcrumbs": [
+    "Gift Cards & Tickets",
+    "Entertainment & Lifestyle Gift Cards"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "reject",
+   "reason": "unrelated department",
+   "url_key": "6466fa90909861cd",
+   "content_sha256": "5f53175ae83dba33a40f6383854fca5ac581aa1274225d5dce72ff4fba5b3dee",
+   "fetch_id": "d0fc84647749454f90c4fd7ef04ed44c",
+   "url": "https://www.costco.com/p/-/max-and-mia-ladies-lounge-set/100763506",
+   "title": "Max and Mia Ladies' Lounge Set",
+   "breadcrumbs": [
+    "Clothing, Luggage & Handbags",
+    "Clothing for Women",
+    "Pajamas & Loungewear for Women"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Bedroom Furniture > Bedroom Sets",
+   "url_key": "9dd0b64291a17ca8",
+   "content_sha256": "b87ed3d4252e1f676857dfe549eb9148ac1b6a5d24609be6f7f1cb3cd219a351",
+   "fetch_id": "82e994001be744ad8fe7272a6b238c9e",
+   "url": "https://www.costco.com/p/-/chambers-dual-storage-5-piece-queen-bedroom-set/100244931",
+   "title": "Chambers Dual Storage 5-piece Queen Bedroom Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "Queen Bedroom Sets"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Bedroom Furniture > Murphy Beds & Wall Beds",
+   "url_key": "4c1dd131c48862c4",
+   "content_sha256": "1cd42cb4a18cafe8aa7b3bd13a07f70dcd131a5ca803a83b732b0f02cd09079b",
+   "fetch_id": "c486658e865b43a89d7b7b9ae3f32eff",
+   "url": "https://www.costco.com/p/-/willow-full-wall-bed-with-25-storage-nightstand-with-upper-bookcase/100382866",
+   "title": "Willow Full Wall Bed with 25\" Storage, Nightstand with Upper Bookcase",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Murphy Beds & Wall Beds"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Bedroom Furniture > Dressers & Chest of Drawers",
+   "url_key": "b82a85fb4226bf79",
+   "content_sha256": "1ef6b0d88e09b26f283e92e4bb5ec036580e90fcfa6694af88599a07ed89fc7d",
+   "fetch_id": "5fed2e928f49406c9b972e5c0714d362",
+   "url": "https://www.costco.com/p/-/bridgeport-lingerie-chest/100399365",
+   "title": "Bridgeport Lingerie Chest",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Dressers & Chest of Drawers"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Bedroom Furniture > Beds & Bed Frames",
+   "url_key": "3638e8f7faec9ebf",
+   "content_sha256": "24a13e65597672c9f5d5538199f27947f1ffa5d37eee1c29b054be7fcb055c09",
+   "fetch_id": "2930acfcc88640fdbd1f5c5c00280d85",
+   "url": "https://www.costco.com/p/-/waveland-upholstered-king-bed-in-navy/100302575",
+   "title": "Waveland Upholstered King Bed in Navy",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Beds & Bed Frames"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Bedroom Furniture > Nightstands & Bedside Tables",
+   "url_key": "d41015b3e9285345",
+   "content_sha256": "7653338cf35dd69b69fb7adf5ef4d52f5321f8da7ea2e5d30eaa4237b7c60a36",
+   "fetch_id": "132596f90a46417f8cb3bfe45a65ec41",
+   "url": "https://www.costco.com/p/-/loma-point-nightstand-with-power/100763021",
+   "title": "Loma Point Nightstand with Power",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Nightstands & Bedside Tables"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Bedroom Furniture > Bedroom Sets",
+   "url_key": "c66e061c79977f06",
+   "content_sha256": "bdd7cdcd980891188314ab19f549cea4a4b8de5a706dcd309bdbb1f48c692460",
+   "fetch_id": "9c142649c1604088b2c0b3ccde0fdf18",
+   "url": "https://www.costco.com/p/-/mellina-california-king-bedroom-collection-in-gray/100119356",
+   "title": "Mellina California King Bedroom Collection in Gray",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "California King Bedroom Sets"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Bedroom Furniture > Murphy Beds & Wall Beds",
+   "url_key": "0636dff26a55065c",
+   "content_sha256": "ba8b38eaf68b570e7cacbd51009c2a6682f5721d7ae25d43ffaeba5824ccdf97",
+   "fetch_id": "00ace4f247504b74b7746ae8efc3f436",
+   "url": "https://www.costco.com/p/-/perth-queen-portrait-wall-bed-with-desk/100796484",
+   "title": "Perth Queen Portrait Wall Bed with Desk",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Murphy Beds & Wall Beds"
+   ],
+   "variants": 1,
+   "warnings": [
+    "description text is hidden in an HTML comment"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Bedroom Furniture > Dressers & Chest of Drawers",
+   "url_key": "0e732c5a6f9c2edf",
+   "content_sha256": "df27a0b4a5a3b42b102d36374b77f755552fff476905b86b2b8d39bf68ed6ffc",
+   "fetch_id": "4cd0255883b740dab456692f869c661f",
+   "url": "https://www.costco.com/p/-/fergus-drawer-chest/100570694",
+   "title": "Fergus Drawer Chest",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Dressers & Chest of Drawers"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Living Room Furniture > Sectional Sofas",
+   "url_key": "9ab895969f959f23",
+   "content_sha256": "7e1772b6498cb1c8fec8b821a2134778208d8c625c3b45ca05420ea44111874a",
+   "fetch_id": "47029ab9045645ce96e304994bc389aa",
+   "url": "https://www.costco.com/p/-/barcalounger-bradford-6-piece-leather-reclining-sectional/100757408",
+   "title": "Barcalounger Bradford 6-piece Leather Reclining Sectional",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Sectional Sofas"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Living Room Furniture > Accent Cabinets & Chests",
+   "url_key": "81b944c4b5e1d84f",
+   "content_sha256": "1c6831a5f7a0cbb794fda12416157bec4210e79e7e4c9b2a6d86476e8d6159ba",
+   "fetch_id": "947a53d69bfc434e9307f76e8b699db5",
+   "url": "https://www.costco.com/p/-/hudson-ferry-sideboard/100760130",
+   "title": "Hudson Ferry Sideboard",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Accent Cabinets & Chests"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Living Room Furniture > Recliners",
+   "url_key": "a49f287a83f2aad5",
+   "content_sha256": "6806e9f8eaf7bc4636cc2409240edf4a4fc717d8824deb8e2faa60892ebba8c2",
+   "fetch_id": "72c4f8f946bf4f1e89831dc94e791bae",
+   "url": "https://www.costco.com/p/-/barcalounger-ridgefield-leather-pushback-recliner/100761255",
+   "title": "Barcalounger Ridgefield Leather Pushback Recliner",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Recliners"
+   ],
+   "variants": 1,
+   "warnings": [
+    "no stock status"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Living Room Furniture > Accent & Coffee Tables",
+   "url_key": "9a771b6c7e5c85c4",
+   "content_sha256": "a221344dda1564024b51711afbb0e18b695ced9c70815ccd9326b56aa528bdb4",
+   "fetch_id": "8d7520930d844a00b2ccb4cb4a1a55a4",
+   "url": "https://www.costco.com/p/-/katerina-3-piece-occasional-table-collection/100730126",
+   "title": "Katerina 3-piece Occasional Table Collection",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Accent & Coffee Tables"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Living Room Furniture > Sofas & Couches",
+   "url_key": "45669fa219993c2e",
+   "content_sha256": "b934312cbceffa91dd9de8f64a4ca3197e7319212fa6c83d0c9256cf232a3fee",
+   "fetch_id": "35bfdcb4c33340d985c63ae853f6978f",
+   "url": "https://www.costco.com/p/-/messina-leather-power-reclining-sofa-with-power-headrests/100653426",
+   "title": "Messina Leather Power Reclining Sofa with Power Headrests",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Sofas & Couches"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Living Room Furniture > Loveseats",
+   "url_key": "148b9c629c1198e2",
+   "content_sha256": "65b95e5bd4d34ea88a5639fb922860bf4cd436e51d20dae2bf2712ef0c26af2b",
+   "fetch_id": "8c7f5ddda4a9472289f482b8ff5212b6",
+   "url": "https://www.costco.com/p/-/rawlins-leather-loveseat/100687742",
+   "title": "Rawlins Leather Loveseat",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Loveseats"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Office & Home Office Furniture > Desks & Workstations",
+   "url_key": "24dac7da209d6551",
+   "content_sha256": "f63f3236a0e97eacd69cf187575c6d4c778144e6e740ab5dcf59d92c4809f9bf",
+   "fetch_id": "50f32fa5188b425480db5f1747b645be",
+   "url": "https://www.costco.com/p/-/hester-5-piece-office-set-with-l-desk/100715817",
+   "title": "Hester 5-piece Office Set with L Desk",
+   "breadcrumbs": [
+    "Furniture",
+    "Office & Home Office Furniture",
+    "Desks & Workstations"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Office & Home Office Furniture > Office & Desk Chairs",
+   "url_key": "1bd578b3d744c1e9",
+   "content_sha256": "b93012dacfa02047819c82a33fb1fcb88575c9749e0fb22abdde0ef80cfd7283",
+   "fetch_id": "9644e50ec01b4ddfb52fb3bb1ed8f36d",
+   "url": "https://www.costco.com/p/-/thomasville-lamont-big-tall-executive-office-chair/100759873",
+   "title": "Thomasville Lamont Big & Tall Executive Office Chair",
+   "breadcrumbs": [
+    "Furniture",
+    "Office & Home Office Furniture",
+    "Office & Desk Chairs",
+    "Computer Chairs"
+   ],
+   "variants": 3,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 2 other variant(s) have one image each",
+    "description text is hidden in an HTML comment"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Patio & Outdoor Furniture > Outdoor Patio Conversation Sets",
+   "url_key": "9c0f8c38c0418a6a",
+   "content_sha256": "e30b49276dd532d30297599a1bbae3e6b5b5a79ad9bd5091468499c04cd89404",
+   "fetch_id": "ac2e0a3ded6c446c9cfd038823a0c6f8",
+   "url": "https://www.costco.com/p/-/allspace-5-piece-modular-outdoor-patio-set/100695519",
+   "title": "Allspace 5-piece Modular Outdoor Patio Set",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Patio & Outdoor Furniture",
+    "Outdoor Patio Conversation Sets"
+   ],
+   "variants": 1,
+   "warnings": [
+    "no stock status",
+    "description text is hidden in an HTML comment"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Patio & Outdoor Furniture > Outdoor Patio Dining Sets",
+   "url_key": "57e8798e8baa3598",
+   "content_sha256": "0d5af725a645197ba8438d14e75953e08c384f5a46bcb0ee2522181ad358e753",
+   "fetch_id": "032e28181e154a5687658678885a5cd2",
+   "url": "https://www.costco.com/p/-/sirio-palermo-9-piece-outdoor-patio-dining-set/100759925",
+   "title": "Sirio Palermo 9-piece Outdoor Patio Dining Set",
+   "breadcrumbs": [
+    "Patio, Lawn & Garden",
+    "Patio & Outdoor Furniture",
+    "Outdoor Patio Dining Sets"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each",
+    "description text is hidden in an HTML comment"
+   ]
+  },
+  {
+   "group": "common",
+   "reason": "Kitchen & Dining Room Furniture > Kitchen & Dining Room Sets",
+   "url_key": "ad239a0a24efa5ac",
+   "content_sha256": "fd6f019a416b831085c60bec9ba8a229757216f4fa789b732d81efa4a3de764c",
+   "fetch_id": "1a081d55b22f4267ac3d897906843590",
+   "url": "https://www.costco.com/p/-/crossings-5-piece-round-dining-set/100760195",
+   "title": "Crossings 5-piece Round Dining Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Kitchen & Dining Room Furniture",
+    "Kitchen & Dining Room Sets"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Kids' & Baby Furniture > Bunk & Loft Beds",
+   "url_key": "286fd24234a40db8",
+   "content_sha256": "b9eb86dae76cf4a9cb82f1c752b1f3194b86d6f9964484f8b9b593ff89ccba0b",
+   "fetch_id": "57a0389cdb6c45a3baa4f5b712b7e6c4",
+   "url": "https://www.costco.com/p/-/tanner-full-over-full-bunk-bed/100385814",
+   "title": "Tanner Full Over Full Bunk Bed",
+   "breadcrumbs": [
+    "Furniture",
+    "Kids' & Baby Furniture",
+    "Bunk & Loft Beds"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "common",
+   "reason": "Fireplaces and Stoves > -",
+   "url_key": "aeea718cdd47d8d5",
+   "content_sha256": "e7a9f626baff8df1892c36df9f79d585502d9d59f00e7b65426d4a4da3faa87b",
+   "fetch_id": "fdff310769b84868a074539af986a854",
+   "url": "https://www.costco.com/p/-/tresanti-bennson-tv-console-with-classicflame-coolglow-2-in-1-electric-fireplace-and-fan/100774173",
+   "title": "Tresanti Bennson TV Console with ClassicFlame CoolGlow 2-in-1 Electric Fireplace and Fan",
+   "breadcrumbs": [
+    "Furniture",
+    "Fireplaces and Stoves"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "random",
+   "reason": "blind draw from every page",
+   "url_key": "efdca279700b091c",
+   "content_sha256": "8d0bfc808c03116556783cdb42a552a7251ff6f008593d3bf686f033aaf061d1",
+   "fetch_id": "8a31ac1e6d3548feb03e36b01d441be9",
+   "url": "https://www.costco.com/p/-/thomasville-darius-executive-office-chair/100751630",
+   "title": "Thomasville Darius Executive Office Chair",
+   "breadcrumbs": [
+    "Furniture",
+    "Office & Home Office Furniture",
+    "Office & Desk Chairs"
+   ],
+   "variants": 1,
+   "warnings": [
+    "no stock status"
+   ]
+  },
+  {
+   "group": "random",
+   "reason": "blind draw from every page",
+   "url_key": "ccfc15580367693e",
+   "content_sha256": "9d3a941830bde5154f8729fa327d3f5c75a8e62e499036192e761aceaaf15e3d",
+   "fetch_id": "2990cf3964d04d1681a521eb179a3951",
+   "url": "https://www.costco.com/p/-/dandridge-6-piece-queen-storage-bedroom-set/100428060",
+   "title": "Dandridge 6-piece Queen Storage Bedroom Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "King Bedroom Sets"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "random",
+   "reason": "blind draw from every page",
+   "url_key": "f43aa3a1439dd75c",
+   "content_sha256": "3acca397a1c2e493d140682de107c5ce942e45dac6d5dbb84b0f4eccbb160599",
+   "fetch_id": "07d9664618e44e4cba828024b30bb156",
+   "url": "https://www.costco.com/p/-/stone-harbor-dining-bench/100689108",
+   "title": "Stone Harbor Dining Bench",
+   "breadcrumbs": [
+    "Furniture",
+    "Kitchen & Dining Room Furniture",
+    "Kitchen & Dining Room Sets",
+    "Dining Collections",
+    "Stone Harbor"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "random",
+   "reason": "blind draw from every page",
+   "url_key": "15367d122308a7f8",
+   "content_sha256": "405a9bec2b307407656ebeb45a6a131f050954bb1f8c9e6d5c0ab78b566dee8f",
+   "fetch_id": "61e0647ff29d493e894cdfe795095c93",
+   "url": "https://www.costco.com/p/-/crossings-7-piece-96-dining-set/100760116",
+   "title": "Crossings 7-piece 96\" Dining Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Kitchen & Dining Room Furniture",
+    "Kitchen & Dining Room Sets"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "random",
+   "reason": "blind draw from every page",
+   "url_key": "73e6e40979056041",
+   "content_sha256": "4eaa240f5942aad4d5eaf180a01b01013d0b03d8e3733d4b6fcf03a6d00340c4",
+   "fetch_id": "ddcb639f481f4edfbc62802ad7be5cda",
+   "url": "https://www.costco.com/p/-/brownstone-5-piece-king-storage-bedroom-set/100246697",
+   "title": "Brownstone 5-piece King Storage Bedroom Set",
+   "breadcrumbs": [
+    "Furniture",
+    "Bedroom Furniture",
+    "Bedroom Sets",
+    "King Bedroom Sets"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "random",
+   "reason": "blind draw from every page",
+   "url_key": "dbb030e2eaeeb410",
+   "content_sha256": "9e0110638e30df2c2efe1380e4778caaac873bf3f17c8fd89c33acf4fd602d22",
+   "fetch_id": "7dd45e75f0c4463182f36dc8710e945c",
+   "url": "https://www.costco.com/p/-/vega-66-accent-console/100665662",
+   "title": "Vega 66\" Accent Console",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Accent Cabinets & Chests"
+   ],
+   "variants": 1,
+   "warnings": []
+  },
+  {
+   "group": "random",
+   "reason": "blind draw from every page",
+   "url_key": "d94cf4361e47c4c8",
+   "content_sha256": "9c625f10d1f5a698b85ce52481a0cde58249a1443a72939e0b8539ab189df268",
+   "fetch_id": "f48deb98f7734cbe8b22d24b3496b883",
+   "url": "https://www.costco.com/p/-/barcalounger-columbia-leather-power-glider-recliner-with-power-headrest/100756365",
+   "title": "Barcalounger Columbia Leather Power Glider Recliner with Power Headrest",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Recliners"
+   ],
+   "variants": 2,
+   "warnings": [
+    "no stock status",
+    "gallery covers only the selected variant; 1 other variant(s) have one image each"
+   ]
+  },
+  {
+   "group": "random",
+   "reason": "blind draw from every page",
+   "url_key": "ff21134e853aed43",
+   "content_sha256": "6a6f430ad09926ee02e8c6a4e674adade60bc9cc676972bc932c367c864245d0",
+   "fetch_id": "1ccfae1b56be410392282b99d1660066",
+   "url": "https://www.costco.com/p/-/ekornes-stressless-magic-classic-recliner-ottoman/100672985",
+   "title": "Ekornes Stressless Magic Classic Recliner & Ottoman",
+   "breadcrumbs": [
+    "Furniture",
+    "Living Room Furniture",
+    "Recliners"
+   ],
+   "variants": 1,
+   "warnings": []
+  }
+ ]
+}

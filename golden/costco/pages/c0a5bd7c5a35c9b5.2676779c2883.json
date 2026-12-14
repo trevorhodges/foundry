@@ -1,0 +1,26 @@
+{
+ "fetch_id": "ab2ed00de654494ca85d838854690212",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/newage-products-pro-30-series-storage-cabinet-14-piece-set/100247311",
+ "url_key": "c0a5bd7c5a35c9b5",
+ "final_url": "https://www.costco.com/p/-/newage-products-pro-30-series-storage-cabinet-14-piece-set/100247311",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "2676779c288367bd5c38eb6cc4a33e66e8ac330576f43511c3abd05d7034c34a",
+ "bytes": 3354164,
+ "object_key": "pages/costco/c0a5bd7c5a35c9b5/20261213T050843014Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T05:08:43.014140Z",
+ "elapsed_ms": 2695,
+ "billed": false
+}

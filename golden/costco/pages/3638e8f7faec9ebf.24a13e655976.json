@@ -1,0 +1,23 @@
+{
+ "fetch_id": "2930acfcc88640fdbd1f5c5c00280d85",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/waveland-upholstered-king-bed-in-navy/100302575",
+ "url_key": "3638e8f7faec9ebf",
+ "final_url": "https://www.costco.com/p/-/waveland-upholstered-king-bed-in-navy/100302575",
+ "fetcher": "jina",
+ "options": {
+  "api_key": false
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "24a13e65597672c9f5d5538199f27947f1ffa5d37eee1c29b054be7fcb055c09",
+ "bytes": 2838256,
+ "object_key": "pages/costco/3638e8f7faec9ebf/20261213T005618417Z.jina.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T00:56:18.417797Z",
+ "elapsed_ms": 3509,
+ "billed": false
+}

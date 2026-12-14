@@ -1,0 +1,26 @@
+{
+ "fetch_id": "07d9664618e44e4cba828024b30bb156",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/stone-harbor-dining-bench/100689108",
+ "url_key": "f43aa3a1439dd75c",
+ "final_url": "https://www.costco.com/p/-/stone-harbor-dining-bench/100689108",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "3acca397a1c2e493d140682de107c5ce942e45dac6d5dbb84b0f4eccbb160599",
+ "bytes": 3361404,
+ "object_key": "pages/costco/f43aa3a1439dd75c/20261213T180643925Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T18:06:43.925460Z",
+ "elapsed_ms": 3222,
+ "billed": false
+}

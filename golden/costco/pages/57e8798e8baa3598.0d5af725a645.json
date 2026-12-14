@@ -1,0 +1,26 @@
+{
+ "fetch_id": "032e28181e154a5687658678885a5cd2",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/sirio-palermo-9-piece-outdoor-patio-dining-set/100759925",
+ "url_key": "57e8798e8baa3598",
+ "final_url": "https://www.costco.com/p/-/sirio-palermo-9-piece-outdoor-patio-dining-set/100759925",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "0d5af725a645197ba8438d14e75953e08c384f5a46bcb0ee2522181ad358e753",
+ "bytes": 3471292,
+ "object_key": "pages/costco/57e8798e8baa3598/20261213T220435113Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T22:04:35.113024Z",
+ "elapsed_ms": 2990,
+ "billed": false
+}

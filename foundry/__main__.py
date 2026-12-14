@@ -27,6 +27,13 @@ def main(argv: list[str] | None = None) -> int:
     rp = sub.add_parser("report", help="field coverage and warnings over silver")
     rp.add_argument("--vendor", required=True)
 
+    gs = sub.add_parser("golden-select", help="draw the golden set from silver")
+    gs.add_argument("--vendor", required=True)
+    gs.add_argument("--seed", type=int, default=20261213)
+
+    gp = sub.add_parser("golden-pin", help="copy the selected pages out of bronze")
+    gp.add_argument("--vendor", required=True)
+
     args = ap.parse_args(argv)
     parser = parser_for(args.vendor)
     store = SilverStore(config.silver_root())
@@ -51,10 +58,39 @@ def main(argv: list[str] | None = None) -> int:
         print(f"silver: {store.root / 'extracted' / parser.vendor}")
         return 1 if run.failed else 0
 
+    if args.command.startswith("golden"):
+        return _golden(args, store, parser.version)
+
     extracts = list(store.iter_extracted(parser.vendor, parser.version))
     print(f"{parser.version} over {store.root / 'extracted' / parser.vendor}\n")
     print(coverage(extracts))
     return 0
+
+
+def _golden(args, store: SilverStore, parser_version: str) -> int:
+    from foundry import golden
+
+    folder = config.golden_root() / args.vendor
+    selection = folder / "selection.json"
+    if args.command == "golden-select":
+        select = golden.SELECTORS.get(args.vendor)
+        if select is None:
+            raise SystemExit(f"no golden-set selection for {args.vendor!r}")
+        extracts = list(store.iter_extracted(args.vendor, parser_version))
+        picks = select(extracts, args.seed)
+        golden.write_selection(selection, args.vendor, args.seed, picks)
+        for p in picks:
+            r = p.extracted.record
+            print(
+                f"{p.group:7} {p.reason[:40]:40} {p.extracted.source.url_key}  {r.title}"
+            )
+        print(f"\n{len(picks)} products -> {selection}")
+        return 0
+    copied, missing = golden.pin(selection, config.bronze_root(), folder / "pages")
+    print(f"pinned {copied} pages into {folder / 'pages'}")
+    if missing:
+        print("not found in bronze (re-run golden-select):", ", ".join(missing))
+    return 1 if missing else 0
 
 
 if __name__ == "__main__":

@@ -1,0 +1,26 @@
+{
+ "fetch_id": "eb03710657a647d3a3d2651dc1f4fa62",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/orion-full-wall-bed-with-shelving-and-fold-out-desk/100757456",
+ "url_key": "636fcbb13085597d",
+ "final_url": "https://www.costco.com/p/-/orion-full-wall-bed-with-shelving-and-fold-out-desk/100757456",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "37df4e4ed8840d42a951fe5e0c460efa8a83091969042093614353f1c5a095b0",
+ "bytes": 3382666,
+ "object_key": "pages/costco/636fcbb13085597d/20261213T215400827Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T21:54:00.827591Z",
+ "elapsed_ms": 3011,
+ "billed": false
+}

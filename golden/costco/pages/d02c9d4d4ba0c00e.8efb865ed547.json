@@ -1,0 +1,23 @@
+{
+ "fetch_id": "1a0c0fc6aae5415db4dfb93fd9ffe9a2",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/parkside-bedroom-collection.product.100333246.html",
+ "url_key": "d02c9d4d4ba0c00e",
+ "final_url": "https://www.costco.com/p/-/parkside-bedroom-collection/100333246",
+ "fetcher": "playwright",
+ "options": {
+  "headless": true
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "8efb865ed547fdf4a5343cf2380a2541d3f62dc740cd1a9c3ea50a63316807b6",
+ "bytes": 3021224,
+ "object_key": "pages/costco/d02c9d4d4ba0c00e/20261212T234733190Z.playwright.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-12T23:47:33.190503Z",
+ "elapsed_ms": 1382,
+ "billed": false
+}

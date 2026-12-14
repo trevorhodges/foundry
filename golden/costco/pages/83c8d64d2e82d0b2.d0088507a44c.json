@@ -1,0 +1,26 @@
+{
+ "fetch_id": "afd5288eef5d448d9151f787e6630e08",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/ove-decors-carlow-medicine-cabinet/100410415",
+ "url_key": "83c8d64d2e82d0b2",
+ "final_url": "https://www.costco.com/p/-/ove-decors-carlow-medicine-cabinet/100410415",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "d0088507a44c4adfc5b7be45e02e00805c8633a58a506be2e3c74568faf6b337",
+ "bytes": 3322578,
+ "object_key": "pages/costco/83c8d64d2e82d0b2/20261213T103336927Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T10:33:36.927714Z",
+ "elapsed_ms": 2980,
+ "billed": false
+}

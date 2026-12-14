@@ -1,0 +1,26 @@
+{
+ "fetch_id": "2990cf3964d04d1681a521eb179a3951",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/dandridge-6-piece-queen-storage-bedroom-set/100428060",
+ "url_key": "ccfc15580367693e",
+ "final_url": "https://www.costco.com/p/-/dandridge-6-piece-queen-storage-bedroom-set/100428060",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "9d3a941830bde5154f8729fa327d3f5c75a8e62e499036192e761aceaaf15e3d",
+ "bytes": 3407015,
+ "object_key": "pages/costco/ccfc15580367693e/20261213T111055654Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T11:10:55.654540Z",
+ "elapsed_ms": 3301,
+ "billed": false
+}

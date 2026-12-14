@@ -21,6 +21,8 @@ make test | lint | format        # tests need no network, services or bronze
 make extract VENDOR=costco       # bronze pages -> silver/extracted/costco/
 make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
 .venv/bin/python -m foundry extract --vendor costco --url-key 0025f6b4f032028e --force
+.venv/bin/python -m foundry golden-select --vendor costco [--seed N]   # draw from silver
+.venv/bin/python -m foundry golden-pin --vendor costco                 # copy pages out of bronze
 ```
 
 `FOUNDRY_BRONZE` (default `../furnace/bronze`) and `FOUNDRY_SILVER` (default
@@ -38,6 +40,7 @@ make report VENDOR=costco        # empty fields, warnings, breadcrumbs, options
 | `foundry/extract/__init__.py` | `PARSERS`: vendor -> parser and its version |
 | `foundry/silver.py` | Local silver store, keyed by content hash and parser version |
 | `foundry/run.py`, `foundry/report.py`, `foundry/__main__.py` | The Extract step, the coverage report, the CLI |
+| `foundry/golden.py`, `golden/<vendor>/` | Golden set: seeded selection (`selection.json`, groups say why a page was chosen) and pinned pages (committed) |
 | `tests/fixtures/<vendor>/` | Real bronze pages (gzipped) with their fetch records, headers removed |
 
 ## Rules

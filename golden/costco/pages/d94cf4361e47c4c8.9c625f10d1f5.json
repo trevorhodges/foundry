@@ -1,0 +1,26 @@
+{
+ "fetch_id": "f48deb98f7734cbe8b22d24b3496b883",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/barcalounger-columbia-leather-power-glider-recliner-with-power-headrest/100756365",
+ "url_key": "d94cf4361e47c4c8",
+ "final_url": "https://www.costco.com/p/-/barcalounger-columbia-leather-power-glider-recliner-with-power-headrest/100756365",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "9c625f10d1f5a698b85ce52481a0cde58249a1443a72939e0b8539ab189df268",
+ "bytes": 3608321,
+ "object_key": "pages/costco/d94cf4361e47c4c8/20261213T214158923Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T21:41:58.923815Z",
+ "elapsed_ms": 3071,
+ "billed": false
+}

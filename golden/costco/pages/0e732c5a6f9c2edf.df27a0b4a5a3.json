@@ -1,0 +1,26 @@
+{
+ "fetch_id": "4cd0255883b740dab456692f869c661f",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/fergus-drawer-chest/100570694",
+ "url_key": "0e732c5a6f9c2edf",
+ "final_url": "https://www.costco.com/p/-/fergus-drawer-chest/100570694",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "df27a0b4a5a3b42b102d36374b77f755552fff476905b86b2b8d39bf68ed6ffc",
+ "bytes": 3362078,
+ "object_key": "pages/costco/0e732c5a6f9c2edf/20261213T145439886Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T14:54:39.886500Z",
+ "elapsed_ms": 2927,
+ "billed": false
+}

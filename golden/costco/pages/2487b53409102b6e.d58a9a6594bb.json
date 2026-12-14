@@ -1,0 +1,26 @@
+{
+ "fetch_id": "1756fa3d53ac41499be944a69fd64a8c",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/sunbeam-contemporary-aluminum-fire-table/100670800",
+ "url_key": "2487b53409102b6e",
+ "final_url": "https://www.costco.com/p/-/sunbeam-contemporary-aluminum-fire-table/100670800",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "d58a9a6594bb68e6bd032717d0aa3336e5f4167f3f500cabee0c2e1d352029cf",
+ "bytes": 3369051,
+ "object_key": "pages/costco/2487b53409102b6e/20261213T165618587Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T16:56:18.587526Z",
+ "elapsed_ms": 2859,
+ "billed": false
+}

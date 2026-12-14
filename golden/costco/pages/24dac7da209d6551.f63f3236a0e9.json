@@ -1,0 +1,26 @@
+{
+ "fetch_id": "50f32fa5188b425480db5f1747b645be",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/hester-5-piece-office-set-with-l-desk/100715817",
+ "url_key": "24dac7da209d6551",
+ "final_url": "https://www.costco.com/p/-/hester-5-piece-office-set-with-l-desk/100715817",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "f63f3236a0e97eacd69cf187575c6d4c778144e6e740ab5dcf59d92c4809f9bf",
+ "bytes": 3368501,
+ "object_key": "pages/costco/24dac7da209d6551/20261213T195015818Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T19:50:15.818186Z",
+ "elapsed_ms": 2967,
+ "billed": false
+}

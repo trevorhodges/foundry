@@ -1,0 +1,26 @@
+{
+ "fetch_id": "46ddac64be2d41ea9ad6043fc0ab0ba4",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/jordie-leather-pedestal-recliner/100806491",
+ "url_key": "c82dd751eb6b6b09",
+ "final_url": "https://www.costco.com/p/-/jordie-leather-pedestal-recliner/100806491",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "763c62f3e651700d95d0ecd94a0ca31371654c7758f77c5dd9752e60dc269683",
+ "bytes": 3390683,
+ "object_key": "pages/costco/c82dd751eb6b6b09/20261214T001136557Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T00:11:36.557059Z",
+ "elapsed_ms": 3166,
+ "billed": false
+}
