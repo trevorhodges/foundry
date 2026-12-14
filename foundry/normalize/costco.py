@@ -27,7 +27,7 @@ from foundry.normalize.common import (
 )
 from foundry.records import VendorRecord
 
-VERSION = "costco-normalize-4"
+VERSION = "costco-normalize-5"
 
 
 @dataclass(frozen=True)

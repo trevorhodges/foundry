@@ -137,8 +137,34 @@ def _normalize(args, store: SilverStore, parser_version: str) -> int:
         elif args.unsure and rec.in_scope is None:
             title = rec.fields.get("name") or ""
             print(f"  unsure {rec.source.url_key} {title[:60]} | {rec.why}")
+    _gate_summary(latest.values())
     print(f"silver: {store.root / 'normalized' / args.vendor}")
     return 1 if run.failed or run.invalid else 0
+
+
+def _gate_summary(records) -> None:
+    """What the validation gate finds in the current products, by stage."""
+    import re
+    from collections import Counter
+
+    from furnish_common.validation import product_problems
+
+    def kind(message: str) -> str:
+        return re.sub(r"\b\d+\b", "N", message)
+
+    records = list(records)
+    normalized = Counter(kind(m) for r in records for m in r.gate)
+    passed = sum(1 for r in records if not r.gate)
+    print(f"gate, normalized stage: {passed} of {len(records)} pass")
+    for message, count in normalized.most_common():
+        print(f"  {count:5}  {message}")
+    publish: Counter = Counter()
+    for r in records:
+        errors, _ = product_problems(r.product, "publish")
+        publish.update({kind(m) for m in errors})
+    print("gate, publish stage (what Enrich and the image fetch still owe), products:")
+    for message, count in publish.most_common(12):
+        print(f"  {count:5}  {message}")
 
 
 def _golden(args, store: SilverStore, parser_version: str) -> int:

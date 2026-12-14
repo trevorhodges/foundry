@@ -85,6 +85,11 @@ version, so re-runs cost nothing until the prompt or schema changes.
   tokens).
 - **Human answers win.** A `verified` or `unknown` golden answer is never
   changed by a re-draft; only the review page's reset undoes it.
+- **The validation gate** (`furnish_common.validation`, shared with
+  `make testdata-check`): Normalize records what the "normalized" stage finds
+  per product, and `make normalize` summarises what the "publish" stage still
+  wants. Publish must refuse anything that fails "publish" and check its image
+  files exist (the gate reads only the document).
 - **Normalize leaves a field empty rather than guess.** An empty field is
   "missed" and Enrich can fill it; a guess can be "invented", and the tests fail
   on any invented answer. Free-text dimensions are Enrich's.

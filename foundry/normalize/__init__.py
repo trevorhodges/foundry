@@ -32,7 +32,8 @@ class Normalized:
     fields: dict[str, Any] = field(default_factory=dict)
     product: Optional[dict] = None
     why: str = ""
-    problems: list[str] = field(default_factory=list)
+    problems: list[str] = field(default_factory=list)  # not a valid Product
+    gate: list[str] = field(default_factory=list)  # fails the "normalized" stage
 
 
 def build_product(
@@ -142,4 +143,8 @@ def normalize(vendor: str, record: VendorRecord, fetched_at: str) -> Normalized:
             )
         except Exception as exc:  # a page that can't be a Product is quarantined
             result.problems.append(str(exc).splitlines()[0][:200])
+        else:
+            from furnish_common.validation import product_problems
+
+            result.gate, _ = product_problems(result.product, "normalized")
     return result

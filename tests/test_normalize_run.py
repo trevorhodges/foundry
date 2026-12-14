@@ -50,6 +50,7 @@ def test_normalize_writes_one_result_per_page_and_skips_on_rerun(tmp_path):
     cabinet = results["aaaa"]
     assert cabinet.in_scope and cabinet.product["furnitureType"] == "cabinet"
     assert cabinet.fields["price"] == 399.97 and cabinet.step_version == version
+    assert cabinet.gate == []  # passes the validation gate's "normalized" stage
 
     again = normalize_vendor(store, "costco", PARSER)
     assert (again.products, again.skipped) == (0, 2)

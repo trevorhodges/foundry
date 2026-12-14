@@ -157,4 +157,6 @@ class NormalizedRecord(BaseModel):
     fields: dict[str, Any] = Field(default_factory=dict)
     product: Optional[dict[str, Any]] = None
     problems: list[str] = Field(default_factory=list)
+    # What the validation gate's "normalized" stage still finds (Enrich's work)
+    gate: list[str] = Field(default_factory=list)
     error: Optional[str] = None

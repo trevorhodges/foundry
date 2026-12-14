@@ -96,10 +96,11 @@ def normalize_vendor(
                 vendor, extracted.record, extracted.source.started_at or ""
             )
             out.in_scope, out.why = result.in_scope, result.why
-            out.fields, out.product, out.problems = (
+            out.fields, out.product, out.problems, out.gate = (
                 result.fields,
                 result.product,
                 result.problems,
+                result.gate,
             )
             if result.in_scope is False:
                 run.rejected += 1
