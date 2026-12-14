@@ -11,7 +11,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any, Optional
 
-from foundry.normalize import costco
+from foundry.normalize import costco, wsgc
 from foundry.records import VendorRecord
 
 SITE_NAMES = {"costco": "Costco", "westelm": "West Elm", "potterybarn": "Pottery Barn"}
@@ -105,12 +105,18 @@ def step_version(vendor: str) -> str:
     since a vocabulary change (a new type, a renamed alias) changes the output."""
     from furnish_common.colors import vocabulary
 
-    if vendor != "costco":
+    rules = RULES.get(vendor)
+    if rules is None:
         raise ValueError(f"no Normalize for {vendor!r}")
-    return f"{costco.VERSION}-vocab{vocabulary().version}"
+    return f"{rules.VERSION}-vocab{vocabulary().version}"
+
+
+RULES = {"costco": costco, "westelm": wsgc, "potterybarn": wsgc}
 
 
 def normalize(vendor: str, record: VendorRecord, fetched_at: str) -> Normalized:
+    if vendor in ("westelm", "potterybarn"):
+        return _normalize_wsgc(vendor, record, fetched_at)
     if vendor != "costco":
         raise ValueError(f"no Normalize for {vendor!r}")
     decision = costco.classify(record)
@@ -142,6 +148,44 @@ def normalize(vendor: str, record: VendorRecord, fetched_at: str) -> Normalized:
                 vendor, record, result.fields, fetched_at, costco.VERSION
             )
         except Exception as exc:  # a page that can't be a Product is quarantined
+            result.problems.append(str(exc).splitlines()[0][:200])
+        else:
+            from furnish_common.validation import product_problems
+
+            result.gate, _ = product_problems(result.product, "normalized")
+    return result
+
+
+def _normalize_wsgc(vendor: str, record: VendorRecord, fetched_at: str) -> Normalized:
+    decision = wsgc.classify(record)
+    result = Normalized(decision.in_scope, why=decision.why)
+    result.fields["in_scope"] = decision.in_scope
+    if decision.in_scope is False:
+        return result
+    offer = record.offer
+    dims, weight = wsgc.measurements(record)
+    result.fields.update(
+        {
+            "name": record.title,
+            "brand": record.brand or None,
+            "furniture_type": decision.furniture_type,
+            "rooms": decision.rooms,
+            "price": _money(offer.price) if offer else None,
+            "width_in": dims.get("width"),
+            "depth_in": dims.get("depth"),
+            "height_in": dims.get("height"),
+            "weight_lb": weight,
+            "colour_variants": wsgc.colours(record),
+        }
+    )
+    if decision.in_scope:
+        # Ids come from the page's productID (its slug), hashed: see wsgc.item_sku
+        keyed = record.model_copy(update={"item_number": wsgc.item_sku(record)})
+        try:
+            result.product = build_product(
+                vendor, keyed, result.fields, fetched_at, wsgc.VERSION
+            )
+        except Exception as exc:
             result.problems.append(str(exc).splitlines()[0][:200])
         else:
             from furnish_common.validation import product_problems
