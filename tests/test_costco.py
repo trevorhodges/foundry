@@ -115,7 +115,7 @@ def test_colour_never_comes_from_page_text(costco_page):
     r = costco_page("title_only_variants")
     # The vendor's own description sits in an HTML comment, kept apart
     assert "Color: Ivory" in r.hidden_description_text
-    assert "Color: Ivory" not in r.description_text
+    assert r.description_text is None  # it showed only the Prop 65 warning
     assert "description text is hidden in an HTML comment" in r.warnings
     assert r.options == []
     assert all(v.options == [] for v in r.variants)
@@ -187,3 +187,37 @@ def test_variant_pages_take_stock_from_their_variants(costco_page, name, stock):
     assert r.offer.availability == stock
     assert all(v.offer and v.offer.availability for v in r.variants)
     assert "no stock status" not in r.warnings
+
+
+def test_label_link_and_prop65_warning_are_not_description():
+    """The Barcalounger Amara sectional showed only "Product Label" and the Prop 65
+    warning as its description; its real copy sits in a comment."""
+    from foundry.extract.costco import _without_boilerplate
+    from foundry.extract.text import html_to_text
+
+    html = (
+        '<div class="productlabel"><img alt="Product Label"><span><a href="x.pdf">'
+        " Product Label</a></span></div> <br><!-- END Product Label -->"
+        '<div class="prop65warning"><img alt="WARNING"><span>WARNING: </span> This'
+        " product can expose you to Formaldehyde (gas), which is known to the State"
+        " of California to cause cancer. For more information go to: "
+        '<a href="https://www.p65warnings.ca.gov">www.P65Warnings.ca.gov</a>.</div>'
+        "<p>A real line about the sofa.</p>"
+    )
+    assert _without_boilerplate(html_to_text(html)) == "A real line about the sofa."
+    assert _without_boilerplate("Product Label\nWARNING: State of California") is None
+
+
+def test_chemical_disclosure_table_and_prop65_heading_are_not_description():
+    from foundry.extract.costco import _without_boilerplate
+
+    text = (
+        "Verona is a great multi-function option.\nPROP 65 Warning:\nFeatures:\n"
+        "Clean with a damp cloth.\nDesignated Chemical Disclosure\n​\n"
+        "Certain states require the disclosure of designated chemicals intentionally"
+        " added to certain products.\nStateDesignated Chemical(s)Further Information"
+        "\nCADEHPCA Prop 65"
+    )
+    assert _without_boilerplate(text) == (
+        "Verona is a great multi-function option.\nFeatures:\nClean with a damp cloth."
+    )

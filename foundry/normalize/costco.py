@@ -27,7 +27,7 @@ from foundry.normalize.common import (
 )
 from foundry.records import VendorRecord
 
-VERSION = "costco-normalize-5"
+VERSION = "costco-normalize-6"
 
 
 @dataclass(frozen=True)
@@ -250,7 +250,20 @@ PIECE_NAMES = {
     "dining-table": ("Table", "Dining Table"),
     "desk": ("Desk",),
     "standing-desk": ("Desk",),
-    "tv-stand": ("Media Console", "TV Stand", "Console"),
+    "tv-stand": (
+        "Media Console",
+        "TV Stand",
+        "Console",
+        "Console/Entry Table",
+        "Server",
+    ),
+    "sideboard": ("Console/Entry Table", "Server", "Sideboard", "Buffet", "Console"),
+    "cabinet": ("Cabinet", "Console/Entry Table"),
+    "chaise-lounge": ("Chaise",),
+    "adirondack-chair": ("Chair",),
+    "outdoor-dining-chair": ("Chair",),
+    "outdoor-lounge-chair": ("Chair",),
+    "outdoor-bench": ("Bench",),
     "kitchen-island": ("Island", "Kitchen Island", "Cart"),
 }
 
@@ -398,6 +411,8 @@ def measurements(
             for s in record.specs
             if re.match(r"(?:overall |assembled )?dimensions:", s.name, re.I)
         ]
+    if not rows and generic:
+        rows = _own_type_row(record, ftype, "dimensions")
     dims: dict = {}
     if len(rows) == 1:
         name, value = rows[0]
@@ -425,8 +440,27 @@ def measurements(
             for s in record.specs
             if s.name in ("Weight", "Product Weight")
         ]
+    if not weights and generic:
+        weights = _own_type_row(record, ftype, "weight")
     weight = pounds(weights[0][1]) if len(weights) == 1 else None
     return dims, weight
+
+
+def _own_type_row(record: VendorRecord, ftype: str, kind: str) -> list[tuple[str, str]]:
+    """The one "<piece> Dimensions: W x L x H" (or "<piece> - Weight") row whose
+    piece the vocabulary reads as the product's own type ("Counter Stool" on a
+    bar stool's page, "Console/Entry Table" on a console table's), for types
+    PIECE_NAMES doesn't list. A row about another piece gives nothing."""
+    from foundry.normalize.common import types_in
+
+    pattern = r"^(.+?)\s*-?\s*(?:overall\s+)?" + kind + r"\s*(?::|$)"
+    found = []
+    for s in record.specs:
+        m = re.match(pattern, s.name.strip(), re.I)
+        if m and not re.search(r"capacity|limit|max", s.name, re.I):
+            if ftype in types_in(m.group(1)):
+                found.append((s.name, s.value))
+    return found if len(found) == 1 else []
 
 
 def _one_inch(value: Optional[str]) -> Optional[float]:

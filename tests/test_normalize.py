@@ -157,3 +157,31 @@ def test_a_fixture_page_becomes_a_valid_product():
     assert result.in_scope and result.problems == []
     assert result.product["furnitureType"] == "cabinet"
     assert result.product["id"] == "costco-100655537"
+
+
+def test_a_piece_row_named_for_the_products_type_measures_it():
+    """The Fairway barstool's rows say "Counter Stool Dimensions: W x L x H" and
+    "Counter Stool Weight"; bar stools had no piece names, so both were left out."""
+    page, rec = load_fixture("costco", "barstool_piece_rows")
+    record = costco_extract.parse(page, rec["url"])
+    result = normalize("costco", record, rec["started_at"])
+    assert result.product["furnitureType"] == "bar-stool"
+    specs = result.product["specifications"]
+    assert specs["dimensions"] == {"width": 20.5, "depth": 17.5, "height": 33.25}
+    assert specs["weight"] == 20
+
+
+def test_a_piece_row_for_another_type_still_gives_nothing():
+    stool = _record(
+        [],
+        specs=[
+            ("Counter Stool Dimensions: W x L x H", "17.5 in. x 20.5 in. x 33.25 in."),
+            ("Counter Stool Weight", "20 lb"),
+        ],
+    )
+    assert costco.measurements(stool, "dining-table") == ({}, None)
+    chaise = _record(
+        [], specs=[("Chaise Dimensions: W x L x H", "29.5 in. x 81.3 in. x 16.9 in.")]
+    )
+    dims, _ = costco.measurements(chaise, "chaise-lounge")
+    assert dims == {"width": 81.3, "depth": 29.5, "height": 16.9}

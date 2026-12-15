@@ -1,0 +1,24 @@
+{
+ "fetch_id": "8be8c9b2ce3d4722a1a7602c15a71bd1",
+ "vendor": "potterybarn",
+ "kind": "page",
+ "url": "https://www.potterybarn.com/products/kallie-leather-banquette-mp/",
+ "url_key": "8dc9c26b5e3184ca",
+ "final_url": "https://www.potterybarn.com/products/kallie-leather-banquette-mp/",
+ "fetcher": "zyte",
+ "options": {
+  "mode": "browser",
+  "retries": 2
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "14c522333e0e5c7245db2fc715ef5474a96e82e7ddd00c485b6f1abf2426964a",
+ "bytes": 1141684,
+ "object_key": "pages/potterybarn/8dc9c26b5e3184ca/20261214T074617649Z.zyte.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T07:46:17.649066Z",
+ "elapsed_ms": 16307,
+ "billed": true
+}

@@ -34,7 +34,7 @@ from foundry.records import (
 )
 
 VENDOR = "costco"
-PARSER_VERSION = "costco-3"
+PARSER_VERSION = "costco-5"
 
 _URL_ITEM = (
     re.compile(r"/p/-/[^/]+/(\d+)"),
@@ -85,6 +85,37 @@ def _first_object(localized: Any) -> Any:
         if localized and isinstance(localized[0], dict):
             return localized[0].get("object")
     return None
+
+
+# Costco's own lines in a description: a link to the label PDF, and California's
+# Proposition 65 warning. Neither describes the product (owner, 2026-12-14:
+# better no description than the warning).
+_BOILERPLATE = re.compile(
+    r"^(?:product label|prop\.? ?65 warning:?"
+    r"|\W*warning:.*(?:state of california|p65warnings).*"
+    r"|.*www\.p65warnings\.ca\.gov\W*)$",
+    re.I,
+)
+
+
+# A state chemical-disclosure table closes some descriptions; it runs to the end.
+_DISCLOSURE = re.compile(
+    r"(?:designated chemical disclosure|certain states require the disclosure of"
+    r" designated chemicals).*",
+    re.I | re.S,
+)
+
+
+def _without_boilerplate(text: str | None) -> str | None:
+    if not text:
+        return None
+    text = _DISCLOSURE.sub("", text)
+    kept = [
+        ln
+        for ln in text.split("\n")
+        if ln.strip() and not _BOILERPLATE.match(ln.strip())
+    ]
+    return "\n".join(kept) or None
 
 
 def _availability(offer: Any) -> str | None:
@@ -179,8 +210,10 @@ class _Page:
             rating=rating,
             rating_count=rating_count,
             description_html=description_html,
-            description_text=html_to_text(description_html),
-            hidden_description_text=comments_text(description_html),
+            description_text=_without_boilerplate(html_to_text(description_html)),
+            hidden_description_text=_without_boilerplate(
+                comments_text(description_html)
+            ),
             features=self._features(desc.get("features")),
             specs=specs,
             hidden_specs=hidden,

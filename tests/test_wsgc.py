@@ -66,3 +66,34 @@ def test_pottery_barn_details_come_from_its_own_section():
 def test_a_page_without_product_data_is_an_error():
     with pytest.raises(wsgc.WsgcParseError):
         wsgc.parse(b"<html><body>Restricted Access</body></html>", "https://x")
+
+
+@pytest.mark.parametrize(
+    "vendor, kept",
+    [
+        ("potterybarn", "no two pieces are exactly alike. Imported."),
+        ("westelm", "Only meant to be used outdoors. Imported."),
+    ],
+)
+def test_prop65_warning_is_taken_out_of_text(vendor, kept):
+    """The warning sat mid-paragraph in descriptions ("[California Prop. 65]
+    WARNING: ..." on Pottery Barn, "Prop 65 warning: ..." on West Elm) and as a
+    feature line of its own; it never describes the product."""
+    r = parse(vendor, "prop65_inline")
+    texts = [r.description_text or "", *r.features]
+    assert not any(
+        "P65Warnings" in t or "Prop 65" in t or "Prop. 65" in t for t in texts
+    )
+    assert kept in (r.description_text or "")
+
+
+def test_prop65_warning_without_its_heading_or_address():
+    from foundry.extract.text import without_prop65
+
+    text = (
+        "Comfortably seats 2. This product can expose you to brass and lead, which"
+        " are known to the State of California to cause cancer and birth defects or"
+        " other reproductive harm. For more information, go to Prop 65 warning ."
+        " Imported."
+    )
+    assert without_prop65(text) == "Comfortably seats 2. Imported."

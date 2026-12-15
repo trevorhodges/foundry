@@ -24,6 +24,7 @@ import re
 from html.parser import HTMLParser
 
 from foundry.extract.structured import json_ld, ld_of_type
+from foundry.extract.text import without_prop65
 from foundry.records import (
     Crumb,
     Image,
@@ -35,7 +36,7 @@ from foundry.records import (
     VendorRecord,
 )
 
-PARSER_VERSION = "wsgc-2"
+PARSER_VERSION = "wsgc-4"
 
 _VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
          "meta", "source", "track", "wbr"}  # fmt: skip
@@ -173,6 +174,12 @@ def _details(accordions: list[str]) -> list[str]:
     return []
 
 
+def _without_prop65_lines(lines: list[str]) -> list[str]:
+    """Feature lines with the Prop 65 warning taken out (a line that was only
+    the warning goes)."""
+    return [t for t in (without_prop65(ln) for ln in lines) if t]
+
+
 def parse(page: bytes, url: str) -> VendorRecord:
     """A West Elm or Pottery Barn product page's facts. Pure: no I/O, no clock."""
     html = page.decode("utf-8", errors="replace")
@@ -299,15 +306,17 @@ def parse(page: bytes, url: str) -> VendorRecord:
         breadcrumbs=crumbs,
         categories=[category.replace(" > ", "|")] if category else [],
         offer=offer,
-        description_text=_clean(product.get("description")),
-        features=_details(found.get("accordion-item-0") or [])
-        or [
-            ln
-            for ln in next(
-                iter(found.get("productDetails-component-dream") or []), ""
-            ).split("\n")
-            if ln
-        ][:60],
+        description_text=without_prop65(_clean(product.get("description"))),
+        features=_without_prop65_lines(
+            _details(found.get("accordion-item-0") or [])
+            or [
+                ln
+                for ln in next(
+                    iter(found.get("productDetails-component-dream") or []), ""
+                ).split("\n")
+                if ln
+            ][:60]
+        ),
         specs=specs,
         hidden_specs=hidden,
         options=options,

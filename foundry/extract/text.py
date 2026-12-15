@@ -63,6 +63,28 @@ def comments_text(fragment: str | None) -> str | None:
     return "\n".join(kept) or None
 
 
+# California's Proposition 65 warning, inline in a vendor's text: from its opening
+# words to the P65Warnings address. It never describes the product (owner,
+# 2026-12-14: better no description than the warning).
+_PROP65 = re.compile(
+    r"(?:\[California Prop\.? ?65\]\s*)?"
+    r"(?:(?:Prop\.? ?65 warning|WARNING)\s*:|This product can expose you)"
+    r"[^\[]{0,700}?(?:www\.P65Warnings\.ca\.gov|go to:? Prop\.? ?65 warning)\s*\.?",
+    re.I | re.S,
+)
+
+
+def without_prop65(text: str | None) -> str | None:
+    """The text with any Prop 65 warning taken out; None if nothing is left."""
+    if not text:
+        return None
+    lines = (
+        re.sub(r"[ \t]{2,}", " ", _PROP65.sub(" ", ln)).strip()
+        for ln in text.split("\n")
+    )
+    return "\n".join(ln for ln in lines if ln) or None
+
+
 def clean(value: object) -> str | None:
     """A trimmed string, or None for empty and missing values."""
     if value is None:

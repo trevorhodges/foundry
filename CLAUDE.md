@@ -135,10 +135,19 @@ version, so re-runs cost nothing until the prompt or schema changes.
   `productDetailsData`. Parsed 1,021 of 1,021.
 - The gallery covers **only the selected variant**; other variants have one hero
   image each (248 pages have more than one variant).
-- Stock isn't in the page for multi-variant items (245 pages); where it is, it
-  describes the fetch's location, not the product.
+- Stock: multi-variant pages put it on each `hasVariant` offer, not the
+  product's (in stock if any variant is); it describes the fetch's location.
 - 137 pages keep the vendor's description inside an HTML comment (the page shows
-  syndicated content instead): kept as `hidden_description_text`.
+  syndicated content instead): kept as `hidden_description_text`. Other comments
+  are markers for Costco's tooling ("DO NOT REMOVE THIS", "START prop65") and are
+  dropped.
+- Descriptions carry Costco's boilerplate: a "Product Label" PDF link, the
+  California Prop 65 warning and a chemical-disclosure table. Extract drops all
+  three (the owner prefers no description to the warning); West Elm and Pottery
+  Barn put the warning inline, and `text.without_prop65` takes it out.
+- Measurements come from spec rows named for the piece ("Sofa Dimensions: W x L
+  x H"); a page whose dimensions are only in the description gets none (Enrich
+  doesn't fill them yet).
 - Brand is blank on 26% of pages; `manufacturer` is usually set.
 - Non-furniture gets through Furnace's URL scope (gaming chairs, soap, first-aid
   kits): Extract keeps it; Normalize rejects it from the breadcrumbs.

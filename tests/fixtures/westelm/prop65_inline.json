@@ -1,0 +1,24 @@
+{
+ "fetch_id": "ff0ecb32045b4a7890c0df47e15487b6",
+ "vendor": "westelm",
+ "kind": "page",
+ "url": "https://www.westelm.com/products/mp-rutland-square-fire-pit-table-h12528/",
+ "url_key": "4c93081ea2d4fb15",
+ "final_url": "https://www.westelm.com/products/mp-rutland-square-fire-pit-table-h12528/",
+ "fetcher": "zyte",
+ "options": {
+  "mode": "browser",
+  "retries": 2
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "1137b21ce8c3363654fff703fcee61c94344444e1fac70656e6a72261de8c20e",
+ "bytes": 949925,
+ "object_key": "pages/westelm/4c93081ea2d4fb15/20261214T075906822Z.zyte.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-14T07:59:06.822276Z",
+ "elapsed_ms": 14509,
+ "billed": true
+}

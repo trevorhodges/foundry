@@ -1,0 +1,26 @@
+{
+ "fetch_id": "e1c9dbb5397b4303ad9d20c3b2b1105c",
+ "vendor": "costco",
+ "kind": "page",
+ "url": "https://www.costco.com/p/-/fairway-26-barstool/100352656",
+ "url_key": "d403faf0ca1b5e4b",
+ "final_url": "https://www.costco.com/p/-/fairway-26-barstool/100352656",
+ "fetcher": "chrome",
+ "options": {
+  "channel": "chrome",
+  "headless": false,
+  "challenge_wait_ms": 30000,
+  "settle_ms": 2000
+ },
+ "outcome": "ok",
+ "http_status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "content_sha256": "dfca0a5e3abbaad1ec4bc283cce4b51794ee9b984d6ed7ae99047ffb62b43131",
+ "bytes": 3425633,
+ "object_key": "pages/costco/d403faf0ca1b5e4b/20261213T074923485Z.chrome.html.gz",
+ "error": null,
+ "attempts": 1,
+ "started_at": "2026-12-13T07:49:23.485821Z",
+ "elapsed_ms": 2934,
+ "billed": false
+}
